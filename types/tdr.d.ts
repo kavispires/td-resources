@@ -172,6 +172,44 @@ export type BossIdeaCardData = {
    */
   disabled?: boolean;
 };
+
+/**
+ * Character Archetype
+ * Used for: character-archetypes
+ */
+export type CharacterArchetypeData = {
+  /**
+   * Unique identifier for the archetype
+   */
+  id: UID;
+  /**
+   * The name of the archetype
+   */
+  name: string;
+  /**
+   * The group the archetype belongs to
+   */
+  group: 'authority' | 'courage' | 'creativity' | 'darkness' | 'innocence' | 'love' | 'passion' | 'wisdom';
+  /**
+   * The positive aspect and description of the archetype
+   */
+  positive: {
+    aspect: string;
+    description: string;
+  };
+  /**
+   * The negative aspect and description of the archetype
+   */
+  negative: {
+    aspect: string;
+    description: string;
+  };
+  /**
+   * Flag indicating if the archetype is official
+   */
+  official: boolean;
+};
+
 /**
  * Choice Card
  * Used for: choices

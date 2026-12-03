@@ -1,0 +1,1682 @@
+{
+  "adventurer": {
+    "id": "adventurer",
+    "name": "Adventurer",
+    "group": "passion",
+    "positive": {
+      "aspect": "Thrives in the unknown",
+      "description": "Thrives in uncertainty and unexpected challenges, bringing energy, adaptability, and courage to the unknown. They turn obstacles into thrilling stories."
+    },
+    "negative": {
+      "aspect": "Chases thrills over duty",
+      "description": "Chases excitement and novelty at the expense of steady duties and promises made to others. Responsibility feels boring compared to the next rush."
+    },
+    "official": true
+  },
+  "alchemist": {
+    "id": "alchemist",
+    "name": "Alchemist",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Turns flaws into gold",
+      "description": "Finds hidden value in overlooked flaws, transforming mistakes and raw setbacks into unexpected breakthroughs. They see potential where others see only failure."
+    },
+    "negative": {
+      "aspect": "Obsessed with forbidden formulas",
+      "description": "Gets obsessed with chasing risky or questionable ideas just to see what happens. Curiosity overrides caution, leading them down dangerous or unethical paths."
+    },
+    "official": true
+  },
+  "analyst": {
+    "id": "analyst",
+    "name": "Analyst",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Cuts noise down to facts",
+      "description": "Cuts through emotional noise and clutter to isolate the core facts and clear logic. Their objectivity brings order to messy, confusing problems."
+    },
+    "negative": {
+      "aspect": "Misses the human element",
+      "description": "Overlooks the human element—feelings, morale, and lived nuance—because it cannot be neatly quantified. Pure logic can feel clinical and dismissive."
+    },
+    "official": false
+  },
+  "apprentice": {
+    "id": "apprentice",
+    "name": "Apprentice",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Hungry to master craft",
+      "description": "Approaches their craft with humility, eagerness, and an open mind, absorbing lessons quickly. Their genuine hunger to learn makes them a joy to mentor."
+    },
+    "negative": {
+      "aspect": "Doubts their own readiness",
+      "description": "Second-guesses their abilities constantly, hesitating to step up even when they are fully capable. Self-doubt keeps them waiting for permission that never comes."
+    },
+    "official": true
+  },
+  "architect": {
+    "id": "architect",
+    "name": "Architect",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Designs lasting masterpieces",
+      "description": "Thinks in cohesive systems, designing thoughtful structures and plans built to stand the test of time. They balance vision with careful foresight."
+    },
+    "negative": {
+      "aspect": "Overengineers simple things",
+      "description": "Overcomplicates simple tasks by building elaborate systems where a straightforward approach would work. Their love of complexity can slow everyone down."
+    },
+    "official": false
+  },
+  "artisan": {
+    "id": "artisan",
+    "name": "Artisan",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Honors patience and skill",
+      "description": "Respects tradition, patience, and deliberate craftsmanship, taking pride in steady, high-quality work. They never cut corners when building something meaningful."
+    },
+    "negative": {
+      "aspect": "Slow to adapt to change",
+      "description": "Resists new methods and shifting circumstances, clinging to familiar routines even when they no longer fit. Their cautious pace can leave them behind."
+    },
+    "official": false
+  },
+  "artist": {
+    "id": "artist",
+    "name": "Artist",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Sees beauty everywhere",
+      "description": "Notices subtle beauty, emotion, and meaning in everyday life, expressing what others struggle to put into words. Their sensitivity enriches the world around them."
+    },
+    "negative": {
+      "aspect": "Paralyzed by self-criticism",
+      "description": "Becomes paralyzed by harsh self-criticism, tearing apart their own work before anyone else can see it. Fear of imperfection often stalls their creativity."
+    },
+    "official": true
+  },
+  "avenger": {
+    "id": "avenger",
+    "name": "Avenger",
+    "group": "passion",
+    "positive": {
+      "aspect": "Relentlessly pursues justice",
+      "description": "Pursues justice and accountability relentlessly on behalf of those who were wronged. They refuse to let cruelty go unanswered."
+    },
+    "negative": {
+      "aspect": "Consumed by past wrongs",
+      "description": "Allows old grievances and thirst for payback to consume their entire identity. Living for vengeance keeps them chained to past harm."
+    },
+    "official": false
+  },
+  "bard": {
+    "id": "bard",
+    "name": "Bard",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Weaves unforgettable stories",
+      "description": "Captivates people with vivid storytelling, weaving emotion and meaning into memorable experiences. They know how to make others feel seen and connected through narrative."
+    },
+    "negative": {
+      "aspect": "Embellishes the truth",
+      "description": "Stretches or reshapes the truth to make a better story, blurring the line between fact and performance. Over time, others may struggle to know when they are being sincere."
+    },
+    "official": false
+  },
+  "believer": {
+    "id": "believer",
+    "name": "Believer",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Holds steadfast faith",
+      "description": "Holds steady conviction and sincere faith that anchors them through uncertainty and hardship. Their devotion gives them quiet strength and hopefulness."
+    },
+    "negative": {
+      "aspect": "Easily misled by dogma",
+      "description": "Accepts rigid doctrine uncritically, letting authority figures or ideology override their own judgment. Blind faith makes them vulnerable to manipulation."
+    },
+    "official": true
+  },
+  "brute": {
+    "id": "brute",
+    "name": "Brute",
+    "group": "courage",
+    "positive": {
+      "aspect": "Gentle giant",
+      "description": "Combines imposing strength with unexpected warmth, using their presence to comfort rather than intimidate. Beneath a tough exterior lies a steady, protective heart."
+    },
+    "negative": {
+      "aspect": "Punishing power",
+      "description": "Lets raw force override restraint, responding to frustration or conflict with disproportionate intensity. Their sheer power can easily hurt others, even unintentionally."
+    },
+    "official": true
+  },
+  "bully": {
+    "id": "bully",
+    "name": "Bully",
+    "group": "courage",
+    "positive": {
+      "aspect": "Never backs down",
+      "description": "Projects fierce determination and refuses to be intimidated, standing their ground against overwhelming odds. Their tenacity makes them hard to rattle or push around."
+    },
+    "negative": {
+      "aspect": "Preys on the weak",
+      "description": "Directs their toughness downward, targeting those with less power to feel strong. They mistake intimidation for respect and cruelty for strength."
+    },
+    "official": true
+  },
+  "capitalist": {
+    "id": "capitalist",
+    "name": "Capitalist",
+    "group": "passion",
+    "positive": {
+      "aspect": "Creates thriving value",
+      "description": "Creates thriving, sustainable value by spotting opportunities and building systems that reward initiative. They understand how to turn ideas into tangible prosperity."
+    },
+    "negative": {
+      "aspect": "Values profit over people",
+      "description": "Measures everything—including people and relationships—strictly by financial return or utility. Profit takes priority over empathy and fairness."
+    },
+    "official": true
+  },
+  "caregiver": {
+    "id": "caregiver",
+    "name": "Caregiver",
+    "group": "love",
+    "positive": {
+      "aspect": "Nurtures growth in others",
+      "description": "Nurtures others' growth with patience, warmth, and practical encouragement. People feel safe to heal and flourish under their care."
+    },
+    "negative": {
+      "aspect": "Neglects their own needs",
+      "description": "Ignores their own exhaustion and personal needs while tending to everyone else. Self-neglect eventually leads to quiet depletion."
+    },
+    "official": true
+  },
+  "champion": {
+    "id": "champion",
+    "name": "Champion",
+    "group": "courage",
+    "positive": {
+      "aspect": "Stands firm for the weak",
+      "description": "Stands unwaveringly for the vulnerable, channeling their strength into principled defense and noble effort. Their courage gives others the confidence to stand tall too."
+    },
+    "negative": {
+      "aspect": "Reckless in battle",
+      "description": "Charges into conflict headfirst without weighing risks or consequences. Their eagerness to prove themselves can put both them and their allies in danger."
+    },
+    "official": false
+  },
+  "charmer": {
+    "id": "charmer",
+    "name": "Charmer",
+    "group": "love",
+    "positive": {
+      "aspect": "Wins hearts effortlessly",
+      "description": "Draws people in effortlessly with warmth, attentiveness, and easy social grace, making others feel valued. They build rapport in almost any room."
+    },
+    "negative": {
+      "aspect": "Uses affection to manipulate",
+      "description": "Uses affection, flattery, and warmth strategically to steer people into doing what they want. Connection becomes a tool for leverage rather than genuine care."
+    },
+    "official": true
+  },
+  "child": {
+    "id": "child",
+    "name": "Child",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Keeps play alive",
+      "description": "Preserves curiosity, playfulness, and wonder, reminding others not to take life too seriously. Their lighthearted spirit brings warmth and fresh joy to the room."
+    },
+    "negative": {
+      "aspect": "Won't grow up",
+      "description": "Dodges adult responsibility and difficult conversations, expecting others to clean up the mess. Refusal to mature frustrates those who need a reliable partner."
+    },
+    "official": true
+  },
+  "chronicler": {
+    "id": "chronicler",
+    "name": "Chronicler",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Preserves truth for posterity",
+      "description": "Preserves vital history, lessons, and human stories accurately so hard-won truth is not forgotten. They honor the past with care and integrity."
+    },
+    "negative": {
+      "aspect": "Watches instead of acting",
+      "description": "Focuses so completely on recording events that they hesitate to step in and shape outcomes themselves. Documentation becomes a substitute for action."
+    },
+    "official": false
+  },
+  "comedian": {
+    "id": "comedian",
+    "name": "Comedian",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Finds light in darkness",
+      "description": "Finds humor and warmth even in bleak moments, lifting spirits and helping others breathe through tension. Their wit turns heavy situations into shared relief."
+    },
+    "negative": {
+      "aspect": "Hides pain behind jokes",
+      "description": "Uses humor as armor to deflect real pain, keeping others at arm's length behind a wall of jokes. People may never realize how much they are hurting."
+    },
+    "official": true
+  },
+  "comissioner": {
+    "id": "comissioner",
+    "name": "Comissioner",
+    "group": "passion",
+    "positive": {
+      "aspect": "Mobilizes talent and resources",
+      "description": "Organizes people, talent, and resources with impressive efficiency, turning ambitious plans into coordinated action. They know how to get the right people in the right roles."
+    },
+    "negative": {
+      "aspect": "Treats people as assets",
+      "description": "Views people primarily as tools or assets to deploy rather than human beings with feelings and limits. Efficiency can feel cold and transactional."
+    },
+    "official": true
+  },
+  "commoner": {
+    "id": "commoner",
+    "name": "Commoner",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Grounded in everyday wisdom",
+      "description": "Brings practical, down-to-earth wisdom and steady decency, keeping life grounded in what truly matters. They relate easily to ordinary people without pretension."
+    },
+    "negative": {
+      "aspect": "Resigned to staying small",
+      "description": "Settles for playing small out of habit or modesty, doubting they deserve a larger voice or role. Low expectations limit their growth."
+    },
+    "official": true
+  },
+  "companion": {
+    "id": "companion",
+    "name": "Companion",
+    "group": "love",
+    "positive": {
+      "aspect": "Shows up through thick and thin",
+      "description": "Shows up reliably through both triumphs and hardships, offering steady friendship without fanfare. Their presence makes difficult journeys bearable."
+    },
+    "negative": {
+      "aspect": "Fears standing alone",
+      "description": "Dreads being alone, leaning on constant companionship to avoid facing their own company. Fear of solitude can keep them in unhealthy dynamics."
+    },
+    "official": false
+  },
+  "confidant": {
+    "id": "confidant",
+    "name": "Confidant",
+    "group": "love",
+    "positive": {
+      "aspect": "Holds space without judgment",
+      "description": "Listens without judgment and creates a rare safe space where people can be completely honest. Their discretion earns deep trust."
+    },
+    "negative": {
+      "aspect": "Carries everyone's secrets",
+      "description": "Becomes the sole keeper of everyone's secrets and anxieties, weighed down by burdens they cannot share. Carrying so much privately can feel isolating."
+    },
+    "official": false
+  },
+  "conqueror": {
+    "id": "conqueror",
+    "name": "Conqueror",
+    "group": "passion",
+    "positive": {
+      "aspect": "Overcomes impossible odds",
+      "description": "Overcomes seemingly impossible odds through sheer willpower, ambition, and relentless determination. They refuse to accept defeat where others give up."
+    },
+    "negative": {
+      "aspect": "Never knows when to stop",
+      "description": "Never knows when enough is enough, pushing for one more victory long after the battle is won. Endless conquest leaves little room for peace."
+    },
+    "official": false
+  },
+  "contrarian": {
+    "id": "contrarian",
+    "name": "Contrarian",
+    "group": "passion",
+    "positive": {
+      "aspect": "Spots groupthink early",
+      "description": "Spots flawed consensus and lazy groupthink early, asking the sharp questions everyone else avoids. Their independence protects teams from blind spots."
+    },
+    "negative": {
+      "aspect": "Argues just to oppose",
+      "description": "Argues purely for the sake of opposing the majority, turning every discussion into a tug-of-war. Reflexive pushback slows down genuine collaboration."
+    },
+    "official": true
+  },
+  "coward": {
+    "id": "coward",
+    "name": "Coward",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Survives through caution",
+      "description": "Exercises healthy caution and sharp survival instincts, knowing when to step back from reckless danger. Their prudence often keeps them and others out of needless harm."
+    },
+    "negative": {
+      "aspect": "Abandons allies in danger",
+      "description": "Lets fear take the wheel in critical moments, pulling away and leaving allies stranded when courage is needed most. Self-preservation overrides loyalty."
+    },
+    "official": true
+  },
+  "criminal": {
+    "id": "criminal",
+    "name": "Criminal",
+    "group": "authority",
+    "positive": {
+      "aspect": "Breaks unjust rules",
+      "description": "Refuses to bow to unfair laws or oppressive norms, acting with bold defiance when rules serve the wrong ends. They are resourceful and unafraid to cross lines to protect what matters."
+    },
+    "negative": {
+      "aspect": "Takes what isn't theirs",
+      "description": "Justifies taking what belongs to others without remorse, letting self-interest override trust and fairness. Their disregard for boundaries often leaves collateral damage behind."
+    },
+    "official": true
+  },
+  "critic": {
+    "id": "critic",
+    "name": "Critic",
+    "group": "passion",
+    "positive": {
+      "aspect": "Raises the standard",
+      "description": "Holds high standards and sharp discernment, pushing work and ideas to become genuinely stronger. Their feedback spots weaknesses before they become failures."
+    },
+    "negative": {
+      "aspect": "Tears down without building",
+      "description": "Tears down others' efforts with harsh nitpicking while offering little encouragement or constructive alternatives. Relentless critique drains morale."
+    },
+    "official": true
+  },
+  "crusader": {
+    "id": "crusader",
+    "name": "Crusader",
+    "group": "passion",
+    "positive": {
+      "aspect": "Rallies others to a cause",
+      "description": "Rallies people around a shared moral mission, channeling passion into collective action and hope. Their fervor inspires others to care deeply."
+    },
+    "negative": {
+      "aspect": "Turns passion into zealotry",
+      "description": "Lets righteous passion harden into intolerance, treating disagreement as betrayal. The cause becomes an excuse for harshness toward outsiders."
+    },
+    "official": false
+  },
+  "deity": {
+    "id": "deity",
+    "name": "Deity",
+    "group": "authority",
+    "positive": {
+      "aspect": "Inspires awe and devotion",
+      "description": "Radiates magnetic presence and rare vision that naturally draws admiration, loyalty, and reverence from others. People look to them for direction and meaning."
+    },
+    "negative": {
+      "aspect": "Detached from mortal suffering",
+      "description": "Grows so distant from everyday struggles that they lose empathy for ordinary people. They may treat others' pain as trivial compared to their grand perspective."
+    },
+    "official": true
+  },
+  "destroyer": {
+    "id": "destroyer",
+    "name": "Destroyer",
+    "group": "courage",
+    "positive": {
+      "aspect": "Clears away what's broken",
+      "description": "Has the resolve to dismantle what is toxic, broken, or obsolete so something healthier can take its place. They do not hesitate when a clean break is necessary."
+    },
+    "negative": {
+      "aspect": "Leaves ruin in their wake",
+      "description": "Gets caught up in tearing things down without knowing when to stop, leaving chaos and collateral damage behind. Their intensity can destroy good things alongside the bad."
+    },
+    "official": true
+  },
+  "detective": {
+    "id": "detective",
+    "name": "Detective",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Connects hidden clues",
+      "description": "Connects scattered clues and subtle patterns to uncover hidden truths others overlook. Their sharp mind brings clarity to confusing mysteries."
+    },
+    "negative": {
+      "aspect": "Suspects everyone",
+      "description": "Assumes everyone has a hidden angle or secret motive, treating ordinary interactions like interrogations. Chronic suspicion strains trust."
+    },
+    "official": true
+  },
+  "devotee": {
+    "id": "devotee",
+    "name": "Devotee",
+    "group": "love",
+    "positive": {
+      "aspect": "Loves with fierce loyalty",
+      "description": "Loves with fierce, unwavering loyalty, standing by their chosen people through every storm. Their commitment is wholehearted and unmistakable."
+    },
+    "negative": {
+      "aspect": "Loses self in another",
+      "description": "Surrenders their own identity, interests, and boundaries to merge completely with another person. Devotion becomes self-erasure."
+    },
+    "official": false
+  },
+  "diplomat": {
+    "id": "diplomat",
+    "name": "Diplomat",
+    "group": "authority",
+    "positive": {
+      "aspect": "Commands quiet respect",
+      "description": "Navigates tense rooms with tact, poise, and active listening, earning respect without raising their voice. They know how to find common ground among competing interests."
+    },
+    "negative": {
+      "aspect": "Hides behind polite masks",
+      "description": "Conceals true motives behind endless courtesy, making it hard to know where they genuinely stand. Politeness becomes a shield to avoid honesty or real commitment."
+    },
+    "official": false
+  },
+  "dreamer": {
+    "id": "dreamer",
+    "name": "Dreamer",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Blue sky imagination",
+      "description": "Imagines bold possibilities unconstrained by cynicism, inspiring others to see beyond current limits. Their optimism opens doors to fresh, creative directions."
+    },
+    "negative": {
+      "aspect": "Lost in the clouds",
+      "description": "Drifts so far into daydreams and ideals that they neglect practical follow-through. Grounded details and everyday responsibilities easily slip past them."
+    },
+    "official": true
+  },
+  "duelist": {
+    "id": "duelist",
+    "name": "Duelist",
+    "group": "courage",
+    "positive": {
+      "aspect": "Faces rivals with honor",
+      "description": "Approaches rivalry with respect, skill, and a strong sense of personal honor, valuing fair competition. They push themselves and others to grow through worthy challenges."
+    },
+    "negative": {
+      "aspect": "Obsessed with proving superiority",
+      "description": "Becomes consumed by proving they are superior, turning every interaction into a contest of ego. Pride makes it hard for them to accept defeat or share credit."
+    },
+    "official": false
+  },
+  "empath": {
+    "id": "empath",
+    "name": "Empath",
+    "group": "love",
+    "positive": {
+      "aspect": "Feels the room instantly",
+      "description": "Reads the emotional temperature of a room instantly, tuning into unspoken feelings with remarkable sensitivity. Others feel intuitively understood around them."
+    },
+    "negative": {
+      "aspect": "Absorbs emotional static",
+      "description": "Soaks up surrounding stress and emotional static until they can no longer tell their own feelings apart from others'. Overwhelm hits fast in tense spaces."
+    },
+    "official": false
+  },
+  "enforcer": {
+    "id": "enforcer",
+    "name": "Enforcer",
+    "group": "authority",
+    "positive": {
+      "aspect": "Upholds the system",
+      "description": "Brings structure, reliability, and accountability by ensuring rules are respected and commitments are kept. Others can count on them to hold the line when chaos threatens."
+    },
+    "negative": {
+      "aspect": "Corrupts the system",
+      "description": "Abuses the very authority they represent, bending rules for personal gain or enforcing them with cruelty. Power becomes an excuse for intimidation rather than service."
+    },
+    "official": true
+  },
+  "exile": {
+    "id": "exile",
+    "name": "Exile",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Untethered by old loyalties",
+      "description": "Walks forward unburdened by outdated allegiances, free to reinvent themselves wherever they go. Their detachment gives them rare clarity and mobility."
+    },
+    "negative": {
+      "aspect": "Forever seeks a home",
+      "description": "Searches endlessly for a sense of belonging they never quite allow themselves to keep. Restlessness keeps them moving before roots can form."
+    },
+    "official": false
+  },
+  "exorcist": {
+    "id": "exorcist",
+    "name": "Exorcist",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Banishes inner demons",
+      "description": "Helps others confront and release deep-seated fears, guilt, or toxic patterns so they can heal. They face uncomfortable emotional truths without flinching."
+    },
+    "negative": {
+      "aspect": "Sees evil everywhere",
+      "description": "Becomes hyper-vigilant and judgmental, projecting malice or hidden corruption onto ordinary human flaws. Everything starts to look like a threat to be purged."
+    },
+    "official": true
+  },
+  "gambler": {
+    "id": "gambler",
+    "name": "Gambler",
+    "group": "passion",
+    "positive": {
+      "aspect": "Bets big on bold chances",
+      "description": "Takes bold, calculated leaps when timid players hesitate, willing to stake everything on a big vision. Their nerve can unlock extraordinary rewards."
+    },
+    "negative": {
+      "aspect": "Risks everything for a rush",
+      "description": "Addicted to the adrenaline of high-stakes risk, jeopardizing stability, trust, and resources just for the thrill. Reckless bets eventually catch up."
+    },
+    "official": false
+  },
+  "gladiator": {
+    "id": "gladiator",
+    "name": "Gladiator",
+    "group": "courage",
+    "positive": {
+      "aspect": "Thrives under immense pressure",
+      "description": "Performs at their absolute peak when the stakes are highest and all eyes are on them. Pressure sharpens their focus rather than breaking their nerve."
+    },
+    "negative": {
+      "aspect": "Lives for the crowd's roar",
+      "description": "Depends on external applause and validation to feel alive, losing direction when the spotlight fades. They may take unnecessary risks just to keep attention."
+    },
+    "official": false
+  },
+  "grandmaster": {
+    "id": "grandmaster",
+    "name": "Grandmaster",
+    "group": "authority",
+    "positive": {
+      "aspect": "Pinnacle of mastery",
+      "description": "Demonstrates hard-won expertise and calm command, setting the gold standard in their field. Their presence elevates everyone around them through sheer competence."
+    },
+    "negative": {
+      "aspect": "Gatekeeper of greatness",
+      "description": "Uses their status to exclude newcomers and hoard recognition rather than nurture growth. They treat excellence as an exclusive club only they can approve."
+    },
+    "official": true
+  },
+  "guardian": {
+    "id": "guardian",
+    "name": "Guardian",
+    "group": "courage",
+    "positive": {
+      "aspect": "Stands between harm and home",
+      "description": "Stands watch between loved ones and harm, offering steadfast loyalty and a fierce sense of duty. They are deeply committed to keeping their circle safe and intact."
+    },
+    "negative": {
+      "aspect": "Refuses to let go",
+      "description": "Struggles to release control or accept change, holding onto people and roles long after they need to evolve. Their devotion can feel like a cage."
+    },
+    "official": false
+  },
+  "haunted": {
+    "id": "haunted",
+    "name": "Haunted",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Remembers what others forget",
+      "description": "Carries deep emotional memory, honoring lessons, people, and truths that others conveniently sweep aside. Their sensitivity gives them rare depth and empathy."
+    },
+    "negative": {
+      "aspect": "Trapped in past trauma",
+      "description": "Remains trapped in past wounds, reliving old pain as if it were happening right now. Unresolved grief colors every new relationship and opportunity."
+    },
+    "official": true
+  },
+  "healer": {
+    "id": "healer",
+    "name": "Healer",
+    "group": "love",
+    "positive": {
+      "aspect": "Mends broken spirits",
+      "description": "Helps mend emotional wounds and restore hope to people who feel broken. Their calm compassion makes pain feel survivable."
+    },
+    "negative": {
+      "aspect": "Absorbs others' pain",
+      "description": "Takes on other people's suffering as if it were their own, carrying heavy emotional baggage home. Without boundaries, empathy turns into exhaustion."
+    },
+    "official": false
+  },
+  "heir": {
+    "id": "heir",
+    "name": "Heir",
+    "group": "authority",
+    "positive": {
+      "aspect": "Ready to rise",
+      "description": "Steps forward with fresh energy and preparation, eager to carry a legacy into a new era. They honor what came before while bringing the drive to evolve it."
+    },
+    "negative": {
+      "aspect": "Unready to rule",
+      "description": "Lacks the maturity, experience, or emotional steadiness needed to handle real responsibility. They may crumble under pressure or mistake entitlement for readiness."
+    },
+    "official": true
+  },
+  "heretic": {
+    "id": "heretic",
+    "name": "Heretic",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Questions sacred untruths",
+      "description": "Has the courage to challenge sacred cows and widely accepted untruths, sparking overdue reform. They refuse to stay silent just to keep the peace."
+    },
+    "negative": {
+      "aspect": "Alienates those they challenge",
+      "description": "Alienates potential allies by attacking cherished beliefs bluntly and without tact. Truth-telling can turn into needless provocation."
+    },
+    "official": false
+  },
+  "hermit": {
+    "id": "hermit",
+    "name": "Hermit",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Self-reliant and serene",
+      "description": "Cultivates deep inner peace, self-sufficiency, and clarity away from external noise. They are comfortable in their own company and rarely swayed by crowd pressure."
+    },
+    "negative": {
+      "aspect": "Cuts off all support",
+      "description": "Withdraws completely from community and refuses help even when they genuinely need it. Isolation hardens into stubborn loneliness."
+    },
+    "official": true
+  },
+  "hero": {
+    "id": "hero",
+    "name": "Hero",
+    "group": "courage",
+    "positive": {
+      "aspect": "Rises to any crisis",
+      "description": "Rises to meet emergencies with courage and selflessness, inspiring hope when situations look bleak. They willingly step into danger so others do not have to."
+    },
+    "negative": {
+      "aspect": "Carries a martyr complex",
+      "description": "Feels compelled to carry every burden alone, secretly believing their worth depends on suffering for others. This martyr complex leads to burnout and quiet resentment."
+    },
+    "official": true
+  },
+  "host": {
+    "id": "host",
+    "name": "Host",
+    "group": "love",
+    "positive": {
+      "aspect": "Makes everyone feel welcome",
+      "description": "Creates warm, welcoming spaces where every guest feels valued, comfortable, and included. Their hospitality turns strangers into community."
+    },
+    "negative": {
+      "aspect": "Hides behind endless hospitality",
+      "description": "Uses constant hosting and busyness as a shield to avoid deeper vulnerability or honest one-on-one intimacy. Warmth can stay politely surface-level."
+    },
+    "official": false
+  },
+  "icon": {
+    "id": "icon",
+    "name": "Icon",
+    "group": "authority",
+    "positive": {
+      "aspect": "Embodies a movement",
+      "description": "Serves as a living symbol of shared values, uniting people around a compelling identity or cause. Their presence alone can rally morale and give a movement a face."
+    },
+    "negative": {
+      "aspect": "Trapped by their image",
+      "description": "Becomes a prisoner of public expectations, unable to show vulnerability or grow beyond their curated persona. Authenticity gets sacrificed to keep the image intact."
+    },
+    "official": false
+  },
+  "idealist": {
+    "id": "idealist",
+    "name": "Idealist",
+    "group": "love",
+    "positive": {
+      "aspect": "Realistic optmism",
+      "description": "Balances hopeful vision with grounded effort, believing better outcomes are possible and working steadily toward them. Their optimism lifts morale without ignoring reality."
+    },
+    "negative": {
+      "aspect": "Unrealistic optimism",
+      "description": "Clings to rosy expectations that ignore clear warning signs and practical limits. Wishful thinking leaves them unprepared when plans collide with reality."
+    },
+    "official": true
+  },
+  "imposter": {
+    "id": "imposter",
+    "name": "Imposter",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Adapts to any role",
+      "description": "Reads social cues effortlessly and adapts their demeanor to fit smoothly into any group or situation. Their versatility helps them bridge very different worlds."
+    },
+    "negative": {
+      "aspect": "Forgets who they truly are",
+      "description": "Wears so many masks to please others that they lose touch with their own genuine identity and values. Beneath the performance, they feel hollow or unseen."
+    },
+    "official": true
+  },
+  "improviser": {
+    "id": "improviser",
+    "name": "Improviser",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Adapts brilliantly on the fly",
+      "description": "Thinks quickly on their feet and turns unexpected obstacles into fresh opportunities. They stay calm and resourceful when plans fall apart."
+    },
+    "negative": {
+      "aspect": "Never commits to a plan",
+      "description": "Avoids making firm commitments or sticking to long-term agreements, always keeping an exit open. Others may find them unreliable when steady follow-through is required."
+    },
+    "official": false
+  },
+  "initiate": {
+    "id": "initiate",
+    "name": "Initiate",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Brings fresh, unjaded eyes",
+      "description": "Brings fresh, unjaded perspective and genuine enthusiasm to a new path, free from old cynicism. They notice possibilities veterans have stopped seeing."
+    },
+    "negative": {
+      "aspect": "Easily swayed by authority",
+      "description": "Defers too easily to persuasive authority figures without questioning motives or consequences. Eagerness to belong makes them easy to steer."
+    },
+    "official": false
+  },
+  "inventor": {
+    "id": "inventor",
+    "name": "Inventor",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Sparks brilliant breakthroughs",
+      "description": "Generates original breakthroughs by connecting unrelated ideas in ways no one else considered. Their curiosity drives constant experimentation and progress."
+    },
+    "negative": {
+      "aspect": "Ignores practical limits",
+      "description": "Dismisses practical constraints like time, budget, or human limits in pursuit of the next big idea. Brilliant concepts often falter when reality sets in."
+    },
+    "official": false
+  },
+  "jester": {
+    "id": "jester",
+    "name": "Jester",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Speaks truth through humor",
+      "description": "Uses playful wit and irreverence to point out uncomfortable truths others are afraid to say. Humor allows them to challenge authority without sparking immediate hostility."
+    },
+    "negative": {
+      "aspect": "Never taken seriously",
+      "description": "Gets dismissed as merely comic relief even when making a vital point. Their habit of joking makes it hard for others to trust their sincerity."
+    },
+    "official": false
+  },
+  "judge": {
+    "id": "judge",
+    "name": "Judge",
+    "group": "authority",
+    "positive": {
+      "aspect": "Weighs truth fairly",
+      "description": "Evaluates situations objectively, listening to all sides before reaching a principled and balanced conclusion. Their integrity makes them a trusted arbiter in difficult disputes."
+    },
+    "negative": {
+      "aspect": "Cold and unforgiving",
+      "description": "Applies standards so rigidly that they leave no room for mercy, context, or human error. Their detachment can make others feel condemned rather than understood."
+    },
+    "official": true
+  },
+  "kingmaker": {
+    "id": "kingmaker",
+    "name": "Kingmaker",
+    "group": "authority",
+    "positive": {
+      "aspect": "Elevates worthy leaders",
+      "description": "Recognizes hidden potential in others and uses their influence to put capable people in positions to succeed. They take pride in building strong leaders behind the scenes."
+    },
+    "negative": {
+      "aspect": "Pulls strings from shadows",
+      "description": "Manipulates outcomes from the shadows, treating people like chess pieces to serve their own agenda. Their support often comes with unspoken strings attached."
+    },
+    "official": false
+  },
+  "lover": {
+    "id": "lover",
+    "name": "Lover",
+    "group": "love",
+    "positive": {
+      "aspect": "Cherishes and supports",
+      "description": "Cherishes loved ones deeply, offering tender affection, loyalty, and steady emotional support. They make people feel truly treasured and understood."
+    },
+    "negative": {
+      "aspect": "... needy",
+      "description": "Becomes overly clingy and anxious for constant reassurance, placing heavy emotional demands on partners and friends. Fear of distance can push others away."
+    },
+    "official": true
+  },
+  "lunatic": {
+    "id": "lunatic",
+    "name": "Lunatic",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Unbound by convention",
+      "description": "Breaks free from stale social expectations with unfiltered authenticity and wild creative energy. They remind others what it looks like to live without fear of judgment."
+    },
+    "negative": {
+      "aspect": "Unpredictable and volatile",
+      "description": "Swings unpredictably between extremes, making their behavior volatile and hard for others to navigate. Impulsiveness often overrides safety and consideration."
+    },
+    "official": true
+  },
+  "magician": {
+    "id": "magician",
+    "name": "Magician",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Bends reality with skill",
+      "description": "Shapes perception and outcome with dazzling skill, making complex feats look effortless. They bring wonder, cleverness, and surprise to any situation."
+    },
+    "negative": {
+      "aspect": "Smoke and mirros",
+      "description": "Relies on smoke, mirrors, and misdirection to hide substance or avoid honest scrutiny. Flashy presentation can mask a lack of depth."
+    },
+    "official": true
+  },
+  "martyr": {
+    "id": "martyr",
+    "name": "Martyr",
+    "group": "love",
+    "positive": {
+      "aspect": "Gives everything for others",
+      "description": "Gives selflessly of their time, care, and energy to support others' wellbeing. Their generosity can be deeply moving and selfless."
+    },
+    "negative": {
+      "aspect": "Resents unreturned sacrifice",
+      "description": "Keeps quiet score of their sacrifices, growing bitter when others do not match their level of devotion. Unspoken resentment poisons the very generosity they offered."
+    },
+    "official": true
+  },
+  "matchmaker": {
+    "id": "matchmaker",
+    "name": "Matchmaker",
+    "group": "love",
+    "positive": {
+      "aspect": "Unites people who belong together",
+      "description": "Has a gift for recognizing natural compatibility, bringing together people, partners, or collaborators who truly belong together. Their intuition sparks lasting bonds."
+    },
+    "negative": {
+      "aspect": "Meddles in others' hearts",
+      "description": "Meddles in other people's relationships and choices, convinced they know what is best for everyone's heart. Good intentions cross into intrusiveness."
+    },
+    "official": false
+  },
+  "maverick": {
+    "id": "maverick",
+    "name": "Maverick",
+    "group": "passion",
+    "positive": {
+      "aspect": "Breaks stale conventions",
+      "description": "Challenges stale conventions with bold originality, proving there is more than one way to succeed. Their independent streak sparks fresh breakthroughs."
+    },
+    "negative": {
+      "aspect": "Burns bridges unnecessarily",
+      "description": "Burns bridges needlessly through sheer defiance, alienating allies who might have supported them. Independence can curdle into self-sabotage."
+    },
+    "official": false
+  },
+  "mentor": {
+    "id": "mentor",
+    "name": "Mentor",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Guides others to wisdom",
+      "description": "Guides others patiently toward their own wisdom, offering perspective earned through real experience. Their steady encouragement helps people grow into their best selves."
+    },
+    "negative": {
+      "aspect": "Holds back hard truths",
+      "description": "Withholds uncomfortable truths out of misplaced caution or a desire to protect, leaving students unprepared for real challenges. Over-sheltering stunts growth."
+    },
+    "official": true
+  },
+  "mercenary": {
+    "id": "mercenary",
+    "name": "Mercenary",
+    "group": "courage",
+    "positive": {
+      "aspect": "Gets the job done",
+      "description": "Delivers reliable results under tough conditions, focusing on practical execution without getting bogged down in drama. When a job needs doing, they are efficient and capable."
+    },
+    "negative": {
+      "aspect": "Loyal only to coin",
+      "description": "Places personal gain above loyalty or principle, walking away the moment a better offer appears. Relationships remain purely transactional, leaving little room for trust."
+    },
+    "official": true
+  },
+  "messenger": {
+    "id": "messenger",
+    "name": "Messenger",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Delivers vital truth swiftly",
+      "description": "Delivers vital truths swiftly and clearly, bridging gaps between people who need to hear one another. They are trusted to carry sensitive information accurately."
+    },
+    "negative": {
+      "aspect": "Carries burdens not their own",
+      "description": "Takes on emotional weight and responsibilities that do not belong to them, burning out while carrying everyone else's news. They struggle to separate their own life from others' crises."
+    },
+    "official": false
+  },
+  "muse": {
+    "id": "muse",
+    "name": "Muse",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Sparks wonder in others",
+      "description": "Inspires creativity, wonder, and renewed passion in the people around them just by being themselves. Their presence awakens fresh ideas in others."
+    },
+    "negative": {
+      "aspect": "Relies on others to act",
+      "description": "Depends on others to take action and bring dreams to life rather than stepping into their own agency. They may live vicariously instead of pursuing their own path."
+    },
+    "official": false
+  },
+  "mystic": {
+    "id": "mystic",
+    "name": "Mystic",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Senses deeper meaning",
+      "description": "Senses deeper patterns, symbolism, and meaning beneath surface events, bringing soulful perspective to complex questions. They help others see the bigger picture."
+    },
+    "negative": {
+      "aspect": "Speaks in vague abstractions",
+      "description": "Communicates in vague, cryptic abstractions that leave practical people confused or frustrated. High-minded insight loses usefulness when it cannot be applied."
+    },
+    "official": true
+  },
+  "narcissist": {
+    "id": "narcissist",
+    "name": "Narcissist",
+    "group": "authority",
+    "positive": {
+      "aspect": "Unshakeable self-belief",
+      "description": "Possesses unshakeable confidence and a bold sense of self-worth that keeps them resilient against doubt or rejection. Their conviction can inspire others to believe in big ambitions."
+    },
+    "negative": {
+      "aspect": "Blind to others' needs",
+      "description": "Focuses so heavily on their own ego and image that they overlook the feelings and needs of others. Criticism feels like an attack, making genuine connection difficult."
+    },
+    "official": true
+  },
+  "naturalist": {
+    "id": "naturalist",
+    "name": "Naturalist",
+    "group": "love",
+    "positive": {
+      "aspect": "Grounded in nature",
+      "description": "Stays deeply attuned to the rhythms of the natural world, finding calm, clarity, and perspective outdoors. Their grounded presence feels steady and restorative."
+    },
+    "negative": {
+      "aspect": "Bows to the natural order",
+      "description": "Accepts harsh realities or unfair conditions too passively, treating everything as simply \"the way things are.\" Resignation can stop them from challenging preventable harm."
+    },
+    "official": true
+  },
+  "nomad": {
+    "id": "nomad",
+    "name": "Nomad",
+    "group": "innocence",
+    "positive": {
+      "aspect": "At home anywhere",
+      "description": "Feels comfortable anywhere, adapting gracefully to new places, cultures, and changing circumstances. Their openness turns unfamiliar territory into home."
+    },
+    "negative": {
+      "aspect": "Never puts down roots",
+      "description": "Avoids putting down roots or making lasting commitments, drifting away whenever things get too settled or complicated. Lack of permanence strains deep bonds."
+    },
+    "official": true
+  },
+  "observer": {
+    "id": "observer",
+    "name": "Observer",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Notices what others miss",
+      "description": "Notices subtle details, body language, and dynamics that everyone else in the room misses. Their quiet awareness yields remarkably accurate insight."
+    },
+    "negative": {
+      "aspect": "Refuses to get involved",
+      "description": "Keeps themselves permanently detached behind a wall of observation, refusing to step in or take a stand. Watching life from afar replaces participation."
+    },
+    "official": true
+  },
+  "obsessive": {
+    "id": "obsessive",
+    "name": "Obsessive",
+    "group": "passion",
+    "positive": {
+      "aspect": "Laser-focused dedication",
+      "description": "Brings laser-focused dedication and relentless follow-through to whatever goal they choose. Nothing distracts them once they lock onto a purpose."
+    },
+    "negative": {
+      "aspect": "Consumed by one fixation",
+      "description": "Becomes so consumed by a single fixation that health, relationships, and perspective fall away. Tunnel vision turns passion into compulsion."
+    },
+    "official": true
+  },
+  "oracle": {
+    "id": "oracle",
+    "name": "Oracle",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Sees beyond the obvious",
+      "description": "Sees beyond obvious facts to anticipate how trends, choices, and human nature will unfold. Their foresight offers uncanny guidance in uncertain times."
+    },
+    "negative": {
+      "aspect": "Speaks in frustrating riddles",
+      "description": "Delivers insights in frustrating riddles or cryptic hints instead of speaking plainly. People leave feeling more confused than guided."
+    },
+    "official": false
+  },
+  "orphan": {
+    "id": "orphan",
+    "name": "Orphan",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Fiercely independent survivor",
+      "description": "Develops fierce self-reliance and grit from having to stand on their own early in life. They know how to weather storms without waiting for rescue."
+    },
+    "negative": {
+      "aspect": "Fears abandonment",
+      "description": "Carries a deep fear of being left behind, which can surface as guardedness or testing others' loyalty. Vulnerability feels too risky to offer freely."
+    },
+    "official": true
+  },
+  "outcast": {
+    "id": "outcast",
+    "name": "Outcast",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Thrives outside the rules",
+      "description": "Builds a meaningful life on their own terms outside mainstream expectations and rigid social rules. Their independence gives them perspective others lack."
+    },
+    "negative": {
+      "aspect": "Deeply distrusts everyone",
+      "description": "Assumes everyone is out to reject or exploit them, keeping up walls that prevent real closeness. Chronic distrust turns independence into bitter isolation."
+    },
+    "official": false
+  },
+  "pacifist": {
+    "id": "pacifist",
+    "name": "Pacifist",
+    "group": "courage",
+    "positive": {
+      "aspect": "Stands firm without violence",
+      "description": "Holds firm to their convictions through calm endurance and nonviolent resolve, proving strength does not require aggression. They defuse tension by refusing to escalate."
+    },
+    "negative": {
+      "aspect": "Refuses to fight back",
+      "description": "Avoids necessary confrontation even when boundaries are crossed or harm is being done. Their refusal to push back can leave themselves and others unprotected."
+    },
+    "official": false
+  },
+  "paladin": {
+    "id": "paladin",
+    "name": "Paladin",
+    "group": "courage",
+    "positive": {
+      "aspect": "Fights with unyielding grace",
+      "description": "Lives by a clear moral code with grace and unwavering integrity, refusing to compromise their principles for convenience. Their consistency makes them deeply trustworthy."
+    },
+    "negative": {
+      "aspect": "Rigidly black-and-white",
+      "description": "Views the world in rigid absolutes, leaving little room for nuance, growth, or human imperfection. They can become judgmental toward anyone who falls short of their ideals."
+    },
+    "official": false
+  },
+  "patron": {
+    "id": "patron",
+    "name": "Patron",
+    "group": "authority",
+    "positive": {
+      "aspect": "Funds bold potential",
+      "description": "Invests generously in promising talent and bold ideas, giving others the backing they need to thrive. Their encouragement turns raw potential into real achievement."
+    },
+    "negative": {
+      "aspect": "Expects endless loyalty",
+      "description": "Treats generosity as a transaction, demanding unquestioning obedience in return for their support. Those they help may feel indebted rather than genuinely empowered."
+    },
+    "official": false
+  },
+  "peacemaker": {
+    "id": "peacemaker",
+    "name": "Peacemaker",
+    "group": "love",
+    "positive": {
+      "aspect": "Bridges bitter divides",
+      "description": "Builds bridges across bitter divides, helping opposing sides hear one another with empathy. Their steadiness cools heated rooms."
+    },
+    "negative": {
+      "aspect": "Avoids necessary conflict",
+      "description": "Sidesteps necessary conflict just to keep surface-level calm, allowing real problems to fester unspoken. Harmony becomes more important than honesty."
+    },
+    "official": false
+  },
+  "perfectionist": {
+    "id": "perfectionist",
+    "name": "Perfectionist",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Polishes every detail",
+      "description": "Cares deeply about craft and precision, refining every detail until the result is truly exceptional. Their high standards elevate the quality of everything they touch."
+    },
+    "negative": {
+      "aspect": "Never satisfied with results",
+      "description": "Fixes so obsessively on tiny flaws that they can never feel satisfied or call a project finished. Perfectionism breeds chronic stress and harshness toward themselves and others."
+    },
+    "official": true
+  },
+  "philosopher": {
+    "id": "philosopher",
+    "name": "Philosopher",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Questions every assumption",
+      "description": "Questions fundamental assumptions with rigor and curiosity, helping people examine why they believe what they do. Their thinking deepens every conversation."
+    },
+    "negative": {
+      "aspect": "Lost in endless theory",
+      "description": "Gets trapped in endless hypothetical debates, overanalyzing choices until the moment to act has passed. Theory replaces decisive living."
+    },
+    "official": false
+  },
+  "pilgrim": {
+    "id": "pilgrim",
+    "name": "Pilgrim",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Walks with open wonder",
+      "description": "Moves through life with open-hearted wonder and sincerity, seeking meaning in every step of the journey. Their earnestness invites genuine connection."
+    },
+    "negative": {
+      "aspect": "Unprepared for harsh reality",
+      "description": "Enters harsh or cynical environments overly trusting and unprepared for bad faith. Idealism can leave them blindsided by real-world cruelty."
+    },
+    "official": false
+  },
+  "pioneer": {
+    "id": "pioneer",
+    "name": "Pioneer",
+    "group": "passion",
+    "positive": {
+      "aspect": "Opens uncharted territory",
+      "description": "Ventures bravely into uncharted territory, breaking new ground so others can follow. Their initiative turns daunting unknowns into real possibilities."
+    },
+    "negative": {
+      "aspect": "Ignores known warnings",
+      "description": "Brushes past clear warnings and hard-earned lessons from others, insisting on learning everything the hard way. Boldness can turn into avoidable recklessness."
+    },
+    "official": true
+  },
+  "protector": {
+    "id": "protector",
+    "name": "Protector",
+    "group": "courage",
+    "positive": {
+      "aspect": "Shields the vulnerable",
+      "description": "Steps in instinctively to shield those who cannot defend themselves, offering safety and steady reassurance. People feel genuinely looked after in their presence."
+    },
+    "negative": {
+      "aspect": "Overbearing and smothering",
+      "description": "Becomes so overprotective that they smother others' independence and agency. Care turns into control when they refuse to let loved ones take risks."
+    },
+    "official": true
+  },
+  "rebel": {
+    "id": "rebel",
+    "name": "Rebel",
+    "group": "authority",
+    "positive": {
+      "aspect": "Challenges corrupt power",
+      "description": "Speaks truth to power and refuses to accept broken or corrupt systems as inevitable. Their courage sparks momentum for necessary change when others stay silent."
+    },
+    "negative": {
+      "aspect": "Destroys without a plan",
+      "description": "Tears down existing structures impulsively without offering a workable alternative. They thrive on opposition so much that they struggle to build anything lasting."
+    },
+    "official": true
+  },
+  "rogue": {
+    "id": "rogue",
+    "name": "Rogue",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Makes their own luck",
+      "description": "Creates their own opportunities through street smarts, adaptability, and bold self-reliance. They know how to land on their feet in uncertain situations."
+    },
+    "negative": {
+      "aspect": "Betrays trust to survive",
+      "description": "Prioritizes survival and personal advantage over loyalty, willing to bend trust when stakes get high. Others hesitate to rely on them when things get tough."
+    },
+    "official": false
+  },
+  "romantic": {
+    "id": "romantic",
+    "name": "Romantic",
+    "group": "love",
+    "positive": {
+      "aspect": "Treasures beauty",
+      "description": "Finds deep beauty, meaning, and poetry in moments others overlook. Their appreciation for wonder makes everyday life feel richer."
+    },
+    "negative": {
+      "aspect": "Rejects the ordinary",
+      "description": "Dismisses ordinary, steady routines as dull or beneath them, chasing only dramatic highs. Unrealistic expectations can make grounded relationships feel disappointing."
+    },
+    "official": true
+  },
+  "ruler": {
+    "id": "ruler",
+    "name": "Ruler",
+    "group": "authority",
+    "positive": {
+      "aspect": "Takes responsibility for all",
+      "description": "Accepts the weight of leadership willingly, making tough decisions and standing accountable for the group's outcome. They provide clear direction and stability in uncertain times."
+    },
+    "negative": {
+      "aspect": "Addicted to control",
+      "description": "Becomes obsessed with micromanaging every outcome, unable to trust others with autonomy. Their need for control can stifle initiative and breed quiet resentment."
+    },
+    "official": true
+  },
+  "saboteur": {
+    "id": "saboteur",
+    "name": "Saboteur",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Dismantles corrupt systems quietly",
+      "description": "Quietly undermines harmful or corrupt systems from the inside, dismantling unfair structures without drawing attention. They use strategic precision rather than loud confrontation."
+    },
+    "negative": {
+      "aspect": "Undercuts allies from within",
+      "description": "Works covertly against teammates or allies when dissatisfied instead of addressing issues openly. Secretive resentment erodes trust from within."
+    },
+    "official": false
+  },
+  "sage": {
+    "id": "sage",
+    "name": "Sage",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Offers calm, timeless clarity",
+      "description": "Offers calm, timeless clarity in the middle of chaos, helping others step back and regain perspective. Their composure is deeply grounding."
+    },
+    "negative": {
+      "aspect": "Detached from urgent action",
+      "description": "Remains so detached from urgent, messy realities that they fail to act when immediate help is needed. Serenity can look like indifference."
+    },
+    "official": false
+  },
+  "satirist": {
+    "id": "satirist",
+    "name": "Satirist",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Exposes folly with wit",
+      "description": "Cuts through hypocrisy and pretension with sharp, incisive wit that wakes people up. They expose foolishness before it causes real harm."
+    },
+    "negative": {
+      "aspect": "Mocks without offering solutions",
+      "description": "Delights in mocking flaws without offering constructive paths forward. Cynicism can turn into a habit of tearing others down from the sidelines."
+    },
+    "official": false
+  },
+  "scapegoat": {
+    "id": "scapegoat",
+    "name": "Scapegoat",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Absorbs blame for others",
+      "description": "Absorbs tension and takes the hit to protect group harmony or shield others from fallout. Their willingness to bear blame reflects deep, if quiet, loyalty."
+    },
+    "negative": {
+      "aspect": "Accepts unfair punishment",
+      "description": "Accepts unfair punishment and mistreatment without pushing back, reinforcing a cycle where others use them as a convenient target. Self-blame replaces healthy boundaries."
+    },
+    "official": false
+  },
+  "scholar": {
+    "id": "scholar",
+    "name": "Scholar",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Deeply researched insight",
+      "description": "Brings deeply researched, thorough understanding to any topic, grounding decisions in real knowledge. Their curiosity and rigor earn intellectual respect."
+    },
+    "negative": {
+      "aspect": "Disconnected from reality",
+      "description": "Gets so absorbed in theory, books, or abstract study that they lose touch with practical, everyday reality. Knowledge stays locked in an ivory tower."
+    },
+    "official": false
+  },
+  "seeker": {
+    "id": "seeker",
+    "name": "Seeker",
+    "group": "passion",
+    "positive": {
+      "aspect": "Always chases the horizon",
+      "description": "Stays driven by curiosity and a restless desire to explore what lies beyond the next horizon. Their hunger for growth keeps life dynamic."
+    },
+    "negative": {
+      "aspect": "Never content with now",
+      "description": "Struggles to appreciate or settle into the present moment, always convinced fulfillment lies somewhere else. Chronic restlessness breeds dissatisfaction."
+    },
+    "official": true
+  },
+  "shadow": {
+    "id": "shadow",
+    "name": "Shadow",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Moves unseen and unheard",
+      "description": "Operates quietly behind the scenes without needing credit, noticing details others miss. Their discretion makes them an invaluable, unobtrusive ally."
+    },
+    "negative": {
+      "aspect": "Fades from meaningful bonds",
+      "description": "Pulls back so far from visibility that they fade out of meaningful relationships altogether. Avoidance keeps them safe, but leaves them deeply lonely."
+    },
+    "official": false
+  },
+  "sinner": {
+    "id": "sinner",
+    "name": "Sinner",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Embraces human desire",
+      "description": "Embraces human desire, passion, and imperfection honestly rather than pretending to be flawless. Their openness makes them relatable and deeply alive."
+    },
+    "negative": {
+      "aspect": "Drowns in guilt",
+      "description": "Gets consumed by shame and self-condemnation over their choices, dwelling on past mistakes. Guilt drains their confidence and keeps them stuck."
+    },
+    "official": true
+  },
+  "skeptic": {
+    "id": "skeptic",
+    "name": "Skeptic",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Open to proof",
+      "description": "Demands real evidence before buying into hype, protecting themselves and others from wishful thinking and scams. Their questioning keeps decisions grounded."
+    },
+    "negative": {
+      "aspect": "Always unconvinced",
+      "description": "Refuses to be convinced even when solid proof is right in front of them, moving the goalposts endlessly. Doubt turns from a filter into a wall."
+    },
+    "official": true
+  },
+  "squire": {
+    "id": "squire",
+    "name": "Squire",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Loyal and eager to help",
+      "description": "Offers dependable loyalty, enthusiasm, and practical support, taking pride in helping a cause or mentor succeed. Their willingness to pitch in strengthens the whole team."
+    },
+    "negative": {
+      "aspect": "Shadows stronger voices",
+      "description": "Fades into the background behind stronger personalities, rarely voicing their own needs or opinions. Habitual deference keeps them from stepping into their own power."
+    },
+    "official": false
+  },
+  "steward": {
+    "id": "steward",
+    "name": "Steward",
+    "group": "authority",
+    "positive": {
+      "aspect": "Maintains order",
+      "description": "Keeps systems running smoothly through steady diligence, protecting resources and maintaining dependable order. They value continuity and ensure nothing vital falls through the cracks."
+    },
+    "negative": {
+      "aspect": "Clutches the status quo",
+      "description": "Clings to outdated habits and routines simply because they are familiar, resisting necessary adaptation. Their fear of disruption can hold everyone back."
+    },
+    "official": true
+  },
+  "strategist": {
+    "id": "strategist",
+    "name": "Strategist",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Sees ten moves ahead",
+      "description": "Thinks several moves ahead, anticipating ripple effects and positioning people and resources wisely. Their foresight turns chaos into structured advantage."
+    },
+    "negative": {
+      "aspect": "Treats life like chess",
+      "description": "Treats people and relationships like pieces on a chessboard, prioritizing winning moves over genuine warmth. Life becomes a cold calculation."
+    },
+    "official": false
+  },
+  "student": {
+    "id": "student",
+    "name": "Student",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Curious and humble",
+      "description": "Approaches the world with humble curiosity, always eager to ask questions, listen, and grow. Their openness makes every experience a chance to learn."
+    },
+    "negative": {
+      "aspect": "Waits for permission",
+      "description": "Waits passively for approval or instruction instead of trusting their own judgment and taking initiative. Over-deference keeps them stuck on the sidelines."
+    },
+    "official": true
+  },
+  "survivor": {
+    "id": "survivor",
+    "name": "Survivor",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Endures against all odds",
+      "description": "Endures extraordinary hardship with stubborn resilience, refusing to break no matter the odds. Their tenacity proves how much a person can withstand."
+    },
+    "negative": {
+      "aspect": "Lives only in defense",
+      "description": "Stays locked in survival mode long after the threat has passed, treating every situation as a potential ambush. Constant defensiveness leaves little room for joy."
+    },
+    "official": true
+  },
+  "tinkerer": {
+    "id": "tinkerer",
+    "name": "Tinkerer",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Resourceful problem solver",
+      "description": "Solves tricky problems with scrappy ingenuity, improvising clever fixes from whatever is on hand. They love figuring out how things work and making them better."
+    },
+    "negative": {
+      "aspect": "Never finishes a project",
+      "description": "Jumps from one exciting idea to the next without ever seeing projects through to completion. Half-finished plans pile up behind their restless curiosity."
+    },
+    "official": false
+  },
+  "translator": {
+    "id": "translator",
+    "name": "Translator",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Bridges worlds and meanings",
+      "description": "Bridges different worlds, perspectives, and vocabularies so people who talk past each other can finally understand. They foster empathy across divides."
+    },
+    "negative": {
+      "aspect": "Lost between two sides",
+      "description": "Gets caught in the middle between competing sides, unsure where their own voice or loyalties truly belong. Constant mediation can leave them feeling unanchored."
+    },
+    "official": false
+  },
+  "trickster": {
+    "id": "trickster",
+    "name": "Trickster",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Mischief maker",
+      "description": "Stirs up playful disruption that shakes people out of rigid habits and exposes hidden truths. Their mischievous energy keeps life unpredictable and honest."
+    },
+    "negative": {
+      "aspect": "Dangerous deceiver",
+      "description": "Crosses the line into harmful deception, lying or scheming purely for personal amusement or advantage. Trust erodes quickly in their wake."
+    },
+    "official": true
+  },
+  "usurper": {
+    "id": "usurper",
+    "name": "Usurper",
+    "group": "authority",
+    "positive": {
+      "aspect": "Seizes stagnant thrones",
+      "description": "Possesses the boldness to challenge stagnant leadership and claim responsibility when the old guard fails. They bring decisive momentum to situations paralyzed by inertia."
+    },
+    "negative": {
+      "aspect": "Rules through paranoia",
+      "description": "Rules with constant suspicion, assuming everyone else is plotting the same betrayal they used to rise. Paranoia drives them to alienate allies and tighten their grip."
+    },
+    "official": false
+  },
+  "vampire": {
+    "id": "vampire",
+    "name": "Vampire",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Hungry guest",
+      "description": "Brings intoxicating charm, curiosity, and intense appetite for connection, making every interaction feel electric. People feel uniquely seen and desired in their company."
+    },
+    "negative": {
+      "aspect": "Parasite",
+      "description": "Drains the time, energy, and goodwill of others without giving back in return. Relationships become one-sided, leaving companions exhausted."
+    },
+    "official": true
+  },
+  "vanguard": {
+    "id": "vanguard",
+    "name": "Vanguard",
+    "group": "courage",
+    "positive": {
+      "aspect": "Leads the charge into danger",
+      "description": "Volunteers to go first into uncertain or risky territory, clearing the path so others can follow safely. Their boldness sets the pace for the entire group."
+    },
+    "negative": {
+      "aspect": "Never looks back for allies",
+      "description": "Charges so far ahead that they lose touch with teammates, leaving others stranded or unheard. Their impatience for caution can fracture group cohesion."
+    },
+    "official": false
+  },
+  "vigilante": {
+    "id": "vigilante",
+    "name": "Vigilante",
+    "group": "courage",
+    "positive": {
+      "aspect": "Acts when systems fail",
+      "description": "Takes decisive action when official channels fail, refusing to let injustice slide due to red tape. They rely on personal conviction to do what needs to be done."
+    },
+    "negative": {
+      "aspect": "Answers to no one",
+      "description": "Operates outside any accountability, believing their own judgment is always above reproach. Without checks on their behavior, righteousness can slip into recklessness."
+    },
+    "official": true
+  },
+  "visionary": {
+    "id": "visionary",
+    "name": "Visionary",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Sees futures others miss",
+      "description": "Spots emerging possibilities and long-term patterns long before anyone else sees them. Their forward-looking clarity helps guide others toward what comes next."
+    },
+    "negative": {
+      "aspect": "Impatient with the present",
+      "description": "Grows restless with everyday realities and the slow pace of current progress. They can seem dismissive of the people doing the immediate, unglamorous work."
+    },
+    "official": false
+  },
+  "warrior": {
+    "id": "warrior",
+    "name": "Warrior",
+    "group": "courage",
+    "positive": {
+      "aspect": "Disciplined in battle",
+      "description": "Approaches challenges with focus, stamina, and hard-earned discipline, staying composed in high-stakes moments. They prepare thoroughly and never shrink from hard effort."
+    },
+    "negative": {
+      "aspect": "Solves everything with force",
+      "description": "Treats every disagreement as a battle to be won, relying on confrontation where patience or empathy is needed. Not every problem yields to brute determination."
+    },
+    "official": true
+  },
+  "witch": {
+    "id": "witch",
+    "name": "Witch",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Frees your mind",
+      "description": "Encourages others to question limiting beliefs and embrace unconventional wisdom and self-expression. Their presence feels liberating and deeply perceptive."
+    },
+    "negative": {
+      "aspect": "Warps perception",
+      "description": "Twists others' perspectives through subtle mind games or half-truths to steer how they think and feel. Influence can quietly slip into psychological manipulation."
+    },
+    "official": true
+  },
+  "witness": {
+    "id": "witness",
+    "name": "Witness",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Sees and remembers everything",
+      "description": "Observes quietly and remembers the full truth of what happened, serving as an honest record when stories get twisted. Their attentiveness gives weight to their perspective."
+    },
+    "negative": {
+      "aspect": "Too passive to intervene",
+      "description": "Remains a passive bystander even when speaking up or stepping in could prevent harm. Watching from the sidelines becomes an excuse for inaction."
+    },
+    "official": false
+  },
+  "workhorse": {
+    "id": "workhorse",
+    "name": "Workhorse",
+    "group": "passion",
+    "positive": {
+      "aspect": "Outworks everyone around",
+      "description": "Outworks everyone around them with grit, stamina, and quiet dependability, never shrinking from heavy lifting. Teams rely on their unmatched work ethic."
+    },
+    "negative": {
+      "aspect": "Burns out in silence",
+      "description": "Pushes past healthy limits without asking for help, burning out silently while pretending everything is fine. Overwork becomes a badge of honor that costs their wellbeing."
+    },
+    "official": true
+  },
+  "zealot": {
+    "id": "zealot",
+    "name": "Zealot",
+    "group": "passion",
+    "positive": {
+      "aspect": "Unstoppable conviction",
+      "description": "Carries unstoppable conviction and fierce energy that can move mountains for what they believe in. Their certainty is impossible to ignore."
+    },
+    "negative": {
+      "aspect": "Blind to other perspectives",
+      "description": "Becomes so convinced of their own righteousness that they shut out every competing viewpoint. Fanaticism leaves no room for nuance or dialogue."
+    },
+    "official": false
+  },
+  "zombie": {
+    "id": "zombie",
+    "name": "Zombie",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Ressurrected",
+      "description": "Embodies resilience after rock bottom, returning to life with hard-won perspective and a second chance. They prove that even profound burnout or defeat is not the end."
+    },
+    "negative": {
+      "aspect": "No pulse",
+      "description": "Moves through life emotionally numb and detached, simply going through the motions without spark or vitality. Their apathy makes genuine connection feel out of reach."
+    },
+    "official": true
+  }
+}
