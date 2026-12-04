@@ -1,9 +1,4 @@
 {
-  "undefined": {
-    "tags": [
-      "extroverted"
-    ]
-  },
   "us-001": {
     "id": "us-001",
     "prompt": "28-year-old black man",
@@ -14,10 +9,7 @@
     "ethnicity": "black",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "college",
-      "introverted"
-    ],
+    "tags": ["college", "introverted"],
     "alignment": "Lawful-Good",
     "mbti": "INTJ",
     "traits": [
@@ -42,6 +34,7 @@
     "ethnicity": "black",
     "economicClass": "middle",
     "educationLevel": "college",
+    "tags": ["whiteCollar"],
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
     "traits": [
@@ -90,6 +83,7 @@
     "ethnicity": "white",
     "economicClass": "lower",
     "educationLevel": "basic",
+    "tags": ["creepy"],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "traits": [
@@ -114,9 +108,7 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "basic",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted", "sports", "upperClass"],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "traits": [
@@ -141,9 +133,7 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted", "sports"],
     "alignment": "Neutral-Evil",
     "mbti": "ESTP",
     "traits": [
@@ -168,10 +158,7 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "introverted",
-      "nerd"
-    ],
+    "tags": ["introverted", "nerd"],
     "alignment": "Lawful-Good",
     "mbti": "INTJ",
     "traits": [
@@ -244,9 +231,7 @@
     "ethnicity": "white",
     "economicClass": "lower",
     "educationLevel": "basic",
-    "tags": [
-      "introverted"
-    ],
+    "tags": ["introverted"],
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
     "traits": [
@@ -343,9 +328,7 @@
     "ethnicity": "white",
     "economicClass": "lower",
     "educationLevel": "basic",
-    "tags": [
-      "introverted"
-    ],
+    "tags": ["introverted"],
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
     "traits": [
@@ -370,9 +353,7 @@
     "ethnicity": "white",
     "economicClass": "lower",
     "educationLevel": "basic",
-    "tags": [
-      "introverted"
-    ],
+    "tags": ["introverted"],
     "alignment": "Lawful-Good",
     "mbti": "INTJ",
     "traits": [
@@ -421,9 +402,7 @@
     "ethnicity": "latino",
     "economicClass": "middle",
     "educationLevel": "high",
-    "tags": [
-      "introverted"
-    ],
+    "tags": ["introverted"],
     "alignment": "Lawful-Good",
     "mbti": "ISFJ",
     "traits": [
@@ -472,9 +451,7 @@
     "ethnicity": "white",
     "economicClass": "upper",
     "educationLevel": "high",
-    "tags": [
-      "rich"
-    ],
+    "tags": ["rich"],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "traits": [
@@ -619,9 +596,7 @@
     "ethnicity": "caucasian",
     "economicClass": "upper",
     "educationLevel": "college",
-    "tags": [
-      "rich"
-    ],
+    "tags": ["rich"],
     "alignment": "Lawful-Evil",
     "mbti": "ENTJ",
     "traits": [
@@ -646,6 +621,7 @@
     "ethnicity": "caucasian",
     "economicClass": "middle",
     "educationLevel": "college",
+    "tags": ["sports"],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "traits": [
@@ -718,9 +694,7 @@
     "ethnicity": "black",
     "economicClass": "middle",
     "educationLevel": "medium",
-    "tags": [
-      "introverted"
-    ],
+    "tags": ["introverted"],
     "alignment": "Lawful-Good",
     "mbti": "ISTJ",
     "traits": [
@@ -745,9 +719,7 @@
     "ethnicity": "white",
     "economicClass": "upper",
     "educationLevel": "high",
-    "tags": [
-      "rich"
-    ],
+    "tags": ["rich"],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "traits": [
@@ -796,9 +768,7 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted"],
     "alignment": "Lawful-Evil",
     "mbti": "ESFJ",
     "traits": [
@@ -825,15 +795,7 @@
     "educationLevel": "college",
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "traits": [
-      "friendly",
-      "talkative",
-      "curious",
-      "helpful",
-      "nosy",
-      "approachable",
-      "routine-oriented"
-    ],
+    "traits": ["friendly", "talkative", "curious", "helpful", "nosy", "approachable", "routine-oriented"],
     "zodiacSign": "Capricorn"
   },
   "us-034": {
@@ -846,20 +808,10 @@
     "ethnicity": "black",
     "economicClass": "middle",
     "educationLevel": "basic",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted"],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "traits": [
-      "hands-on",
-      "confident",
-      "friendly",
-      "practical",
-      "hardworking",
-      "playful",
-      "reliable"
-    ],
+    "traits": ["hands-on", "confident", "friendly", "practical", "hardworking", "playful", "reliable"],
     "zodiacSign": "Aries"
   },
   "us-035": {
@@ -874,15 +826,7 @@
     "educationLevel": "college",
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "traits": [
-      "humorous",
-      "talkative",
-      "family-oriented",
-      "friendly",
-      "corny",
-      "social",
-      "easygoing"
-    ],
+    "traits": ["humorous", "talkative", "family-oriented", "friendly", "corny", "social", "easygoing"],
     "zodiacSign": "Capricorn"
   },
   "us-036": {
@@ -895,9 +839,7 @@
     "ethnicity": "asian",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "introverted"
-    ],
+    "tags": ["introverted"],
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
     "traits": [
@@ -946,15 +888,7 @@
     "educationLevel": "college",
     "alignment": "Lawful-Evil",
     "mbti": "ISFJ",
-    "traits": [
-      "kind",
-      "patient",
-      "reliable",
-      "organized",
-      "nurturing",
-      "soft-spoken",
-      "supportive"
-    ],
+    "traits": ["kind", "patient", "reliable", "organized", "nurturing", "soft-spoken", "supportive"],
     "zodiacSign": "Capricorn"
   },
   "us-039": {
@@ -1036,9 +970,7 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted"],
     "alignment": "Lawful-Good",
     "mbti": "ISFJ",
     "traits": [
@@ -1111,9 +1043,7 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "basic",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted"],
     "alignment": "Lawful-Good",
     "mbti": "ESTJ",
     "traits": [
@@ -1162,9 +1092,7 @@
     "ethnicity": "white",
     "economicClass": "lower",
     "educationLevel": "basic",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted"],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "traits": [
@@ -1213,9 +1141,7 @@
     "ethnicity": "white",
     "economicClass": "upper",
     "educationLevel": "college",
-    "tags": [
-      "rich"
-    ],
+    "tags": ["rich"],
     "alignment": "Lawful-Good",
     "mbti": "ESFJ",
     "traits": [
@@ -1240,9 +1166,7 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "lgbt"
-    ],
+    "tags": ["lgbt"],
     "alignment": "Lawful-Evil",
     "mbti": "ENFJ",
     "traits": [
@@ -1339,9 +1263,7 @@
     "ethnicity": "white",
     "economicClass": "upper",
     "educationLevel": "college",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted"],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "traits": [
@@ -1366,9 +1288,7 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted"],
     "alignment": "Lawful-Good",
     "mbti": "ENFJ",
     "traits": [
@@ -1395,15 +1315,7 @@
     "educationLevel": "college",
     "alignment": "Lawful-Good",
     "mbti": "ISFJ",
-    "traits": [
-      "organized",
-      "supportive",
-      "practical",
-      "social",
-      "reliable",
-      "busy",
-      "well-meaning"
-    ],
+    "traits": ["organized", "supportive", "practical", "social", "reliable", "busy", "well-meaning"],
     "zodiacSign": "Cancer"
   },
   "us-057": {
@@ -1488,9 +1400,7 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted"],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "traits": [
@@ -1516,9 +1426,7 @@
     "ethnicity": "white",
     "economicClass": "lower",
     "educationLevel": "basic",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted"],
     "alignment": "Chaotic-Good",
     "mbti": "ENFP",
     "traits": [
@@ -1543,9 +1451,7 @@
     "ethnicity": "latino",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "introverted"
-    ],
+    "tags": ["introverted"],
     "alignment": "Lawful-Good",
     "mbti": "ISFJ",
     "traits": [
@@ -1716,15 +1622,7 @@
     "educationLevel": "basic",
     "alignment": "Chaotic-Evil",
     "mbti": "ESTP",
-    "traits": [
-      "lazy",
-      "street-smart",
-      "sneaky",
-      "talkative",
-      "unreliable",
-      "sarcastic",
-      "opportunistic"
-    ],
+    "traits": ["lazy", "street-smart", "sneaky", "talkative", "unreliable", "sarcastic", "opportunistic"],
     "zodiacSign": "Aries"
   },
   "us-070": {
@@ -1739,15 +1637,7 @@
     "educationLevel": "basic",
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "traits": [
-      "playful",
-      "flirtatious",
-      "outspoken",
-      "confident",
-      "nostalgic",
-      "humorous",
-      "unfiltered"
-    ],
+    "traits": ["playful", "flirtatious", "outspoken", "confident", "nostalgic", "humorous", "unfiltered"],
     "zodiacSign": "Capricorn"
   },
   "us-071": {
@@ -1762,15 +1652,7 @@
     "educationLevel": "college",
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
-    "traits": [
-      "observant",
-      "analytical",
-      "reserved",
-      "cynical",
-      "persistent",
-      "principled",
-      "street-smart"
-    ],
+    "traits": ["observant", "analytical", "reserved", "cynical", "persistent", "principled", "street-smart"],
     "zodiacSign": "Capricorn"
   },
   "us-072": {
@@ -1783,9 +1665,7 @@
     "ethnicity": "mixed asian-black",
     "economicClass": "lower",
     "educationLevel": "high",
-    "tags": [
-      "introverted"
-    ],
+    "tags": ["introverted"],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "traits": [
@@ -1811,15 +1691,7 @@
     "educationLevel": "college",
     "alignment": "Lawful-Good",
     "mbti": "INFJ",
-    "traits": [
-      "gentle",
-      "introverted",
-      "romantic",
-      "studious",
-      "polite",
-      "daydreamer",
-      "empathetic"
-    ],
+    "traits": ["gentle", "introverted", "romantic", "studious", "polite", "daydreamer", "empathetic"],
     "zodiacSign": "Pisces"
   },
   "us-074": {
@@ -1834,15 +1706,7 @@
     "educationLevel": "college",
     "alignment": "Lawful-Evil",
     "mbti": "ISTJ",
-    "traits": [
-      "friendly",
-      "clever",
-      "curious",
-      "analytical",
-      "sarcastic",
-      "easygoing",
-      "problem-solver"
-    ],
+    "traits": ["friendly", "clever", "curious", "analytical", "sarcastic", "easygoing", "problem-solver"],
     "zodiacSign": "Capricorn"
   },
   "us-075": {
@@ -1926,15 +1790,7 @@
     "educationLevel": "high",
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "traits": [
-      "disciplined",
-      "brave",
-      "loyal",
-      "physically fit",
-      "focused",
-      "authoritative",
-      "protective"
-    ],
+    "traits": ["disciplined", "brave", "loyal", "physically fit", "focused", "authoritative", "protective"],
     "zodiacSign": "Aries"
   },
   "us-079": {
@@ -1947,20 +1803,10 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "lgbt"
-    ],
+    "tags": ["lgbt"],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "traits": [
-      "assertive",
-      "pragmatic",
-      "independent",
-      "confident",
-      "protective",
-      "no-nonsense",
-      "loyal"
-    ],
+    "traits": ["assertive", "pragmatic", "independent", "confident", "protective", "no-nonsense", "loyal"],
     "zodiacSign": "Capricorn"
   },
   "us-080": {
@@ -1975,15 +1821,7 @@
     "educationLevel": "college",
     "alignment": "Lawful-Evil",
     "mbti": "ENTJ",
-    "traits": [
-      "intelligent",
-      "empathetic",
-      "responsible",
-      "calm",
-      "disciplined",
-      "patient",
-      "caring"
-    ],
+    "traits": ["intelligent", "empathetic", "responsible", "calm", "disciplined", "patient", "caring"],
     "zodiacSign": "Capricorn"
   },
   "us-081": {
@@ -2044,15 +1882,7 @@
     "educationLevel": "basic",
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "traits": [
-      "resilient",
-      "patient",
-      "quiet",
-      "traditional",
-      "resourceful",
-      "calm",
-      "nature-oriented"
-    ],
+    "traits": ["resilient", "patient", "quiet", "traditional", "resourceful", "calm", "nature-oriented"],
     "zodiacSign": "Capricorn"
   },
   "us-084": {
@@ -2065,9 +1895,7 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted"],
     "alignment": "Lawful-Good",
     "mbti": "ESTJ",
     "traits": [
@@ -2093,15 +1921,7 @@
     "educationLevel": "high",
     "alignment": "Lawful-Good",
     "mbti": "INFJ",
-    "traits": [
-      "studious",
-      "curious",
-      "ambitious",
-      "calm",
-      "observant",
-      "organized",
-      "intellectual"
-    ],
+    "traits": ["studious", "curious", "ambitious", "calm", "observant", "organized", "intellectual"],
     "zodiacSign": "Cancer"
   },
   "us-086": {
@@ -2116,15 +1936,7 @@
     "educationLevel": "high",
     "alignment": "Lawful-Good",
     "mbti": "INTJ",
-    "traits": [
-      "disciplined",
-      "graceful",
-      "traditional",
-      "artistic",
-      "reserved",
-      "observant",
-      "cultured"
-    ],
+    "traits": ["disciplined", "graceful", "traditional", "artistic", "reserved", "observant", "cultured"],
     "zodiacSign": "Capricorn"
   },
   "us-087": {
@@ -2137,20 +1949,10 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted"],
     "alignment": "Lawful-Good",
     "mbti": "INFP",
-    "traits": [
-      "curious",
-      "sociable",
-      "optimistic",
-      "adaptable",
-      "adventurous",
-      "friendly",
-      "open-minded"
-    ],
+    "traits": ["curious", "sociable", "optimistic", "adaptable", "adventurous", "friendly", "open-minded"],
     "zodiacSign": "Leo"
   },
   "us-088": {
@@ -2188,14 +1990,7 @@
     "educationLevel": "college",
     "alignment": "Lawful-Good",
     "mbti": "INTJ",
-    "traits": [
-      "calm",
-      "reliable",
-      "observant",
-      "professional",
-      "patient",
-      "self-assured"
-    ],
+    "traits": ["calm", "reliable", "observant", "professional", "patient", "self-assured"],
     "zodiacSign": "Cancer"
   },
   "us-090": {
@@ -2208,19 +2003,10 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "high",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted"],
     "alignment": "Neutral-Good",
     "mbti": "ESFJ",
-    "traits": [
-      "confident",
-      "charismatic",
-      "seductive",
-      "outgoing",
-      "image-conscious",
-      "self-assured"
-    ],
+    "traits": ["confident", "charismatic", "seductive", "outgoing", "image-conscious", "self-assured"],
     "zodiacSign": "Leo"
   },
   "us-091": {
@@ -2235,15 +2021,7 @@
     "educationLevel": "college",
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
-    "traits": [
-      "disciplined",
-      "patient",
-      "calm",
-      "traditional",
-      "respectful",
-      "mentor-like",
-      "spiritual"
-    ],
+    "traits": ["disciplined", "patient", "calm", "traditional", "respectful", "mentor-like", "spiritual"],
     "zodiacSign": "Capricorn"
   },
   "us-092": {
@@ -2281,15 +2059,7 @@
     "educationLevel": "some college",
     "alignment": "Lawful-Evil",
     "mbti": "ESTP",
-    "traits": [
-      "friendly",
-      "approachable",
-      "optimistic",
-      "polite",
-      "reliable",
-      "unassuming",
-      "good-natured"
-    ],
+    "traits": ["friendly", "approachable", "optimistic", "polite", "reliable", "unassuming", "good-natured"],
     "zodiacSign": "Aries"
   },
   "us-094": {
@@ -2304,15 +2074,7 @@
     "educationLevel": "high school",
     "alignment": "Lawful-Evil",
     "mbti": "ESTP",
-    "traits": [
-      "down-to-earth",
-      "calm",
-      "reliable",
-      "reserved",
-      "practical",
-      "patient",
-      "loyal"
-    ],
+    "traits": ["down-to-earth", "calm", "reliable", "reserved", "practical", "patient", "loyal"],
     "zodiacSign": "Aries"
   },
   "us-095": {
@@ -2325,9 +2087,7 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "introverted"
-    ],
+    "tags": ["introverted"],
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
     "traits": [
@@ -2353,15 +2113,7 @@
     "educationLevel": "basic",
     "alignment": "Lawful-Evil",
     "mbti": "ISTJ",
-    "traits": [
-      "seafaring",
-      "practical",
-      "calm",
-      "traditional",
-      "hardworking",
-      "stoic",
-      "routine-oriented"
-    ],
+    "traits": ["seafaring", "practical", "calm", "traditional", "hardworking", "stoic", "routine-oriented"],
     "zodiacSign": "Capricorn"
   },
   "us-097": {
@@ -2420,20 +2172,10 @@
     "ethnicity": "black",
     "economicClass": "middle",
     "educationLevel": "high",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted"],
     "alignment": "Lawful-Evil",
     "mbti": "ESFJ",
-    "traits": [
-      "charismatic",
-      "expressive",
-      "artistic",
-      "confident",
-      "energetic",
-      "social",
-      "performer"
-    ],
+    "traits": ["charismatic", "expressive", "artistic", "confident", "energetic", "social", "performer"],
     "zodiacSign": "Leo"
   },
   "us-100": {
@@ -2448,15 +2190,7 @@
     "educationLevel": "college",
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "traits": [
-      "calm",
-      "patient",
-      "creative",
-      "hands-on",
-      "easygoing",
-      "observant",
-      "independent"
-    ],
+    "traits": ["calm", "patient", "creative", "hands-on", "easygoing", "observant", "independent"],
     "zodiacSign": "Aries"
   },
   "us-101": {
@@ -2515,9 +2249,7 @@
     "ethnicity": "jewish",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "religious"
-    ],
+    "tags": ["religious"],
     "alignment": "Lawful-Good",
     "mbti": "INTJ",
     "traits": [
@@ -2541,20 +2273,10 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "religious"
-    ],
+    "tags": ["religious"],
     "alignment": "Lawful-Good",
     "mbti": "INTJ",
-    "traits": [
-      "charismatic",
-      "religious",
-      "disciplined",
-      "empathetic",
-      "well-spoken",
-      "calm",
-      "principled"
-    ],
+    "traits": ["charismatic", "religious", "disciplined", "empathetic", "well-spoken", "calm", "principled"],
     "zodiacSign": "Capricorn"
   },
   "us-105": {
@@ -2569,15 +2291,7 @@
     "educationLevel": "college",
     "alignment": "Lawful-Good",
     "mbti": "INTJ",
-    "traits": [
-      "intellectual",
-      "organized",
-      "calm",
-      "detail-oriented",
-      "patient",
-      "introverted",
-      "helpful"
-    ],
+    "traits": ["intellectual", "organized", "calm", "detail-oriented", "patient", "introverted", "helpful"],
     "zodiacSign": "Aquarius"
   },
   "us-106": {
@@ -2637,6 +2351,7 @@
     "ethnicity": "brazilian",
     "economicClass": "middle",
     "educationLevel": "basic",
+    "tags": ["sports"],
     "alignment": "Neutral-Evil",
     "mbti": "ESTP",
     "traits": [
@@ -2660,20 +2375,10 @@
     "ethnicity": "white",
     "economicClass": "lower",
     "educationLevel": "high",
-    "tags": [
-      "religious"
-    ],
+    "tags": ["religious"],
     "alignment": "Lawful-Good",
     "mbti": "INTJ",
-    "traits": [
-      "religious",
-      "disciplined",
-      "reserved",
-      "observant",
-      "calm",
-      "obedient",
-      "introspective"
-    ],
+    "traits": ["religious", "disciplined", "reserved", "observant", "calm", "obedient", "introspective"],
     "zodiacSign": "Capricorn"
   },
   "us-110": {
@@ -2709,10 +2414,7 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "basic",
-    "tags": [
-      "extroverted",
-      "lgbt"
-    ],
+    "tags": ["extroverted", "lgbt"],
     "alignment": "Chaotic-Evil",
     "mbti": "ENFP",
     "traits": [
@@ -2761,15 +2463,7 @@
     "educationLevel": "college",
     "alignment": "Lawful-Good",
     "mbti": "INTJ",
-    "traits": [
-      "quiet",
-      "polite",
-      "thoughtful",
-      "introverted",
-      "observant",
-      "hardworking",
-      "respectful"
-    ],
+    "traits": ["quiet", "polite", "thoughtful", "introverted", "observant", "hardworking", "respectful"],
     "zodiacSign": "Capricorn"
   },
   "us-114": {
@@ -2784,15 +2478,7 @@
     "educationLevel": "college",
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "traits": [
-      "curious",
-      "methodical",
-      "patient",
-      "adventurous",
-      "observant",
-      "academic",
-      "independent"
-    ],
+    "traits": ["curious", "methodical", "patient", "adventurous", "observant", "academic", "independent"],
     "zodiacSign": "Capricorn"
   },
   "us-115": {
@@ -2805,20 +2491,10 @@
     "ethnicity": "Native Hawaiian",
     "economicClass": "middle",
     "educationLevel": "basic",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted"],
     "alignment": "Lawful-Good",
     "mbti": "ESFP",
-    "traits": [
-      "friendly",
-      "easygoing",
-      "cheerful",
-      "sociable",
-      "laid-back",
-      "outdoorsy",
-      "optimistic"
-    ],
+    "traits": ["friendly", "easygoing", "cheerful", "sociable", "laid-back", "outdoorsy", "optimistic"],
     "zodiacSign": "Leo"
   },
   "us-116": {
@@ -2831,10 +2507,7 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "extroverted",
-      "lgbt"
-    ],
+    "tags": ["extroverted", "lgbt"],
     "alignment": "Neutral-Good",
     "mbti": "ENFP",
     "traits": [
@@ -2931,9 +2604,7 @@
     "ethnicity": "korean",
     "economicClass": "middle",
     "educationLevel": "basic",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted"],
     "alignment": "Lawful-Good",
     "mbti": "ENFJ",
     "traits": [
@@ -2982,9 +2653,7 @@
     "ethnicity": "white",
     "economicClass": "lower-middle",
     "educationLevel": "basic",
-    "tags": [
-      "nerd"
-    ],
+    "tags": ["nerd"],
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
     "traits": [
@@ -3140,9 +2809,7 @@
     "ethnicity": "unknown",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "lgbt"
-    ],
+    "tags": ["lgbt"],
     "alignment": "Lawful-Good",
     "mbti": "ENFP",
     "traits": [
@@ -3192,9 +2859,7 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "basic",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted"],
     "alignment": "Chaotic-Evil",
     "mbti": "ESTP",
     "traits": [
@@ -3264,20 +2929,10 @@
     "ethnicity": "thai",
     "economicClass": "lower",
     "educationLevel": "basic",
-    "tags": [
-      "religious"
-    ],
+    "tags": ["religious"],
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
-    "traits": [
-      "religious",
-      "spiritual",
-      "disciplined",
-      "patient",
-      "humble",
-      "peaceful",
-      "wise"
-    ],
+    "traits": ["religious", "spiritual", "disciplined", "patient", "humble", "peaceful", "wise"],
     "zodiacSign": "Capricorn"
   },
   "us-134": {
@@ -3290,9 +2945,7 @@
     "ethnicity": "white",
     "economicClass": "upper",
     "educationLevel": "college",
-    "tags": [
-      "rich"
-    ],
+    "tags": ["rich"],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "traits": [
@@ -3317,9 +2970,7 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "basic",
-    "tags": [
-      "muscular"
-    ],
+    "tags": ["muscular", "sports"],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "traits": [
@@ -3389,9 +3040,7 @@
     "ethnicity": "latina",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted"],
     "alignment": "Lawful-Good",
     "mbti": "ENFJ",
     "traits": [
@@ -3417,14 +3066,7 @@
     "educationLevel": "college",
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "traits": [
-      "friendly",
-      "resilient",
-      "optimistic",
-      "good-humored",
-      "social",
-      "adaptable"
-    ],
+    "traits": ["friendly", "resilient", "optimistic", "good-humored", "social", "adaptable"],
     "zodiacSign": "Capricorn"
   },
   "us-140": {
@@ -3439,14 +3081,7 @@
     "educationLevel": "basic",
     "alignment": "Neutral-Evil",
     "mbti": "ESTP",
-    "traits": [
-      "socially awkward",
-      "observant",
-      "quiet",
-      "resentful",
-      "loner",
-      "unsettling"
-    ],
+    "traits": ["socially awkward", "observant", "quiet", "resentful", "loner", "unsettling"],
     "zodiacSign": "Aries"
   },
   "us-141": {
@@ -3459,9 +3094,7 @@
     "ethnicity": "white",
     "economicClass": "lower",
     "educationLevel": "basic",
-    "tags": [
-      "nerd"
-    ],
+    "tags": ["nerd"],
     "alignment": "Lawful-Evil",
     "mbti": "ISTJ",
     "traits": [
@@ -3533,20 +3166,10 @@
     "ethnicity": "white",
     "economicClass": "lower",
     "educationLevel": "basic",
-    "tags": [
-      "muscular"
-    ],
+    "tags": ["muscular"],
     "alignment": "Lawful-Evil",
     "mbti": "ESTP",
-    "traits": [
-      "street-smart",
-      "intimidating",
-      "reserved",
-      "protective",
-      "cynical",
-      "resilient",
-      "pragmatic"
-    ],
+    "traits": ["street-smart", "intimidating", "reserved", "protective", "cynical", "resilient", "pragmatic"],
     "zodiacSign": "Aries"
   },
   "us-145": {
@@ -3605,9 +3228,7 @@
     "ethnicity": "white",
     "economicClass": "lower",
     "educationLevel": "none",
-    "tags": [
-      "poor"
-    ],
+    "tags": ["poor"],
     "alignment": "Lawful-Evil",
     "mbti": "ENTJ",
     "traits": [
@@ -3633,14 +3254,7 @@
     "educationLevel": "college",
     "alignment": "Lawful-Evil",
     "mbti": "ISTJ",
-    "traits": [
-      "reserved",
-      "observant",
-      "introverted",
-      "self-conscious",
-      "independent",
-      "calm"
-    ],
+    "traits": ["reserved", "observant", "introverted", "self-conscious", "independent", "calm"],
     "zodiacSign": "Capricorn"
   },
   "us-149": {
@@ -3655,14 +3269,7 @@
     "educationLevel": "basic",
     "alignment": "Lawful-Good",
     "mbti": "INFJ",
-    "traits": [
-      "reserved",
-      "traditional",
-      "observant",
-      "resilient",
-      "soft-spoken",
-      "grounded"
-    ],
+    "traits": ["reserved", "traditional", "observant", "resilient", "soft-spoken", "grounded"],
     "zodiacSign": "Aries"
   },
   "us-150": {
@@ -3721,9 +3328,7 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "nerd"
-    ],
+    "tags": ["nerd"],
     "alignment": "Lawful-Good",
     "mbti": "ENFJ",
     "traits": [
@@ -3772,15 +3377,7 @@
     "educationLevel": "basic",
     "alignment": "Lawful-Good",
     "mbti": "ISFJ",
-    "traits": [
-      "kind",
-      "friendly",
-      "optimistic",
-      "social",
-      "gentle",
-      "trusting",
-      "routine-oriented"
-    ],
+    "traits": ["kind", "friendly", "optimistic", "social", "gentle", "trusting", "routine-oriented"],
     "zodiacSign": "Cancer"
   },
   "us-155": {
@@ -3816,9 +3413,7 @@
     "ethnicity": "Black",
     "economicClass": "middle",
     "educationLevel": "basic",
-    "tags": [
-      "religious"
-    ],
+    "tags": ["religious"],
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
     "traits": [
@@ -3844,9 +3439,7 @@
     "ethnicity": "White",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "extroverted"
-    ],
+    "tags": ["extroverted"],
     "alignment": "Lawful-Good",
     "mbti": "ISFJ",
     "traits": [
@@ -3923,15 +3516,7 @@
     "educationLevel": "basic",
     "alignment": "Lawful-Evil",
     "mbti": "ISTJ",
-    "traits": [
-      "grumpy",
-      "food-loving",
-      "defensive",
-      "introverted",
-      "blunt",
-      "routine-oriented",
-      "observant"
-    ],
+    "traits": ["grumpy", "food-loving", "defensive", "introverted", "blunt", "routine-oriented", "observant"],
     "zodiacSign": "Capricorn"
   },
   "us-161": {
@@ -3944,19 +3529,10 @@
     "ethnicity": "thai",
     "economicClass": "middle",
     "educationLevel": "high",
-    "tags": [
-      "lgbt"
-    ],
+    "tags": ["lgbt"],
     "alignment": "Lawful-Neutral",
     "mbti": "ENFP",
-    "traits": [
-      "graceful",
-      "self-aware",
-      "soft-spoken",
-      "image-conscious",
-      "resilient",
-      "polite"
-    ],
+    "traits": ["graceful", "self-aware", "soft-spoken", "image-conscious", "resilient", "polite"],
     "zodiacSign": "Gemini"
   },
   "us-162": {
@@ -3991,19 +3567,10 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "high",
-    "tags": [
-      "lgbt"
-    ],
+    "tags": ["lgbt"],
     "alignment": "Lawful-Good",
     "mbti": "ESFP",
-    "traits": [
-      "gentle",
-      "expressive",
-      "fashion-conscious",
-      "sensitive",
-      "self-aware",
-      "soft-spoken"
-    ],
+    "traits": ["gentle", "expressive", "fashion-conscious", "sensitive", "self-aware", "soft-spoken"],
     "zodiacSign": "Leo"
   },
   "us-164": {
@@ -4018,14 +3585,7 @@
     "educationLevel": "basic",
     "alignment": "Neutral-Evil",
     "mbti": "ESFP",
-    "traits": [
-      "seductive",
-      "detached",
-      "world-weary",
-      "observant",
-      "independent",
-      "guarded"
-    ],
+    "traits": ["seductive", "detached", "world-weary", "observant", "independent", "guarded"],
     "zodiacSign": "Leo"
   },
   "us-165": {
@@ -4038,10 +3598,7 @@
     "ethnicity": "white",
     "economicClass": "upper",
     "educationLevel": "college",
-    "tags": [
-      "extroverted",
-      "lgbt"
-    ],
+    "tags": ["extroverted", "lgbt"],
     "alignment": "Neutral-Neutral",
     "mbti": "ESFP",
     "traits": [
@@ -4090,15 +3647,7 @@
     "educationLevel": "college",
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "traits": [
-      "confident",
-      "charismatic",
-      "authoritative",
-      "calm",
-      "self-assured",
-      "strategic",
-      "proud"
-    ],
+    "traits": ["confident", "charismatic", "authoritative", "calm", "self-assured", "strategic", "proud"],
     "zodiacSign": "Capricorn"
   },
   "us-168": {
@@ -4111,20 +3660,10 @@
     "ethnicity": "white",
     "economicClass": "upper",
     "educationLevel": "college",
-    "tags": [
-      "rich"
-    ],
+    "tags": ["rich"],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "traits": [
-      "corrupt",
-      "calculating",
-      "manipulative",
-      "greedy",
-      "strategic",
-      "charming",
-      "secretive"
-    ],
+    "traits": ["corrupt", "calculating", "manipulative", "greedy", "strategic", "charming", "secretive"],
     "zodiacSign": "Capricorn"
   },
   "us-169": {
@@ -4162,14 +3701,7 @@
     "educationLevel": "basic",
     "alignment": "Lawful-Evil",
     "mbti": "ISTJ",
-    "traits": [
-      "mysterious",
-      "reserved",
-      "observant",
-      "religious",
-      "private",
-      "self-controlled"
-    ],
+    "traits": ["mysterious", "reserved", "observant", "religious", "private", "self-controlled"],
     "zodiacSign": "Capricorn"
   },
   "us-171": {
@@ -4205,9 +3737,7 @@
     "ethnicity": "Latino",
     "economicClass": "lower",
     "educationLevel": "none",
-    "tags": [
-      "poor"
-    ],
+    "tags": ["poor"],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "traits": [
@@ -4233,15 +3763,7 @@
     "educationLevel": "college",
     "alignment": "Neutral-Good",
     "mbti": "ESFP",
-    "traits": [
-      "party-loving",
-      "impulsive",
-      "hedonistic",
-      "social",
-      "carefree",
-      "reckless",
-      "charismatic"
-    ],
+    "traits": ["party-loving", "impulsive", "hedonistic", "social", "carefree", "reckless", "charismatic"],
     "zodiacSign": "Leo"
   },
   "us-174": {
@@ -4256,15 +3778,7 @@
     "educationLevel": "high",
     "alignment": "Lawful-Evil",
     "mbti": "ESTP",
-    "traits": [
-      "sleazy",
-      "smug",
-      "smooth-talking",
-      "manipulative",
-      "flirtatious",
-      "vain",
-      "street-smart"
-    ],
+    "traits": ["sleazy", "smug", "smooth-talking", "manipulative", "flirtatious", "vain", "street-smart"],
     "zodiacSign": "Leo"
   },
   "us-175": {
@@ -4279,14 +3793,7 @@
     "educationLevel": "high",
     "alignment": "Lawful-Good",
     "mbti": "INFJ",
-    "traits": [
-      "short-tempered",
-      "protective",
-      "assertive",
-      "family-oriented",
-      "impatient",
-      "outspoken"
-    ],
+    "traits": ["short-tempered", "protective", "assertive", "family-oriented", "impatient", "outspoken"],
     "zodiacSign": "Pisces"
   },
   "us-176": {
@@ -4301,14 +3808,7 @@
     "educationLevel": "high",
     "alignment": "Neutral-Evil",
     "mbti": "ESTP",
-    "traits": [
-      "charismatic",
-      "fashion-forward",
-      "confident",
-      "social",
-      "outgoing",
-      "showy"
-    ],
+    "traits": ["charismatic", "fashion-forward", "confident", "social", "outgoing", "showy"],
     "zodiacSign": "Leo"
   },
   "us-177": {
@@ -4323,14 +3823,7 @@
     "educationLevel": "high",
     "alignment": "Lawful-Good",
     "mbti": "ESTJ",
-    "traits": [
-      "kind",
-      "protective",
-      "reliable",
-      "down-to-earth",
-      "empathetic",
-      "selfless"
-    ],
+    "traits": ["kind", "protective", "reliable", "down-to-earth", "empathetic", "selfless"],
     "zodiacSign": "Aries"
   },
   "us-178": {
@@ -4343,19 +3836,10 @@
     "ethnicity": "black",
     "economicClass": "upper",
     "educationLevel": "medium",
-    "tags": [
-      "rich"
-    ],
+    "tags": ["rich"],
     "alignment": "Chaotic-Good",
     "mbti": "ENFP",
-    "traits": [
-      "confident",
-      "creative",
-      "charismatic",
-      "bold",
-      "trendsetter",
-      "ambitious"
-    ],
+    "traits": ["confident", "creative", "charismatic", "bold", "trendsetter", "ambitious"],
     "zodiacSign": "Pisces"
   },
   "us-179": {
@@ -4370,14 +3854,7 @@
     "educationLevel": "high school",
     "alignment": "Lawful-Good",
     "mbti": "INTJ",
-    "traits": [
-      "playful",
-      "tech-savvy",
-      "introverted",
-      "competitive",
-      "cute",
-      "focused"
-    ],
+    "traits": ["playful", "tech-savvy", "introverted", "competitive", "cute", "focused"],
     "zodiacSign": "Virgo"
   },
   "us-180": {
@@ -4390,19 +3867,10 @@
     "ethnicity": "latino",
     "economicClass": "middle",
     "educationLevel": "unspecified",
-    "tags": [
-      "muscular"
-    ],
+    "tags": ["muscular"],
     "alignment": "Chaotic-Good",
     "mbti": "ESFP",
-    "traits": [
-      "charismatic",
-      "sensual",
-      "expressive",
-      "confident",
-      "romantic",
-      "energetic"
-    ],
+    "traits": ["charismatic", "sensual", "expressive", "confident", "romantic", "energetic"],
     "zodiacSign": "Leo"
   },
   "us-181": {
@@ -4415,19 +3883,10 @@
     "ethnicity": "white",
     "economicClass": "upper",
     "educationLevel": "high",
-    "tags": [
-      "rich"
-    ],
+    "tags": ["rich"],
     "alignment": "Lawful-Good",
     "mbti": "INTJ",
-    "traits": [
-      "eccentric",
-      "intellectual",
-      "elitist",
-      "observant",
-      "traditionalist",
-      "authoritative"
-    ],
+    "traits": ["eccentric", "intellectual", "elitist", "observant", "traditionalist", "authoritative"],
     "zodiacSign": "Capricorn"
   },
   "us-182": {
@@ -4442,14 +3901,7 @@
     "educationLevel": "basic",
     "alignment": "Lawful-Evil",
     "mbti": "INFJ",
-    "traits": [
-      "quiet",
-      "gentle",
-      "disciplined",
-      "hardworking",
-      "reserved",
-      "observant"
-    ],
+    "traits": ["quiet", "gentle", "disciplined", "hardworking", "reserved", "observant"],
     "zodiacSign": "Capricorn"
   },
   "us-183": {
@@ -4462,19 +3914,10 @@
     "ethnicity": "Latina",
     "economicClass": "lower",
     "educationLevel": "none",
-    "tags": [
-      "poor"
-    ],
+    "tags": ["poor"],
     "alignment": "Chaotic-Evil",
     "mbti": "INFP",
-    "traits": [
-      "resilient",
-      "tough",
-      "weary",
-      "resourceful",
-      "guarded",
-      "survivor"
-    ],
+    "traits": ["resilient", "tough", "weary", "resourceful", "guarded", "survivor"],
     "zodiacSign": "Pisces"
   },
   "us-184": {
@@ -4487,9 +3930,7 @@
     "ethnicity": "unspecified",
     "economicClass": "working",
     "educationLevel": "unspecified",
-    "tags": [
-      "muscular"
-    ],
+    "tags": ["muscular"],
     "alignment": "Chaotic-Neutral",
     "mbti": "ESFP",
     "traits": [
@@ -4515,14 +3956,7 @@
     "tags": [],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "traits": [
-      "hardworking",
-      "patient",
-      "resilient",
-      "down-to-earth",
-      "reliable",
-      "reserved"
-    ],
+    "traits": ["hardworking", "patient", "resilient", "down-to-earth", "reliable", "reserved"],
     "zodiacSign": "Capricorn"
   },
   "us-186": {
@@ -4537,14 +3971,7 @@
     "educationLevel": "basic",
     "alignment": "Lawful-Evil",
     "mbti": "ISTJ",
-    "traits": [
-      "food-obsessed",
-      "impulsive",
-      "expressive",
-      "comfort-seeking",
-      "anxious",
-      "good-natured"
-    ],
+    "traits": ["food-obsessed", "impulsive", "expressive", "comfort-seeking", "anxious", "good-natured"],
     "zodiacSign": "Aries"
   },
   "us-187": {
@@ -4559,14 +3986,7 @@
     "educationLevel": "basic",
     "alignment": "Chaotic-Evil",
     "mbti": "ESFJ",
-    "traits": [
-      "confident",
-      "attention-seeking",
-      "expressive",
-      "trend-driven",
-      "dramatic",
-      "self-assured"
-    ],
+    "traits": ["confident", "attention-seeking", "expressive", "trend-driven", "dramatic", "self-assured"],
     "zodiacSign": "Leo"
   },
   "us-188": {
@@ -4581,14 +4001,7 @@
     "educationLevel": "basic",
     "alignment": "Lawful-Neutral",
     "mbti": "ESFJ",
-    "traits": [
-      "hardworking",
-      "discreet",
-      "polite",
-      "observant",
-      "responsible",
-      "patient"
-    ],
+    "traits": ["hardworking", "discreet", "polite", "observant", "responsible", "patient"],
     "zodiacSign": "Cancer"
   },
   "us-189": {
@@ -4603,14 +4016,7 @@
     "educationLevel": "basic",
     "alignment": "Lawful-Evil",
     "mbti": "ESFJ",
-    "traits": [
-      "confident",
-      "warm",
-      "friendly",
-      "body-positive",
-      "calm",
-      "grounded"
-    ],
+    "traits": ["confident", "warm", "friendly", "body-positive", "calm", "grounded"],
     "zodiacSign": "Leo"
   },
   "us-190": {
@@ -4623,19 +4029,10 @@
     "ethnicity": "asian",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "lgbt"
-    ],
+    "tags": ["lgbt"],
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
-    "traits": [
-      "awkward",
-      "intelligent",
-      "shy",
-      "kind",
-      "thoughtful",
-      "introverted"
-    ],
+    "traits": ["awkward", "intelligent", "shy", "kind", "thoughtful", "introverted"],
     "zodiacSign": "Virgo"
   },
   "us-191": {
@@ -4650,15 +4047,7 @@
     "educationLevel": "basic",
     "alignment": "Neutral-Good",
     "mbti": "INFP",
-    "traits": [
-      "spiritual",
-      "calm",
-      "intuitive",
-      "grounded",
-      "mystical",
-      "gentle",
-      "observant"
-    ],
+    "traits": ["spiritual", "calm", "intuitive", "grounded", "mystical", "gentle", "observant"],
     "zodiacSign": "Pisces"
   },
   "us-192": {
@@ -4673,15 +4062,7 @@
     "educationLevel": "basic",
     "alignment": "Chaotic-Evil",
     "mbti": "INFP",
-    "traits": [
-      "mystical",
-      "intuitive",
-      "resilient",
-      "authoritative",
-      "observant",
-      "grounded",
-      "enigmatic"
-    ],
+    "traits": ["mystical", "intuitive", "resilient", "authoritative", "observant", "grounded", "enigmatic"],
     "zodiacSign": "Pisces"
   },
   "us-193": {
@@ -4696,15 +4077,7 @@
     "educationLevel": "college",
     "alignment": "Lawful-Good",
     "mbti": "INFJ",
-    "traits": [
-      "cultured",
-      "soft-spoken",
-      "curious",
-      "intelligent",
-      "kind",
-      "refined",
-      "observant"
-    ],
+    "traits": ["cultured", "soft-spoken", "curious", "intelligent", "kind", "refined", "observant"],
     "zodiacSign": "Pisces"
   },
   "us-194": {
@@ -4719,15 +4092,7 @@
     "educationLevel": "basic",
     "alignment": "Lawful-Evil",
     "mbti": "ESTP",
-    "traits": [
-      "insecure",
-      "awkward",
-      "quiet",
-      "sensitive",
-      "polite",
-      "introverted",
-      "well-meaning"
-    ],
+    "traits": ["insecure", "awkward", "quiet", "sensitive", "polite", "introverted", "well-meaning"],
     "zodiacSign": "Aries"
   },
   "us-195": {
@@ -4742,15 +4107,7 @@
     "educationLevel": "basic",
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "traits": [
-      "intimidating",
-      "stoic",
-      "loyal",
-      "aggressive",
-      "disciplined",
-      "silent",
-      "menacing"
-    ],
+    "traits": ["intimidating", "stoic", "loyal", "aggressive", "disciplined", "silent", "menacing"],
     "zodiacSign": "Aries"
   },
   "us-196": {
@@ -4765,15 +4122,7 @@
     "educationLevel": "basic",
     "alignment": "Lawful-Good",
     "mbti": "INFJ",
-    "traits": [
-      "resilient",
-      "gentle",
-      "hopeful",
-      "vulnerable",
-      "quiet",
-      "empathetic",
-      "strong-willed"
-    ],
+    "traits": ["resilient", "gentle", "hopeful", "vulnerable", "quiet", "empathetic", "strong-willed"],
     "zodiacSign": "Pisces"
   },
   "us-197": {
@@ -4786,9 +4135,7 @@
     "ethnicity": "asian",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "nerd"
-    ],
+    "tags": ["nerd"],
     "alignment": "Lawful-Good",
     "mbti": "INFJ",
     "traits": [
@@ -4813,9 +4160,7 @@
     "ethnicity": "latina",
     "economicClass": "lower",
     "educationLevel": "basic",
-    "tags": [
-      "religious"
-    ],
+    "tags": ["religious"],
     "alignment": "Lawful-Evil",
     "mbti": "ISFJ",
     "traits": [
@@ -4840,9 +4185,7 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "nerd"
-    ],
+    "tags": ["nerd"],
     "alignment": "Lawful-Good",
     "mbti": "INFJ",
     "traits": [
@@ -4867,9 +4210,7 @@
     "ethnicity": "white",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "lgbt"
-    ],
+    "tags": ["lgbt"],
     "alignment": "Neutral-Neutral",
     "mbti": "INFP",
     "traits": [
@@ -4896,12 +4237,7 @@
     "educationLevel": "basic",
     "alignment": "Chaotic-Neutral",
     "mbti": "ESTP",
-    "traits": [
-      "hardworking",
-      "blue-collar",
-      "short-tempered",
-      "foodie"
-    ],
+    "traits": ["hardworking", "blue-collar", "short-tempered", "foodie"],
     "zodiacSign": "Aries"
   },
   "us-202": {
@@ -4916,12 +4252,7 @@
     "educationLevel": "basic",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "nosy",
-      "gossip",
-      "vigilant",
-      "traditional"
-    ],
+    "traits": ["nosy", "gossip", "vigilant", "traditional"],
     "zodiacSign": ""
   },
   "us-203": {
@@ -4936,12 +4267,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "anxious",
-      "workaholic",
-      "perfectionist",
-      "bureaucrat"
-    ],
+    "traits": ["anxious", "workaholic", "perfectionist", "bureaucrat"],
     "zodiacSign": ""
   },
   "us-204": {
@@ -4954,17 +4280,10 @@
     "ethnicity": "Brazilian",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "muscular"
-    ],
+    "tags": ["muscular"],
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "athletic",
-      "disciplined",
-      "competitive",
-      "fitness"
-    ],
+    "traits": ["athletic", "disciplined", "competitive", "fitness"],
     "zodiacSign": ""
   },
   "us-205": {
@@ -4977,18 +4296,10 @@
     "ethnicity": "Brazilian",
     "economicClass": "upper",
     "educationLevel": "college",
-    "tags": [
-      "extroverted",
-      "religious"
-    ],
+    "tags": ["extroverted", "religious"],
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "loud",
-      "aggressive",
-      "opinionated",
-      "religious"
-    ],
+    "traits": ["loud", "aggressive", "opinionated", "religious"],
     "zodiacSign": ""
   },
   "us-206": {
@@ -5003,12 +4314,7 @@
     "educationLevel": "basic",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "skeptical",
-      "sarcastic",
-      "youth",
-      "indifferent"
-    ],
+    "traits": ["skeptical", "sarcastic", "youth", "indifferent"],
     "zodiacSign": ""
   },
   "us-207": {
@@ -5023,12 +4329,7 @@
     "educationLevel": "basic",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "artistic",
-      "musician",
-      "traditional",
-      "dramatic"
-    ],
+    "traits": ["artistic", "musician", "traditional", "dramatic"],
     "zodiacSign": ""
   },
   "us-208": {
@@ -5041,17 +4342,10 @@
     "ethnicity": "American",
     "economicClass": "middle",
     "educationLevel": "high",
-    "tags": [
-      "lgbt"
-    ],
+    "tags": ["lgbt"],
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "confident",
-      "rebellious",
-      "edgy",
-      "artistic"
-    ],
+    "traits": ["confident", "rebellious", "edgy", "artistic"],
     "zodiacSign": ""
   },
   "us-209": {
@@ -5066,12 +4360,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "charming",
-      "flashy",
-      "flirty",
-      "smooth-talker"
-    ],
+    "traits": ["charming", "flashy", "flirty", "smooth-talker"],
     "zodiacSign": ""
   },
   "us-210": {
@@ -5086,12 +4375,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "sassy",
-      "family-oriented",
-      "shrewd",
-      "gossip"
-    ],
+    "traits": ["sassy", "family-oriented", "shrewd", "gossip"],
     "zodiacSign": ""
   },
   "us-211": {
@@ -5106,12 +4390,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "anxious",
-      "overworked",
-      "stressed",
-      "bureaucrat"
-    ],
+    "traits": ["anxious", "overworked", "stressed", "bureaucrat"],
     "zodiacSign": ""
   },
   "us-212": {
@@ -5126,12 +4405,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "snobbish",
-      "gossip",
-      "materialistic",
-      "arrogant"
-    ],
+    "traits": ["snobbish", "gossip", "materialistic", "arrogant"],
     "zodiacSign": ""
   },
   "us-213": {
@@ -5146,12 +4420,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "performer",
-      "eccentric",
-      "nostalgic",
-      "artistic"
-    ],
+    "traits": ["performer", "eccentric", "nostalgic", "artistic"],
     "zodiacSign": ""
   },
   "us-214": {
@@ -5166,12 +4435,7 @@
     "educationLevel": "basic",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "strict",
-      "family-oriented",
-      "short-tempered",
-      "traditional"
-    ],
+    "traits": ["strict", "family-oriented", "short-tempered", "traditional"],
     "zodiacSign": ""
   },
   "us-215": {
@@ -5186,12 +4450,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "charismatic",
-      "manipulative",
-      "religious",
-      "eccentric"
-    ],
+    "traits": ["charismatic", "manipulative", "religious", "eccentric"],
     "zodiacSign": ""
   },
   "us-216": {
@@ -5206,12 +4465,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "logical",
-      "reserved",
-      "techie",
-      "introverted"
-    ],
+    "traits": ["logical", "reserved", "techie", "introverted"],
     "zodiacSign": ""
   },
   "us-217": {
@@ -5226,12 +4480,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "opinionated",
-      "patriot",
-      "stubborn",
-      "loud"
-    ],
+    "traits": ["opinionated", "patriot", "stubborn", "loud"],
     "zodiacSign": ""
   },
   "us-218": {
@@ -5246,12 +4495,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "flirty",
-      "glamorous",
-      "entrepreneurial",
-      "seductive"
-    ],
+    "traits": ["flirty", "glamorous", "entrepreneurial", "seductive"],
     "zodiacSign": ""
   },
   "us-219": {
@@ -5266,12 +4510,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "stylish",
-      "perfectionist",
-      "hardworking",
-      "trendy"
-    ],
+    "traits": ["stylish", "perfectionist", "hardworking", "trendy"],
     "zodiacSign": ""
   },
   "us-220": {
@@ -5284,17 +4523,10 @@
     "ethnicity": "Italian",
     "economicClass": "upper",
     "educationLevel": "college",
-    "tags": [
-      "lgbt"
-    ],
+    "tags": ["lgbt"],
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "extravagant",
-      "artistic",
-      "dramatic",
-      "flamboyant"
-    ],
+    "traits": ["extravagant", "artistic", "dramatic", "flamboyant"],
     "zodiacSign": ""
   },
   "us-221": {
@@ -5309,12 +4541,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "paranoid",
-      "resourceful",
-      "vigilant",
-      "solitary"
-    ],
+    "traits": ["paranoid", "resourceful", "vigilant", "solitary"],
     "zodiacSign": ""
   },
   "us-222": {
@@ -5327,17 +4554,10 @@
     "ethnicity": "American",
     "economicClass": "upper",
     "educationLevel": "college",
-    "tags": [
-      "rich"
-    ],
+    "tags": ["rich"],
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "cocky",
-      "ambitious",
-      "techie",
-      "materialistic"
-    ],
+    "traits": ["cocky", "ambitious", "techie", "materialistic"],
     "zodiacSign": ""
   },
   "us-223": {
@@ -5352,12 +4572,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "stubborn",
-      "short-tempered",
-      "blue-collar",
-      "opinionated"
-    ],
+    "traits": ["stubborn", "short-tempered", "blue-collar", "opinionated"],
     "zodiacSign": ""
   },
   "us-224": {
@@ -5372,12 +4587,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "quiet",
-      "indifferent",
-      "hardworking",
-      "youth"
-    ],
+    "traits": ["quiet", "indifferent", "hardworking", "youth"],
     "zodiacSign": ""
   },
   "us-225": {
@@ -5390,17 +4600,10 @@
     "ethnicity": "American",
     "economicClass": "upper",
     "educationLevel": "high",
-    "tags": [
-      "muscular"
-    ],
+    "tags": ["muscular"],
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "vain",
-      "confident",
-      "fitness",
-      "shallow"
-    ],
+    "traits": ["vain", "confident", "fitness", "shallow"],
     "zodiacSign": ""
   },
   "us-226": {
@@ -5415,12 +4618,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "caring",
-      "overworked",
-      "cautious",
-      "attentive"
-    ],
+    "traits": ["caring", "overworked", "cautious", "attentive"],
     "zodiacSign": ""
   },
   "us-227": {
@@ -5435,12 +4633,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "observant",
-      "skeptical",
-      "stylish",
-      "street-smart"
-    ],
+    "traits": ["observant", "skeptical", "stylish", "street-smart"],
     "zodiacSign": ""
   },
   "us-228": {
@@ -5455,12 +4648,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "reserved",
-      "tired",
-      "hardworking",
-      "modest"
-    ],
+    "traits": ["reserved", "tired", "hardworking", "modest"],
     "zodiacSign": ""
   },
   "us-229": {
@@ -5473,17 +4661,10 @@
     "ethnicity": "American",
     "economicClass": "upper",
     "educationLevel": "college",
-    "tags": [
-      "rich"
-    ],
+    "tags": ["rich"],
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "traditional",
-      "religious",
-      "family-oriented",
-      "polite"
-    ],
+    "traits": ["traditional", "religious", "family-oriented", "polite"],
     "zodiacSign": ""
   },
   "us-230": {
@@ -5496,18 +4677,10 @@
     "ethnicity": "Italian",
     "economicClass": "lower",
     "educationLevel": "college",
-    "tags": [
-      "poor",
-      "religious"
-    ],
+    "tags": ["poor", "religious"],
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "kind",
-      "religious",
-      "humble",
-      "peaceful"
-    ],
+    "traits": ["kind", "religious", "humble", "peaceful"],
     "zodiacSign": ""
   },
   "us-311": {
@@ -5520,17 +4693,10 @@
     "ethnicity": "Mexican",
     "economicClass": "lower",
     "educationLevel": "high",
-    "tags": [
-      "poor"
-    ],
+    "tags": ["poor"],
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "hardworking",
-      "anxious",
-      "blue-collar",
-      "street-smart"
-    ],
+    "traits": ["hardworking", "anxious", "blue-collar", "street-smart"],
     "zodiacSign": ""
   },
   "us-312": {
@@ -5545,12 +4711,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "animal-lover",
-      "hardworking",
-      "stressed",
-      "clumsy"
-    ],
+    "traits": ["animal-lover", "hardworking", "stressed", "clumsy"],
     "zodiacSign": ""
   },
   "us-313": {
@@ -5565,12 +4726,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "famous",
-      "secretive",
-      "glamorous",
-      "cautious"
-    ],
+    "traits": ["famous", "secretive", "glamorous", "cautious"],
     "zodiacSign": ""
   },
   "us-314": {
@@ -5585,12 +4741,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "artistic",
-      "edgy",
-      "tough",
-      "creative"
-    ],
+    "traits": ["artistic", "edgy", "tough", "creative"],
     "zodiacSign": ""
   },
   "us-315": {
@@ -5605,12 +4756,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "techie",
-      "stealthy",
-      "quiet",
-      "disciplined"
-    ],
+    "traits": ["techie", "stealthy", "quiet", "disciplined"],
     "zodiacSign": ""
   },
   "us-316": {
@@ -5625,12 +4771,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "tough",
-      "chain-smoker",
-      "no-nonsense",
-      "intimidating"
-    ],
+    "traits": ["tough", "chain-smoker", "no-nonsense", "intimidating"],
     "zodiacSign": ""
   },
   "us-317": {
@@ -5645,12 +4786,7 @@
     "educationLevel": "basic",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "shrewd",
-      "negotiator",
-      "flashy",
-      "gregarious"
-    ],
+    "traits": ["shrewd", "negotiator", "flashy", "gregarious"],
     "zodiacSign": ""
   },
   "us-318": {
@@ -5665,12 +4801,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "trendy",
-      "stylish",
-      "entrepreneurial",
-      "street-smart"
-    ],
+    "traits": ["trendy", "stylish", "entrepreneurial", "street-smart"],
     "zodiacSign": ""
   },
   "us-319": {
@@ -5685,12 +4816,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "partygoer",
-      "bohemian",
-      "casual",
-      "nightowl"
-    ],
+    "traits": ["partygoer", "bohemian", "casual", "nightowl"],
     "zodiacSign": ""
   },
   "us-320": {
@@ -5705,12 +4831,7 @@
     "educationLevel": "basic",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "nostalgic",
-      "flashy",
-      "washed-up",
-      "vain"
-    ],
+    "traits": ["nostalgic", "flashy", "washed-up", "vain"],
     "zodiacSign": ""
   },
   "us-321": {
@@ -5725,12 +4846,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "paranoid",
-      "conspiracy",
-      "eccentric",
-      "anxious"
-    ],
+    "traits": ["paranoid", "conspiracy", "eccentric", "anxious"],
     "zodiacSign": ""
   },
   "us-322": {
@@ -5745,12 +4861,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "hardworking",
-      "gentle",
-      "sweet",
-      "foodie"
-    ],
+    "traits": ["hardworking", "gentle", "sweet", "foodie"],
     "zodiacSign": ""
   },
   "us-323": {
@@ -5765,11 +4876,7 @@
     "educationLevel": "basic",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "paranoid",
-      "observant",
-      "tense"
-    ],
+    "traits": ["paranoid", "observant", "tense"],
     "zodiacSign": ""
   },
   "us-324": {
@@ -5784,12 +4891,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "rebellious",
-      "rocker",
-      "edgy",
-      "wild"
-    ],
+    "traits": ["rebellious", "rocker", "edgy", "wild"],
     "zodiacSign": ""
   },
   "us-325": {
@@ -5804,12 +4906,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "glamorous",
-      "confident",
-      "fashionable",
-      "charming"
-    ],
+    "traits": ["glamorous", "confident", "fashionable", "charming"],
     "zodiacSign": ""
   },
   "us-326": {
@@ -5822,17 +4919,10 @@
     "ethnicity": "Swedish",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "rich"
-    ],
+    "tags": ["rich"],
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "minimalist",
-      "calm",
-      "organized",
-      "reserved"
-    ],
+    "traits": ["minimalist", "calm", "organized", "reserved"],
     "zodiacSign": ""
   },
   "us-327": {
@@ -5845,17 +4935,10 @@
     "ethnicity": "Brazilian",
     "economicClass": "lower",
     "educationLevel": "high",
-    "tags": [
-      "poor"
-    ],
+    "tags": ["poor"],
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "street-smart",
-      "hardworking",
-      "impatient",
-      "fast"
-    ],
+    "traits": ["street-smart", "hardworking", "impatient", "fast"],
     "zodiacSign": ""
   },
   "us-328": {
@@ -5870,12 +4953,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "polite",
-      "dignified",
-      "formal",
-      "attentive"
-    ],
+    "traits": ["polite", "dignified", "formal", "attentive"],
     "zodiacSign": ""
   },
   "us-329": {
@@ -5890,13 +4968,7 @@
     "educationLevel": "basic",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "neurodivergent",
-      "gentle",
-      "eccentric",
-      "playful",
-      "innocent"
-    ],
+    "traits": ["neurodivergent", "gentle", "eccentric", "playful", "innocent"],
     "zodiacSign": ""
   },
   "us-330": {
@@ -5911,12 +4983,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "trendy",
-      "nightowl",
-      "music-lover",
-      "intense"
-    ],
+    "traits": ["trendy", "nightowl", "music-lover", "intense"],
     "zodiacSign": ""
   },
   "us-331": {
@@ -5931,12 +4998,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "strict",
-      "authoritative",
-      "short-tempered",
-      "vigilant"
-    ],
+    "traits": ["strict", "authoritative", "short-tempered", "vigilant"],
     "zodiacSign": ""
   },
   "us-332": {
@@ -5951,13 +5013,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "sociopathic",
-      "cold",
-      "calculating",
-      "secretive",
-      "disturbed"
-    ],
+    "traits": ["sociopathic", "cold", "calculating", "secretive", "disturbed"],
     "zodiacSign": ""
   },
   "us-333": {
@@ -5972,12 +5028,7 @@
     "educationLevel": "basic",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "street-smart",
-      "resourceful",
-      "opportunistic",
-      "persistent"
-    ],
+    "traits": ["street-smart", "resourceful", "opportunistic", "persistent"],
     "zodiacSign": ""
   },
   "us-334": {
@@ -5990,17 +5041,10 @@
     "ethnicity": "American",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "nerd"
-    ],
+    "tags": ["nerd"],
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "gamer",
-      "geek",
-      "obsessive",
-      "opinionated"
-    ],
+    "traits": ["gamer", "geek", "obsessive", "opinionated"],
     "zodiacSign": ""
   },
   "us-335": {
@@ -6013,17 +5057,10 @@
     "ethnicity": "American",
     "economicClass": "upper",
     "educationLevel": "college",
-    "tags": [
-      "rich"
-    ],
+    "tags": ["rich"],
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "snobbish",
-      "wealthy",
-      "fashionable",
-      "artistic"
-    ],
+    "traits": ["snobbish", "wealthy", "fashionable", "artistic"],
     "zodiacSign": ""
   },
   "us-336": {
@@ -6038,12 +5075,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "overworked",
-      "tired",
-      "resigned",
-      "workaholic"
-    ],
+    "traits": ["overworked", "tired", "resigned", "workaholic"],
     "zodiacSign": ""
   },
   "us-337": {
@@ -6058,12 +5090,7 @@
     "educationLevel": "basic",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "eccentric",
-      "cat-lover",
-      "solitary",
-      "quirky"
-    ],
+    "traits": ["eccentric", "cat-lover", "solitary", "quirky"],
     "zodiacSign": ""
   },
   "us-338": {
@@ -6078,12 +5105,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "traditional",
-      "nosy",
-      "judgmental",
-      "family-oriented"
-    ],
+    "traits": ["traditional", "nosy", "judgmental", "family-oriented"],
     "zodiacSign": ""
   },
   "us-339": {
@@ -6098,12 +5120,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "germaphobe",
-      "meticulous",
-      "strict",
-      "hardworking"
-    ],
+    "traits": ["germaphobe", "meticulous", "strict", "hardworking"],
     "zodiacSign": ""
   },
   "us-340": {
@@ -6116,17 +5133,10 @@
     "ethnicity": "Brazilian",
     "economicClass": "middle",
     "educationLevel": "high",
-    "tags": [
-      "muscular"
-    ],
+    "tags": ["muscular"],
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "muscular",
-      "cocky",
-      "fitness",
-      "shrewd"
-    ],
+    "traits": ["muscular", "cocky", "fitness", "shrewd"],
     "zodiacSign": ""
   },
   "us-341": {
@@ -6139,17 +5149,10 @@
     "ethnicity": "American",
     "economicClass": "middle",
     "educationLevel": "college",
-    "tags": [
-      "lgbt"
-    ],
+    "tags": ["lgbt"],
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "reserved",
-      "observant",
-      "independent",
-      "modest"
-    ],
+    "traits": ["reserved", "observant", "independent", "modest"],
     "zodiacSign": ""
   },
   "us-342": {
@@ -6164,12 +5167,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "hardworking",
-      "shrewd",
-      "meticulous",
-      "business-minded"
-    ],
+    "traits": ["hardworking", "shrewd", "meticulous", "business-minded"],
     "zodiacSign": ""
   },
   "us-343": {
@@ -6184,12 +5182,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "charming",
-      "flashy",
-      "flirty",
-      "vain"
-    ],
+    "traits": ["charming", "flashy", "flirty", "vain"],
     "zodiacSign": ""
   },
   "us-344": {
@@ -6202,17 +5195,10 @@
     "ethnicity": "Afro-American",
     "economicClass": "upper",
     "educationLevel": "high",
-    "tags": [
-      "rich"
-    ],
+    "tags": ["rich"],
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "flashy",
-      "wealthy",
-      "extravagant",
-      "authoritative"
-    ],
+    "traits": ["flashy", "wealthy", "extravagant", "authoritative"],
     "zodiacSign": ""
   },
   "us-345": {
@@ -6227,12 +5213,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "strict",
-      "disciplined",
-      "authoritative",
-      "traditional"
-    ],
+    "traits": ["strict", "disciplined", "authoritative", "traditional"],
     "zodiacSign": ""
   },
   "us-346": {
@@ -6247,12 +5228,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "rocker",
-      "experienced",
-      "laid-back",
-      "hardworking"
-    ],
+    "traits": ["rocker", "experienced", "laid-back", "hardworking"],
     "zodiacSign": ""
   },
   "us-347": {
@@ -6267,12 +5243,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "opportunistic",
-      "persistent",
-      "materialistic",
-      "outgoing"
-    ],
+    "traits": ["opportunistic", "persistent", "materialistic", "outgoing"],
     "zodiacSign": ""
   },
   "us-348": {
@@ -6287,12 +5258,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "bohemian",
-      "nature-lover",
-      "eccentric",
-      "peaceful"
-    ],
+    "traits": ["bohemian", "nature-lover", "eccentric", "peaceful"],
     "zodiacSign": ""
   },
   "us-349": {
@@ -6307,12 +5273,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "cheerful",
-      "caring",
-      "friendly",
-      "hardworking"
-    ],
+    "traits": ["cheerful", "caring", "friendly", "hardworking"],
     "zodiacSign": ""
   },
   "us-350": {
@@ -6325,17 +5286,10 @@
     "ethnicity": "American",
     "economicClass": "middle",
     "educationLevel": "high",
-    "tags": [
-      "lgbt"
-    ],
+    "tags": ["lgbt"],
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "dramatic",
-      "extravagant",
-      "performer",
-      "confident"
-    ],
+    "traits": ["dramatic", "extravagant", "performer", "confident"],
     "zodiacSign": ""
   },
   "us-351": {
@@ -6350,12 +5304,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "collector",
-      "reserved",
-      "nostalgic",
-      "obsessive"
-    ],
+    "traits": ["collector", "reserved", "nostalgic", "obsessive"],
     "zodiacSign": ""
   },
   "us-352": {
@@ -6370,12 +5319,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "meticulous",
-      "anxious",
-      "bookworm",
-      "quiet"
-    ],
+    "traits": ["meticulous", "anxious", "bookworm", "quiet"],
     "zodiacSign": ""
   },
   "us-353": {
@@ -6390,12 +5334,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "stylish",
-      "trendy",
-      "confident",
-      "youth"
-    ],
+    "traits": ["stylish", "trendy", "confident", "youth"],
     "zodiacSign": ""
   },
   "us-354": {
@@ -6410,12 +5349,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "flirty",
-      "trendy",
-      "glamorous",
-      "entrepreneurial"
-    ],
+    "traits": ["flirty", "trendy", "glamorous", "entrepreneurial"],
     "zodiacSign": ""
   },
   "us-355": {
@@ -6430,12 +5364,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "eccentric",
-      "secretive",
-      "quirky",
-      "deceitful"
-    ],
+    "traits": ["eccentric", "secretive", "quirky", "deceitful"],
     "zodiacSign": ""
   },
   "us-356": {
@@ -6450,12 +5379,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "disciplined",
-      "authoritative",
-      "experienced",
-      "tough"
-    ],
+    "traits": ["disciplined", "authoritative", "experienced", "tough"],
     "zodiacSign": ""
   },
   "us-357": {
@@ -6470,12 +5394,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "street-smart",
-      "resourceful",
-      "friendly",
-      "opportunistic"
-    ],
+    "traits": ["street-smart", "resourceful", "friendly", "opportunistic"],
     "zodiacSign": ""
   },
   "us-358": {
@@ -6490,12 +5409,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "street-smart",
-      "cautious",
-      "opportunistic",
-      "reserved"
-    ],
+    "traits": ["street-smart", "cautious", "opportunistic", "reserved"],
     "zodiacSign": ""
   },
   "us-359": {
@@ -6510,12 +5424,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "intense",
-      "ambitious",
-      "materialistic",
-      "eccentric"
-    ],
+    "traits": ["intense", "ambitious", "materialistic", "eccentric"],
     "zodiacSign": ""
   },
   "us-360": {
@@ -6530,12 +5439,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "gentle",
-      "quirky",
-      "creative",
-      "friendly"
-    ],
+    "traits": ["gentle", "quirky", "creative", "friendly"],
     "zodiacSign": ""
   },
   "us-361": {
@@ -6550,12 +5454,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "cheerful",
-      "health-conscious",
-      "enthusiastic",
-      "photogenic"
-    ],
+    "traits": ["cheerful", "health-conscious", "enthusiastic", "photogenic"],
     "zodiacSign": ""
   },
   "us-362": {
@@ -6570,12 +5469,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "calm",
-      "gentle",
-      "quiet",
-      "introverted"
-    ],
+    "traits": ["calm", "gentle", "quiet", "introverted"],
     "zodiacSign": ""
   },
   "us-363": {
@@ -6590,12 +5484,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "overworked",
-      "tired",
-      "patient",
-      "quiet"
-    ],
+    "traits": ["overworked", "tired", "patient", "quiet"],
     "zodiacSign": ""
   },
   "us-364": {
@@ -6610,12 +5499,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "charming",
-      "calm",
-      "professional",
-      "confident"
-    ],
+    "traits": ["charming", "calm", "professional", "confident"],
     "zodiacSign": ""
   },
   "us-365": {
@@ -6628,17 +5512,10 @@
     "ethnicity": "Afro-American",
     "economicClass": "middle",
     "educationLevel": "high",
-    "tags": [
-      "muscular"
-    ],
+    "tags": ["muscular"],
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "athletic",
-      "tough",
-      "disciplined",
-      "aggressive"
-    ],
+    "traits": ["athletic", "tough", "disciplined", "aggressive"],
     "zodiacSign": ""
   },
   "us-366": {
@@ -6653,12 +5530,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "trendy",
-      "eccentric",
-      "cheerful",
-      "stylish"
-    ],
+    "traits": ["trendy", "eccentric", "cheerful", "stylish"],
     "zodiacSign": ""
   },
   "us-367": {
@@ -6673,12 +5545,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "anxious",
-      "vigilant",
-      "observant",
-      "serious"
-    ],
+    "traits": ["anxious", "vigilant", "observant", "serious"],
     "zodiacSign": ""
   },
   "us-368": {
@@ -6693,12 +5560,7 @@
     "educationLevel": "basic",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "panicked",
-      "anxious",
-      "impulsive",
-      "reckless"
-    ],
+    "traits": ["panicked", "anxious", "impulsive", "reckless"],
     "zodiacSign": ""
   },
   "us-369": {
@@ -6713,12 +5575,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "anxious",
-      "observant",
-      "creative",
-      "overworked"
-    ],
+    "traits": ["anxious", "observant", "creative", "overworked"],
     "zodiacSign": ""
   },
   "us-370": {
@@ -6733,12 +5590,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "indifferent",
-      "tired",
-      "no-nonsense",
-      "hardworking"
-    ],
+    "traits": ["indifferent", "tired", "no-nonsense", "hardworking"],
     "zodiacSign": ""
   },
   "us-371": {
@@ -6753,12 +5605,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "intimidating",
-      "stealthy",
-      "tough",
-      "muscular"
-    ],
+    "traits": ["intimidating", "stealthy", "tough", "muscular"],
     "zodiacSign": ""
   },
   "us-372": {
@@ -6773,12 +5620,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "academic",
-      "neurotic",
-      "anxious",
-      "intellectual"
-    ],
+    "traits": ["academic", "neurotic", "anxious", "intellectual"],
     "zodiacSign": ""
   },
   "us-373": {
@@ -6793,12 +5635,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "casual",
-      "laid-back",
-      "rebellious",
-      "youthful"
-    ],
+    "traits": ["casual", "laid-back", "rebellious", "youthful"],
     "zodiacSign": ""
   },
   "us-374": {
@@ -6813,12 +5650,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "overworked",
-      "tired",
-      "cautious",
-      "hardworking"
-    ],
+    "traits": ["overworked", "tired", "cautious", "hardworking"],
     "zodiacSign": ""
   },
   "us-375": {
@@ -6833,12 +5665,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "tough",
-      "aggressive",
-      "shrewd",
-      "bold"
-    ],
+    "traits": ["tough", "aggressive", "shrewd", "bold"],
     "zodiacSign": ""
   },
   "us-376": {
@@ -6853,12 +5680,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "flexible",
-      "uncanny",
-      "performer",
-      "quiet"
-    ],
+    "traits": ["flexible", "uncanny", "performer", "quiet"],
     "zodiacSign": ""
   },
   "us-377": {
@@ -6873,12 +5695,7 @@
     "educationLevel": "basic",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "hardworking",
-      "meticulous",
-      "shrewd",
-      "traditional"
-    ],
+    "traits": ["hardworking", "meticulous", "shrewd", "traditional"],
     "zodiacSign": ""
   },
   "us-378": {
@@ -6893,12 +5710,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "heartbroken",
-      "dramatic",
-      "emotional",
-      "unstable"
-    ],
+    "traits": ["heartbroken", "dramatic", "emotional", "unstable"],
     "zodiacSign": ""
   },
   "us-379": {
@@ -6913,12 +5725,7 @@
     "educationLevel": "basic",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "eccentric",
-      "mystical",
-      "intense",
-      "dramatic"
-    ],
+    "traits": ["eccentric", "mystical", "intense", "dramatic"],
     "zodiacSign": ""
   },
   "us-380": {
@@ -6933,13 +5740,7 @@
     "educationLevel": "college",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "dramatic",
-      "manipulative",
-      "glamorous",
-      "scheming",
-      "vengeful"
-    ],
+    "traits": ["dramatic", "manipulative", "glamorous", "scheming", "vengeful"],
     "zodiacSign": ""
   },
   "us-381": {
@@ -6954,12 +5755,7 @@
     "educationLevel": "none",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "artificial",
-      "synthetic",
-      "silent",
-      "quirky"
-    ],
+    "traits": ["artificial", "synthetic", "silent", "quirky"],
     "zodiacSign": ""
   },
   "us-382": {
@@ -6974,12 +5770,7 @@
     "educationLevel": "none",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "artificial",
-      "logical",
-      "obedient",
-      "techie"
-    ],
+    "traits": ["artificial", "logical", "obedient", "techie"],
     "zodiacSign": ""
   },
   "us-383": {
@@ -6994,12 +5785,7 @@
     "educationLevel": "none",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "artificial",
-      "silent",
-      "creepy",
-      "unmoving"
-    ],
+    "traits": ["artificial", "silent", "creepy", "unmoving"],
     "zodiacSign": ""
   },
   "us-384": {
@@ -7014,12 +5800,7 @@
     "educationLevel": "none",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "inflatable",
-      "energetic",
-      "goofy",
-      "loud"
-    ],
+    "traits": ["inflatable", "energetic", "goofy", "loud"],
     "zodiacSign": ""
   },
   "us-385": {
@@ -7034,12 +5815,7 @@
     "educationLevel": "high",
     "alignment": "",
     "mbti": "",
-    "traits": [
-      "extraterrestrial",
-      "mysterious",
-      "quiet",
-      "observant"
-    ],
+    "traits": ["extraterrestrial", "mysterious", "quiet", "observant"],
     "zodiacSign": ""
   }
 }
