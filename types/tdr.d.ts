@@ -1,6 +1,6 @@
 // ==========================================
 // TDR TYPES
-// Version: 2.3.11
+// Version: 2.3.12
 // ==========================================
 
 // ==========================================
@@ -1426,6 +1426,7 @@ export type SuspectStyleVariant = 'gb' | 'rl' | 'px' | 'fx' | (string & NonNulla
 
 /**
  * Enforces a format like "85|-2|0.8" or "85|-2"
+ * (y-position percentage|angle in degrees|scale)
  */
 type SuspectPackedTransformString = `${number}|${number}|${number}` | `${number}|${number}`;
 

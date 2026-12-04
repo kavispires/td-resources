@@ -8266,8 +8266,8 @@
       "en": "the doll",
       "pt": "a boneca"
     },
-    "features": [],
-    "labelTransform": "87.5|0"
+    "features": ["longHair", "blondeHair", "pinkClothes", "bow", "lipstick"],
+    "labelTransform": "83.5|0"
   },
   "us-387": {
     "id": "us-387",
@@ -8285,8 +8285,8 @@
       "en": "the scarecrow",
       "pt": "o espantalho"
     },
-    "features": [],
-    "labelTransform": "87.5|0"
+    "features": ["blondeHair", "mediumHair", "redClothes", "blueClothes", "buttonShirt", "hat"],
+    "labelTransform": "83.5|0"
   },
   "us-388": {
     "id": "us-388",
@@ -8304,8 +8304,8 @@
       "en": "an artificial intelligence",
       "pt": "a inteligência artificial"
     },
-    "features": [],
-    "labelTransform": "86.5|0"
+    "features": ["noHairInfo", "avoidingCamera", "noAccessories"],
+    "labelTransform": "82.5|0"
   },
   "us-389": {
     "id": "us-389",
@@ -8323,8 +8323,8 @@
       "en": "the cardboard cutout",
       "pt": "o boneco de papelão"
     },
-    "features": [],
-    "labelTransform": "87.5|0"
+    "features": ["brownHair", "shortHair", "blueClothes", "showTeeth", "buttonShirt"],
+    "labelTransform": "83.5|0"
   },
   "us-390": {
     "id": "us-390",
@@ -8342,8 +8342,8 @@
       "en": "the Bigfoot-Yeti hybrid",
       "pt": "o híbrido de Pé Grande e Yeti"
     },
-    "features": [],
-    "labelTransform": "87|0"
+    "features": ["mediumHair", "brownHair", "beard", "avoidingCamera", "showTeeth", "noAccessories"],
+    "labelTransform": "83|0"
   },
   "us-391": {
     "id": "us-391",
@@ -8371,7 +8371,7 @@
       "blueClothes",
       "hairTie"
     ],
-    "labelTransform": "87|1"
+    "labelTransform": "83|-1"
   },
   "us-392": {
     "id": "us-392",
@@ -8399,7 +8399,7 @@
       "shortHair",
       "brownHair"
     ],
-    "labelTransform": "86|0"
+    "labelTransform": "82|0"
   },
   "us-393": {
     "id": "us-393",
@@ -8428,7 +8428,7 @@
       "patternedShirt",
       "purpleClothes"
     ],
-    "labelTransform": "87|1"
+    "labelTransform": "83|-1"
   },
   "us-394": {
     "id": "us-394",
@@ -8447,7 +8447,7 @@
       "pt": "a soldada"
     },
     "features": ["hat", "shortHair", "blackHair", "greenClothes", "brownClothes", "patternedShirt"],
-    "labelTransform": "86.5|1"
+    "labelTransform": "82.5|-1"
   },
   "us-395": {
     "id": "us-395",
@@ -8474,7 +8474,7 @@
       "earrings",
       "lipstick"
     ],
-    "labelTransform": "87|1"
+    "labelTransform": "83|-1"
   },
   "us-396": {
     "id": "us-396",
@@ -8493,7 +8493,7 @@
       "pt": "a assassina"
     },
     "features": ["longHair", "blackHair", "lipstick", "avoidingCamera", "zipper", "blackClothes", "earrings"],
-    "labelTransform": "86|-1"
+    "labelTransform": "82|1"
   },
   "us-397": {
     "id": "us-397",
@@ -8522,7 +8522,7 @@
       "greenClothes",
       "buttonShirt"
     ],
-    "labelTransform": "86|1"
+    "labelTransform": "82|-1"
   },
   "us-398": {
     "id": "us-398",
@@ -8541,7 +8541,7 @@
       "pt": "a moça com o corte de cabelo horrível"
     },
     "features": ["shortHair", "brownHair", "earrings", "lipstick", "purpleClothes"],
-    "labelTransform": "85|1"
+    "labelTransform": "81|-1"
   },
   "us-399": {
     "id": "us-399",
@@ -8570,7 +8570,7 @@
       "necklace",
       "shortHair"
     ],
-    "labelTransform": "87.5|0"
+    "labelTransform": "83.5|0"
   },
   "us-400": {
     "id": "us-400",
@@ -8598,7 +8598,7 @@
       "redClothes",
       "buttonShirt"
     ],
-    "labelTransform": "86|1"
+    "labelTransform": "82|-1"
   },
   "us-401": {
     "id": "us-401",
@@ -8626,7 +8626,7 @@
       "greenClothes",
       "noAccessories"
     ],
-    "labelTransform": "86|1"
+    "labelTransform": "82|-1"
   },
   "us-402": {
     "id": "us-402",
@@ -8654,7 +8654,7 @@
       "hairTie",
       "orangeClothes"
     ],
-    "labelTransform": "85|0"
+    "labelTransform": "81|0"
   },
   "us-403": {
     "id": "us-403",
@@ -8682,7 +8682,7 @@
       "suspenders",
       "yellowClothes"
     ],
-    "labelTransform": "85.5|1"
+    "labelTransform": "81.5|-1"
   },
   "us-404": {
     "id": "us-404",
@@ -8709,7 +8709,7 @@
       "beigeClothes",
       "showTeeth"
     ],
-    "labelTransform": "86.5|0"
+    "labelTransform": "82.5|0"
   },
   "us-405": {
     "id": "us-405",
@@ -8745,7 +8745,7 @@
       "necklace",
       "whiteShirt"
     ],
-    "labelTransform": "87|0"
+    "labelTransform": "83|0"
   },
   "us-406": {
     "id": "us-406",
@@ -8772,7 +8772,7 @@
       "avoidingCamera",
       "greenClothes"
     ],
-    "labelTransform": "85.5|-1"
+    "labelTransform": "81.5|1"
   },
   "us-407": {
     "id": "us-407",
@@ -8791,7 +8791,7 @@
       "pt": "o gêmeo com cicatriz"
     },
     "features": ["shortHair", "brownHair", "avoidingCamera", "noAccessories", "whiteShirt", "redClothes"],
-    "labelTransform": "85.5|1"
+    "labelTransform": "81.5|-1"
   },
   "us-408": {
     "id": "us-408",
@@ -8818,7 +8818,7 @@
       "blondeHair",
       "wearingFlowers"
     ],
-    "labelTransform": "87.5|0"
+    "labelTransform": "83.5|0"
   },
   "us-409": {
     "id": "us-409",
@@ -8848,7 +8848,7 @@
       "buttonShirt",
       "whiteShirt"
     ],
-    "labelTransform": "87|0"
+    "labelTransform": "83|0"
   },
   "us-410": {
     "id": "us-410",
@@ -8876,7 +8876,7 @@
       "earrings",
       "blackClothes"
     ],
-    "labelTransform": "87|0"
+    "labelTransform": "83|0"
   },
   "us-411": {
     "id": "us-411",
@@ -8907,7 +8907,7 @@
       "brownClothes",
       "showTeeth"
     ],
-    "labelTransform": "86.5|0"
+    "labelTransform": "82.5|0"
   },
   "us-412": {
     "id": "us-412",
@@ -8936,7 +8936,7 @@
       "holdingSomething",
       "earrings"
     ],
-    "labelTransform": "87.5|0"
+    "labelTransform": "83.5|0"
   },
   "us-413": {
     "id": "us-413",
@@ -8964,7 +8964,7 @@
       "buttonShirt",
       "purpleClothes"
     ],
-    "labelTransform": "87.5|0"
+    "labelTransform": "83.5|0"
   },
   "us-414": {
     "id": "us-414",
@@ -8991,7 +8991,7 @@
       "holdingSomething",
       "lipstick"
     ],
-    "labelTransform": "83.5|1"
+    "labelTransform": "79.5|-1"
   },
   "us-415": {
     "id": "us-415",
@@ -9018,7 +9018,7 @@
       "earrings",
       "glasses"
     ],
-    "labelTransform": "85|0"
+    "labelTransform": "81|0"
   },
   "us-416": {
     "id": "us-416",
@@ -9046,7 +9046,7 @@
       "avoidingCamera",
       "blackClothes"
     ],
-    "labelTransform": "85|0"
+    "labelTransform": "81|0"
   },
   "us-417": {
     "id": "us-417",
@@ -9077,7 +9077,7 @@
       "buttonShirt",
       "necklace"
     ],
-    "labelTransform": "86|1"
+    "labelTransform": "82|-1"
   },
   "us-418": {
     "id": "us-418",
@@ -9107,7 +9107,7 @@
       "greenClothes",
       "buttonShirt"
     ],
-    "labelTransform": "84.5|0"
+    "labelTransform": "80.5|0"
   },
   "us-419": {
     "id": "us-419",
@@ -9136,7 +9136,7 @@
       "showTeeth",
       "beard"
     ],
-    "labelTransform": "84.5|0"
+    "labelTransform": "80.5|0"
   },
   "us-420": {
     "id": "us-420",
@@ -9168,6 +9168,6 @@
       "redClothes",
       "yellowClothes"
     ],
-    "labelTransform": "85|0"
+    "labelTransform": "81|0"
   }
 }
