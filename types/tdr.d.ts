@@ -1,6 +1,6 @@
 // ==========================================
 // TDR TYPES
-// Version: 2.3.2
+// Version: 2.3.10
 // ==========================================
 
 // ==========================================
@@ -1591,20 +1591,23 @@ export type SuspectExtendedInfoData = {
     | (string & NonNullable<unknown>);
   /**
    * Sexual orientation of the suspect
+   * @deprecated No longer included in suspects-extended-info.
    */
-  sexualOrientation: 'straight' | 'gay' | 'bisexual' | 'other' | (string & NonNullable<unknown>);
+  sexualOrientation?: 'straight' | 'gay' | 'bisexual' | 'other' | (string & NonNullable<unknown>);
   /**
    * Ethnicity of the suspect
    */
   ethnicity: string;
   /**
    * Economic class of the suspect
+   * @deprecated No longer included in suspects-extended-info.
    */
-  economicClass: 'lower' | 'middle' | 'upper' | (string & NonNullable<unknown>);
+  economicClass?: 'lower' | 'middle' | 'upper' | (string & NonNullable<unknown>);
   /**
    * Education level of the suspect
+   * @deprecated No longer included in suspects-extended-info.
    */
-  educationLevel: 'none' | 'basic' | 'college' | 'high' | (string & NonNullable<unknown>);
+  educationLevel?: 'none' | 'basic' | 'college' | 'high' | (string & NonNullable<unknown>);
   /**
    * Tags for the suspect (e.g. religious, athletic, artistic, drunk, gamer, foodie, etc.)
    */
