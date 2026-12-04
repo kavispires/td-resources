@@ -1,6 +1,6 @@
 // ==========================================
 // TDR TYPES
-// Version: 2.3.10
+// Version: 2.3.11
 // ==========================================
 
 // ==========================================
@@ -1477,6 +1477,7 @@ export type SuspectCardData = {
    * The age range of the suspect
    */
   age:
+    | '0'
     | '0-10'
     | '18-21'
     | '21-30'
@@ -1538,7 +1539,7 @@ export type SuspectExtendedInfoData = {
    */
   occupation: string;
   /**
-   * MBTI personality type of the suspect
+   * MBTI personality type of the suspect (auto-inferred from testimonies)
    */
   mbti:
     | 'INTJ'
@@ -1559,7 +1560,7 @@ export type SuspectExtendedInfoData = {
     | 'ESFP'
     | (string & NonNullable<unknown>);
   /**
-   * Zodiac sign of the suspect
+   * Zodiac sign of the suspect (auto-inferred from testimonies)
    */
   zodiacSign:
     | 'aries'
@@ -1576,7 +1577,7 @@ export type SuspectExtendedInfoData = {
     | 'pisces'
     | (string & NonNullable<unknown>);
   /**
-   * Alignment of the suspect
+   * Alignment of the suspect (auto-inferred from testimonies)
    */
   alignment:
     | 'lawful-good'
