@@ -6,10 +6,13 @@
     "animal": "Great Horned Owl",
     "occupation": "creative writing teacher",
     "ethnicity": "black",
-    "tags": ["college", "introverted"],
+    "tags": [
+      "college",
+      "introverted"
+    ],
     "alignment": "Lawful-Good",
     "mbti": "INTJ",
-    "zodiacSign": "Virgo"
+    "zodiacSign": "Capricorn"
   },
   "us-002": {
     "id": "us-002",
@@ -18,7 +21,9 @@
     "animal": "Whippet",
     "occupation": "office administrative assistant",
     "ethnicity": "black",
-    "tags": ["whiteCollar"],
+    "tags": [
+      "whiteCollar"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
     "zodiacSign": "Capricorn"
@@ -41,7 +46,9 @@
     "animal": "Hyena",
     "occupation": "retired handyman who snoops on everyone",
     "ethnicity": "white",
-    "tags": ["creepy"],
+    "tags": [
+      "creepy"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "zodiacSign": "Aries"
@@ -53,7 +60,11 @@
     "animal": "Cheetah",
     "occupation": "competitive snowboarder",
     "ethnicity": "white",
-    "tags": ["extroverted", "sports", "upperClass"],
+    "tags": [
+      "extroverted",
+      "sports",
+      "upperClass"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "zodiacSign": "Aries"
@@ -65,8 +76,11 @@
     "animal": "Doberman Pinscher",
     "occupation": "gym instructor and former college athlete",
     "ethnicity": "white",
-    "tags": ["extroverted", "sports"],
-    "alignment": "Neutral-Evil",
+    "tags": [
+      "extroverted",
+      "sports"
+    ],
+    "alignment": "Chaotic-Evil",
     "mbti": "ESTP",
     "zodiacSign": "Aries"
   },
@@ -77,7 +91,10 @@
     "animal": "Field Mouse",
     "occupation": "high school academic tutor",
     "ethnicity": "white",
-    "tags": ["introverted", "nerd"],
+    "tags": [
+      "introverted",
+      "nerd"
+    ],
     "alignment": "Lawful-Good",
     "mbti": "INTJ",
     "zodiacSign": "Virgo"
@@ -89,7 +106,7 @@
     "animal": "Walrus",
     "occupation": "retired postal worker",
     "ethnicity": "black",
-    "alignment": "Lawful-Evil",
+    "alignment": "Lawful-Good",
     "mbti": "ISTJ",
     "zodiacSign": "Capricorn"
   },
@@ -111,7 +128,9 @@
     "animal": "Badger",
     "occupation": "carpenter",
     "ethnicity": "white",
-    "tags": ["introverted"],
+    "tags": [
+      "introverted"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
     "zodiacSign": "Capricorn"
@@ -145,9 +164,9 @@
     "animal": "Siamese Cat",
     "occupation": "yoga instructor and crystal healer",
     "ethnicity": "asian",
-    "alignment": "Lawful-Good",
+    "alignment": "Lawful-Neutral",
     "mbti": "INFJ",
-    "zodiacSign": "Pisces"
+    "zodiacSign": "Undefined"
   },
   "us-014": {
     "id": "us-014",
@@ -156,7 +175,9 @@
     "animal": "Chameleon",
     "occupation": "part-time convenience store clerk",
     "ethnicity": "white",
-    "tags": ["introverted"],
+    "tags": [
+      "introverted"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
     "zodiacSign": "Capricorn"
@@ -168,7 +189,9 @@
     "animal": "Basset Hound",
     "occupation": "retired mechanic",
     "ethnicity": "white",
-    "tags": ["introverted"],
+    "tags": [
+      "introverted"
+    ],
     "alignment": "Lawful-Good",
     "mbti": "INTJ",
     "zodiacSign": "Cancer"
@@ -181,8 +204,8 @@
     "occupation": "interior designer",
     "ethnicity": "Indian",
     "alignment": "Lawful-Good",
-    "mbti": "ENFJ",
-    "zodiacSign": "Leo"
+    "mbti": "INFJ",
+    "zodiacSign": "Capricorn"
   },
   "us-017": {
     "id": "us-017",
@@ -191,7 +214,9 @@
     "animal": "Quokka",
     "occupation": "assistant baker at his family's bakery",
     "ethnicity": "latino",
-    "tags": ["introverted"],
+    "tags": [
+      "introverted"
+    ],
     "alignment": "Lawful-Good",
     "mbti": "ISFJ",
     "zodiacSign": "Cancer"
@@ -214,9 +239,11 @@
     "animal": "Silver Fox",
     "occupation": "corporate executive and public speaker",
     "ethnicity": "white",
-    "tags": ["rich"],
+    "tags": [
+      "rich"
+    ],
     "alignment": "Lawful-Evil",
-    "mbti": "ESTJ",
+    "mbti": "ISTJ",
     "zodiacSign": "Capricorn"
   },
   "us-020": {
@@ -238,7 +265,7 @@
     "occupation": "housewife",
     "ethnicity": "middle-eastern",
     "alignment": "Lawful-Good",
-    "mbti": "ISFJ",
+    "mbti": "ISTJ",
     "zodiacSign": "Capricorn"
   },
   "us-022": {
@@ -249,7 +276,7 @@
     "occupation": "fast-food cashier",
     "ethnicity": "black",
     "alignment": "Chaotic-Evil",
-    "mbti": "ESTP",
+    "mbti": "ESFP",
     "zodiacSign": "Sagittarius"
   },
   "us-023": {
@@ -281,7 +308,9 @@
     "animal": "White Poodle",
     "occupation": "philanthropist",
     "ethnicity": "caucasian",
-    "tags": ["rich"],
+    "tags": [
+      "rich"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "ENTJ",
     "zodiacSign": "Capricorn"
@@ -293,7 +322,9 @@
     "animal": "St. Bernard",
     "occupation": "sports coach",
     "ethnicity": "caucasian",
-    "tags": ["sports"],
+    "tags": [
+      "sports"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "zodiacSign": "Capricorn"
@@ -317,8 +348,8 @@
     "occupation": "kindergarten teacher",
     "ethnicity": "caucasian",
     "alignment": "Lawful-Good",
-    "mbti": "ENFJ",
-    "zodiacSign": "Leo"
+    "mbti": "INFJ",
+    "zodiacSign": "Cancer"
   },
   "us-029": {
     "id": "us-029",
@@ -327,9 +358,11 @@
     "animal": "Grizzly Bear",
     "occupation": "office worker",
     "ethnicity": "black",
-    "tags": ["introverted"],
+    "tags": [
+      "introverted"
+    ],
     "alignment": "Lawful-Good",
-    "mbti": "ISTJ",
+    "mbti": "ISFJ",
     "zodiacSign": "Virgo"
   },
   "us-030": {
@@ -339,7 +372,9 @@
     "animal": "German Shepherd",
     "occupation": "chief executive officer",
     "ethnicity": "white",
-    "tags": ["rich"],
+    "tags": [
+      "rich"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "zodiacSign": "Capricorn"
@@ -362,10 +397,12 @@
     "animal": "Raven",
     "occupation": "administrative assistant",
     "ethnicity": "white",
-    "tags": ["extroverted"],
+    "tags": [
+      "extroverted"
+    ],
     "alignment": "Lawful-Evil",
-    "mbti": "ESFJ",
-    "zodiacSign": "Leo"
+    "mbti": "ENTJ",
+    "zodiacSign": "Gemini"
   },
   "us-033": {
     "id": "us-033",
@@ -375,7 +412,7 @@
     "occupation": "office clerk",
     "ethnicity": "latino",
     "alignment": "Lawful-Evil",
-    "mbti": "ESTJ",
+    "mbti": "ISTJ",
     "zodiacSign": "Capricorn"
   },
   "us-034": {
@@ -385,10 +422,12 @@
     "animal": "Mandrill",
     "occupation": "mechanic",
     "ethnicity": "black",
-    "tags": ["extroverted"],
+    "tags": [
+      "extroverted"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "zodiacSign": "Aries"
+    "zodiacSign": "Leo"
   },
   "us-035": {
     "id": "us-035",
@@ -408,7 +447,9 @@
     "animal": "Black Panther",
     "occupation": "accountant",
     "ethnicity": "asian",
-    "tags": ["introverted"],
+    "tags": [
+      "introverted"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
     "zodiacSign": "Capricorn"
@@ -431,7 +472,7 @@
     "animal": "Harp Seal",
     "occupation": "administrative assistant",
     "ethnicity": "chinese",
-    "alignment": "Lawful-Evil",
+    "alignment": "Lawful-Good",
     "mbti": "ISFJ",
     "zodiacSign": "Capricorn"
   },
@@ -455,7 +496,7 @@
     "ethnicity": "black",
     "alignment": "Lawful-Good",
     "mbti": "ESFJ",
-    "zodiacSign": "Taurus"
+    "zodiacSign": "Cancer"
   },
   "us-041": {
     "id": "us-041",
@@ -475,9 +516,11 @@
     "animal": "Fennec Fox",
     "occupation": "marketing consultant",
     "ethnicity": "white",
-    "tags": ["extroverted"],
-    "alignment": "Lawful-Good",
-    "mbti": "ISFJ",
+    "tags": [
+      "extroverted"
+    ],
+    "alignment": "Lawful-Neutral",
+    "mbti": "ENFJ",
     "zodiacSign": "Leo"
   },
   "us-043": {
@@ -488,7 +531,7 @@
     "occupation": "administrative assistant",
     "ethnicity": "latina",
     "alignment": "Lawful-Evil",
-    "mbti": "ISFJ",
+    "mbti": "INFJ",
     "zodiacSign": "Cancer"
   },
   "us-044": {
@@ -498,7 +541,7 @@
     "animal": "Mountain Goat",
     "occupation": "archivist",
     "ethnicity": "white",
-    "alignment": "Lawful-Evil",
+    "alignment": "Lawful-Good",
     "mbti": "INTJ",
     "zodiacSign": "Capricorn"
   },
@@ -509,9 +552,11 @@
     "animal": "Cockatiel",
     "occupation": "retired homemaker",
     "ethnicity": "white",
-    "tags": ["extroverted"],
+    "tags": [
+      "extroverted"
+    ],
     "alignment": "Lawful-Good",
-    "mbti": "ESTJ",
+    "mbti": "ISFJ",
     "zodiacSign": "Capricorn"
   },
   "us-046": {
@@ -523,7 +568,7 @@
     "ethnicity": "latino",
     "alignment": "Neutral-Evil",
     "mbti": "ESTP",
-    "zodiacSign": "Undefined"
+    "zodiacSign": "Leo"
   },
   "us-047": {
     "id": "us-047",
@@ -532,7 +577,9 @@
     "animal": "Wild Boar",
     "occupation": "motorcycle mechanic",
     "ethnicity": "white",
-    "tags": ["extroverted"],
+    "tags": [
+      "extroverted"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "zodiacSign": "Aries"
@@ -545,8 +592,8 @@
     "occupation": "human rights advocate",
     "ethnicity": "black",
     "alignment": "Lawful-Good",
-    "mbti": "ENFJ",
-    "zodiacSign": "Pisces"
+    "mbti": "INFJ",
+    "zodiacSign": "Gemini"
   },
   "us-049": {
     "id": "us-049",
@@ -555,7 +602,9 @@
     "animal": "Borzoi",
     "occupation": "socialite",
     "ethnicity": "white",
-    "tags": ["rich"],
+    "tags": [
+      "rich"
+    ],
     "alignment": "Lawful-Good",
     "mbti": "ESFJ",
     "zodiacSign": "Leo"
@@ -567,7 +616,9 @@
     "animal": "Bull Terrier",
     "occupation": "graphic designer",
     "ethnicity": "white",
-    "tags": ["lgbt"],
+    "tags": [
+      "lgbt"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "ENFJ",
     "zodiacSign": "Leo"
@@ -590,7 +641,7 @@
     "animal": "Rottweiler",
     "occupation": "pagode musician",
     "ethnicity": "latino",
-    "alignment": "Lawful-Evil",
+    "alignment": "Chaotic-Evil",
     "mbti": "ESTP",
     "zodiacSign": "Aries"
   },
@@ -602,7 +653,7 @@
     "occupation": "office worker",
     "ethnicity": "asian",
     "alignment": "Lawful-Evil",
-    "mbti": "ESTJ",
+    "mbti": "INTJ",
     "zodiacSign": "Capricorn"
   },
   "us-054": {
@@ -612,7 +663,9 @@
     "animal": "Tiger",
     "occupation": "investment analyst",
     "ethnicity": "white",
-    "tags": ["extroverted"],
+    "tags": [
+      "extroverted"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "zodiacSign": "Leo"
@@ -624,10 +677,12 @@
     "animal": "Flamingo",
     "occupation": "craft store worker",
     "ethnicity": "white",
-    "tags": ["extroverted"],
+    "tags": [
+      "extroverted"
+    ],
     "alignment": "Lawful-Good",
     "mbti": "ENFJ",
-    "zodiacSign": "Gemini"
+    "zodiacSign": "Pisces"
   },
   "us-056": {
     "id": "us-056",
@@ -637,7 +692,7 @@
     "occupation": "stay-at-home parent",
     "ethnicity": "white",
     "alignment": "Lawful-Good",
-    "mbti": "ISFJ",
+    "mbti": "ESTJ",
     "zodiacSign": "Cancer"
   },
   "us-057": {
@@ -648,8 +703,8 @@
     "occupation": "retired arts administrator",
     "ethnicity": "white",
     "alignment": "Lawful-Good",
-    "mbti": "ISFJ",
-    "zodiacSign": "Taurus"
+    "mbti": "INFJ",
+    "zodiacSign": "Undefined"
   },
   "us-058": {
     "id": "us-058",
@@ -669,7 +724,7 @@
     "animal": "Manatee",
     "occupation": "university administrator",
     "ethnicity": "white",
-    "alignment": "Lawful-Good",
+    "alignment": "Lawful-Neutral",
     "mbti": "ISTJ",
     "zodiacSign": "Capricorn"
   },
@@ -680,7 +735,9 @@
     "animal": "Meerkat",
     "occupation": "graphic designer",
     "ethnicity": "white",
-    "tags": ["extroverted"],
+    "tags": [
+      "extroverted"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "zodiacSign": "Aries"
@@ -692,7 +749,9 @@
     "animal": "Golden Lion Tamarin",
     "occupation": "street artisan",
     "ethnicity": "white",
-    "tags": ["extroverted"],
+    "tags": [
+      "extroverted"
+    ],
     "alignment": "Chaotic-Good",
     "mbti": "ENFP",
     "zodiacSign": "Sagittarius"
@@ -704,9 +763,11 @@
     "animal": "Cocker Spaniel",
     "occupation": "office clerk",
     "ethnicity": "latino",
-    "tags": ["introverted"],
+    "tags": [
+      "introverted"
+    ],
     "alignment": "Lawful-Good",
-    "mbti": "ISFJ",
+    "mbti": "ISTJ",
     "zodiacSign": "Cancer"
   },
   "us-063": {
@@ -740,7 +801,7 @@
     "ethnicity": "filipino",
     "alignment": "Lawful-Good",
     "mbti": "ESTJ",
-    "zodiacSign": "Aries"
+    "zodiacSign": "Undefined"
   },
   "us-066": {
     "id": "us-066",
@@ -782,9 +843,9 @@
     "animal": "Ferret",
     "occupation": "odd-jobs worker",
     "ethnicity": "white",
-    "alignment": "Chaotic-Evil",
+    "alignment": "Neutral-Evil",
     "mbti": "ESTP",
-    "zodiacSign": "Aries"
+    "zodiacSign": "Sagittarius"
   },
   "us-070": {
     "id": "us-070",
@@ -795,7 +856,7 @@
     "ethnicity": "white",
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "zodiacSign": "Capricorn"
+    "zodiacSign": "Taurus"
   },
   "us-071": {
     "id": "us-071",
@@ -815,7 +876,9 @@
     "animal": "Greyhound",
     "occupation": "warehouse associate",
     "ethnicity": "mixed asian-black",
-    "tags": ["introverted"],
+    "tags": [
+      "introverted"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "zodiacSign": "Capricorn"
@@ -872,7 +935,7 @@
     "occupation": "chef",
     "ethnicity": "japanese",
     "alignment": "Lawful-Evil",
-    "mbti": "ISTJ",
+    "mbti": "ESTJ",
     "zodiacSign": "Capricorn"
   },
   "us-078": {
@@ -893,10 +956,12 @@
     "animal": "Panda",
     "occupation": "office administrator",
     "ethnicity": "white",
-    "tags": ["lgbt"],
-    "alignment": "Lawful-Evil",
-    "mbti": "ESTJ",
-    "zodiacSign": "Capricorn"
+    "tags": [
+      "lgbt"
+    ],
+    "alignment": "Neutral-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Aries"
   },
   "us-080": {
     "id": "us-080",
@@ -949,7 +1014,9 @@
     "animal": "Brown Bear",
     "occupation": "customer support associate",
     "ethnicity": "white",
-    "tags": ["extroverted"],
+    "tags": [
+      "extroverted"
+    ],
     "alignment": "Lawful-Good",
     "mbti": "ESTJ",
     "zodiacSign": "Aries"
@@ -973,7 +1040,7 @@
     "occupation": "geisha",
     "ethnicity": "japanese",
     "alignment": "Lawful-Good",
-    "mbti": "INTJ",
+    "mbti": "INFJ",
     "zodiacSign": "Capricorn"
   },
   "us-087": {
@@ -983,10 +1050,12 @@
     "animal": "Chipmunk",
     "occupation": "exchange student",
     "ethnicity": "white",
-    "tags": ["extroverted"],
+    "tags": [
+      "extroverted"
+    ],
     "alignment": "Lawful-Good",
     "mbti": "INFP",
-    "zodiacSign": "Leo"
+    "zodiacSign": "Pisces"
   },
   "us-088": {
     "id": "us-088",
@@ -997,7 +1066,7 @@
     "ethnicity": "white",
     "alignment": "Lawful-Good",
     "mbti": "ESTJ",
-    "zodiacSign": "Leo"
+    "zodiacSign": "Capricorn"
   },
   "us-089": {
     "id": "us-089",
@@ -1007,7 +1076,7 @@
     "occupation": "office professional",
     "ethnicity": "black",
     "alignment": "Lawful-Good",
-    "mbti": "INTJ",
+    "mbti": "INFJ",
     "zodiacSign": "Cancer"
   },
   "us-090": {
@@ -1017,8 +1086,10 @@
     "animal": "Red Vixen",
     "occupation": "model",
     "ethnicity": "white",
-    "tags": ["extroverted"],
-    "alignment": "Neutral-Good",
+    "tags": [
+      "extroverted"
+    ],
+    "alignment": "Neutral-Neutral",
     "mbti": "ESFJ",
     "zodiacSign": "Leo"
   },
@@ -1073,10 +1144,12 @@
     "animal": "Jackal",
     "occupation": "freelance web developer",
     "ethnicity": "white",
-    "tags": ["introverted"],
+    "tags": [
+      "introverted"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
-    "zodiacSign": "Capricorn"
+    "zodiacSign": "Virgo"
   },
   "us-096": {
     "id": "us-096",
@@ -1086,7 +1159,7 @@
     "occupation": "sailor",
     "ethnicity": "white",
     "alignment": "Lawful-Evil",
-    "mbti": "ISTJ",
+    "mbti": "ESTJ",
     "zodiacSign": "Capricorn"
   },
   "us-097": {
@@ -1109,7 +1182,7 @@
     "ethnicity": "mixed race latino",
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "zodiacSign": "Capricorn"
+    "zodiacSign": "Aries"
   },
   "us-099": {
     "id": "us-099",
@@ -1118,9 +1191,11 @@
     "animal": "Peacock",
     "occupation": "samba dancer",
     "ethnicity": "black",
-    "tags": ["extroverted"],
-    "alignment": "Lawful-Evil",
-    "mbti": "ESFJ",
+    "tags": [
+      "extroverted"
+    ],
+    "alignment": "Neutral-Neutral",
+    "mbti": "ENFJ",
     "zodiacSign": "Leo"
   },
   "us-100": {
@@ -1132,7 +1207,7 @@
     "ethnicity": "white",
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "zodiacSign": "Aries"
+    "zodiacSign": "Capricorn"
   },
   "us-101": {
     "id": "us-101",
@@ -1142,7 +1217,7 @@
     "occupation": "discount store owner",
     "ethnicity": "chinese",
     "alignment": "Lawful-Evil",
-    "mbti": "ESTJ",
+    "mbti": "ISTJ",
     "zodiacSign": "Capricorn"
   },
   "us-102": {
@@ -1163,7 +1238,9 @@
     "animal": "Koala",
     "occupation": "community organizer and office professional",
     "ethnicity": "jewish",
-    "tags": ["religious"],
+    "tags": [
+      "religious"
+    ],
     "alignment": "Lawful-Good",
     "mbti": "INTJ",
     "zodiacSign": "Capricorn"
@@ -1175,10 +1252,12 @@
     "animal": "Springer Spaniel",
     "occupation": "catholic priest",
     "ethnicity": "white",
-    "tags": ["religious"],
+    "tags": [
+      "religious"
+    ],
     "alignment": "Lawful-Good",
-    "mbti": "INTJ",
-    "zodiacSign": "Capricorn"
+    "mbti": "INFJ",
+    "zodiacSign": "Cancer"
   },
   "us-105": {
     "id": "us-105",
@@ -1200,7 +1279,7 @@
     "ethnicity": "black",
     "alignment": "Lawful-Good",
     "mbti": "INFJ",
-    "zodiacSign": "Undefined"
+    "zodiacSign": "Capricorn"
   },
   "us-107": {
     "id": "us-107",
@@ -1220,7 +1299,9 @@
     "animal": "Kangaroo",
     "occupation": "semi-professional soccer player",
     "ethnicity": "brazilian",
-    "tags": ["sports"],
+    "tags": [
+      "sports"
+    ],
     "alignment": "Neutral-Evil",
     "mbti": "ESTP",
     "zodiacSign": "Aries"
@@ -1232,7 +1313,9 @@
     "animal": "Penguin",
     "occupation": "nun",
     "ethnicity": "white",
-    "tags": ["religious"],
+    "tags": [
+      "religious"
+    ],
     "alignment": "Lawful-Good",
     "mbti": "INTJ",
     "zodiacSign": "Capricorn"
@@ -1255,7 +1338,10 @@
     "animal": "Scarlet Macaw",
     "occupation": "drag performer",
     "ethnicity": "white",
-    "tags": ["extroverted", "lgbt"],
+    "tags": [
+      "extroverted",
+      "lgbt"
+    ],
     "alignment": "Chaotic-Evil",
     "mbti": "ENFP",
     "zodiacSign": "Gemini"
@@ -1280,7 +1366,7 @@
     "ethnicity": "Korean",
     "alignment": "Lawful-Good",
     "mbti": "INTJ",
-    "zodiacSign": "Capricorn"
+    "zodiacSign": "Virgo"
   },
   "us-114": {
     "id": "us-114",
@@ -1300,10 +1386,12 @@
     "animal": "Dolphin",
     "occupation": "beach shop assistant",
     "ethnicity": "Native Hawaiian",
-    "tags": ["extroverted"],
+    "tags": [
+      "extroverted"
+    ],
     "alignment": "Lawful-Good",
     "mbti": "ESFP",
-    "zodiacSign": "Leo"
+    "zodiacSign": "Sagittarius"
   },
   "us-116": {
     "id": "us-116",
@@ -1312,7 +1400,10 @@
     "animal": "Rainbow Lorikeet",
     "occupation": "performer",
     "ethnicity": "white",
-    "tags": ["extroverted", "lgbt"],
+    "tags": [
+      "extroverted",
+      "lgbt"
+    ],
     "alignment": "Neutral-Good",
     "mbti": "ENFP",
     "zodiacSign": "Gemini"
@@ -1346,7 +1437,7 @@
     "animal": "Ring-tailed Lemur",
     "occupation": "computer science student",
     "ethnicity": "indian",
-    "alignment": "Lawful-Neutral",
+    "alignment": "Lawful-Evil",
     "mbti": "INTJ",
     "zodiacSign": "Capricorn"
   },
@@ -1357,10 +1448,12 @@
     "animal": "Axolotl",
     "occupation": "student",
     "ethnicity": "korean",
-    "tags": ["extroverted"],
+    "tags": [
+      "extroverted"
+    ],
     "alignment": "Lawful-Good",
-    "mbti": "ENFJ",
-    "zodiacSign": "Leo"
+    "mbti": "INFJ",
+    "zodiacSign": "Pisces"
   },
   "us-121": {
     "id": "us-121",
@@ -1380,7 +1473,9 @@
     "animal": "Opossum",
     "occupation": "part-time volunteer / unemployed",
     "ethnicity": "white",
-    "tags": ["nerd"],
+    "tags": [
+      "nerd"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
     "zodiacSign": "Cancer"
@@ -1447,10 +1542,12 @@
     "animal": "Cockatiel",
     "occupation": "creative stylist",
     "ethnicity": "unknown",
-    "tags": ["lgbt"],
+    "tags": [
+      "lgbt"
+    ],
     "alignment": "Lawful-Good",
     "mbti": "ENFP",
-    "zodiacSign": "Gemini"
+    "zodiacSign": "Aquarius"
   },
   "us-129": {
     "id": "us-129",
@@ -1470,10 +1567,12 @@
     "animal": "Afghan Hound",
     "occupation": "independent rapper",
     "ethnicity": "white",
-    "tags": ["extroverted"],
+    "tags": [
+      "extroverted"
+    ],
     "alignment": "Chaotic-Evil",
     "mbti": "ESTP",
-    "zodiacSign": "Leo"
+    "zodiacSign": "Aries"
   },
   "us-131": {
     "id": "us-131",
@@ -1483,7 +1582,7 @@
     "occupation": "socialite",
     "ethnicity": "white",
     "alignment": "Lawful-Evil",
-    "mbti": "ESFJ",
+    "mbti": "ENFJ",
     "zodiacSign": "Leo"
   },
   "us-132": {
@@ -1504,10 +1603,12 @@
     "animal": "Galapagos Tortoise",
     "occupation": "buddhist monk",
     "ethnicity": "thai",
-    "tags": ["religious"],
-    "alignment": "Lawful-Evil",
+    "tags": [
+      "religious"
+    ],
+    "alignment": "Lawful-Good",
     "mbti": "INTJ",
-    "zodiacSign": "Capricorn"
+    "zodiacSign": "Virgo"
   },
   "us-134": {
     "id": "us-134",
@@ -1516,7 +1617,9 @@
     "animal": "Peregrine Falcon",
     "occupation": "heir to a wealthy family",
     "ethnicity": "white",
-    "tags": ["rich"],
+    "tags": [
+      "rich"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "zodiacSign": "Capricorn"
@@ -1528,7 +1631,10 @@
     "animal": "Golden Retriever",
     "occupation": "professional bodybuilder",
     "ethnicity": "white",
-    "tags": ["muscular", "sports"],
+    "tags": [
+      "muscular",
+      "sports"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "zodiacSign": "Leo"
@@ -1540,9 +1646,9 @@
     "animal": "Sphynx Cat",
     "occupation": "tattoo and piercing studio assistant",
     "ethnicity": "white",
-    "alignment": "Lawful-Evil",
-    "mbti": "ENFJ",
-    "zodiacSign": "Undefined"
+    "alignment": "Neutral-Evil",
+    "mbti": "ENTJ",
+    "zodiacSign": "Aquarius"
   },
   "us-137": {
     "id": "us-137",
@@ -1553,7 +1659,7 @@
     "ethnicity": "white",
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
-    "zodiacSign": "Capricorn"
+    "zodiacSign": "Taurus"
   },
   "us-138": {
     "id": "us-138",
@@ -1562,9 +1668,11 @@
     "animal": "Mouse",
     "occupation": "theme park merchandise coordinator",
     "ethnicity": "latina",
-    "tags": ["extroverted"],
+    "tags": [
+      "extroverted"
+    ],
     "alignment": "Lawful-Good",
-    "mbti": "ENFJ",
+    "mbti": "ENFP",
     "zodiacSign": "Cancer"
   },
   "us-139": {
@@ -1596,9 +1704,11 @@
     "animal": "Walrus",
     "occupation": "online gamer and forum moderator",
     "ethnicity": "white",
-    "tags": ["nerd"],
+    "tags": [
+      "nerd"
+    ],
     "alignment": "Lawful-Evil",
-    "mbti": "ISTJ",
+    "mbti": "ISTP",
     "zodiacSign": "Virgo"
   },
   "us-142": {
@@ -1621,7 +1731,7 @@
     "ethnicity": "white",
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
-    "zodiacSign": "Capricorn"
+    "zodiacSign": "Undefined"
   },
   "us-144": {
     "id": "us-144",
@@ -1630,7 +1740,9 @@
     "animal": "Pit Bull",
     "occupation": "security guard",
     "ethnicity": "white",
-    "tags": ["muscular"],
+    "tags": [
+      "muscular"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "ESTP",
     "zodiacSign": "Aries"
@@ -1654,7 +1766,7 @@
     "occupation": "retired assistant turned hobby influencer",
     "ethnicity": "white",
     "alignment": "Lawful-Good",
-    "mbti": "INFP",
+    "mbti": "ISFP",
     "zodiacSign": "Cancer"
   },
   "us-147": {
@@ -1664,7 +1776,9 @@
     "animal": "Opossum",
     "occupation": "unemployed",
     "ethnicity": "white",
-    "tags": ["poor"],
+    "tags": [
+      "poor"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "ENTJ",
     "zodiacSign": "Aries"
@@ -1677,7 +1791,7 @@
     "occupation": "retail assistant",
     "ethnicity": "white",
     "alignment": "Lawful-Evil",
-    "mbti": "ISTJ",
+    "mbti": "INTJ",
     "zodiacSign": "Capricorn"
   },
   "us-149": {
@@ -1689,7 +1803,7 @@
     "ethnicity": "native american",
     "alignment": "Lawful-Good",
     "mbti": "INFJ",
-    "zodiacSign": "Aries"
+    "zodiacSign": "Capricorn"
   },
   "us-150": {
     "id": "us-150",
@@ -1698,7 +1812,7 @@
     "animal": "Black Widow Spider",
     "occupation": "professional dominatrix",
     "ethnicity": "white",
-    "alignment": "Chaotic-Good",
+    "alignment": "Neutral-Good",
     "mbti": "ENFP",
     "zodiacSign": "Leo"
   },
@@ -1720,7 +1834,9 @@
     "animal": "Red Fox",
     "occupation": "convention mascot performer",
     "ethnicity": "white",
-    "tags": ["nerd"],
+    "tags": [
+      "nerd"
+    ],
     "alignment": "Lawful-Good",
     "mbti": "ENFJ",
     "zodiacSign": "Pisces"
@@ -1732,7 +1848,7 @@
     "animal": "Water Buffalo",
     "occupation": "rice farmer",
     "ethnicity": "Chinese",
-    "alignment": "Lawful-Evil",
+    "alignment": "Lawful-Good",
     "mbti": "INTJ",
     "zodiacSign": "Capricorn"
   },
@@ -1765,10 +1881,12 @@
     "animal": "Crowned Crane",
     "occupation": "priestess of Candomblé",
     "ethnicity": "Black",
-    "tags": ["religious"],
+    "tags": [
+      "religious"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
-    "zodiacSign": "Capricorn"
+    "zodiacSign": "Cancer"
   },
   "us-157": {
     "id": "us-157",
@@ -1777,9 +1895,11 @@
     "animal": "Beaver",
     "occupation": "girl scout troop leader",
     "ethnicity": "White",
-    "tags": ["extroverted"],
+    "tags": [
+      "extroverted"
+    ],
     "alignment": "Lawful-Good",
-    "mbti": "ISFJ",
+    "mbti": "INFJ",
     "zodiacSign": "Cancer"
   },
   "us-158": {
@@ -1791,7 +1911,7 @@
     "ethnicity": "White",
     "alignment": "Lawful-Good",
     "mbti": "INFJ",
-    "zodiacSign": "Undefined"
+    "zodiacSign": "Pisces"
   },
   "us-159": {
     "id": "us-159",
@@ -1801,8 +1921,8 @@
     "occupation": "community organizer",
     "ethnicity": "Black",
     "alignment": "Lawful-Evil",
-    "mbti": "ESTJ",
-    "zodiacSign": "Leo"
+    "mbti": "ESFJ",
+    "zodiacSign": "Capricorn"
   },
   "us-160": {
     "id": "us-160",
@@ -1822,9 +1942,11 @@
     "animal": "Doe",
     "occupation": "hospitality worker",
     "ethnicity": "thai",
-    "tags": ["lgbt"],
-    "alignment": "Lawful-Neutral",
-    "mbti": "ENFP",
+    "tags": [
+      "lgbt"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ENFJ",
     "zodiacSign": "Gemini"
   },
   "us-162": {
@@ -1834,8 +1956,8 @@
     "animal": "Siamese Twins Cat",
     "occupation": "street performers",
     "ethnicity": "white",
-    "alignment": "Lawful-Good",
-    "mbti": "ISFJ",
+    "alignment": "Lawful-Evil",
+    "mbti": "INFJ",
     "zodiacSign": "Cancer"
   },
   "us-163": {
@@ -1845,7 +1967,9 @@
     "animal": "Spider Monkey",
     "occupation": "student",
     "ethnicity": "white",
-    "tags": ["lgbt"],
+    "tags": [
+      "lgbt"
+    ],
     "alignment": "Lawful-Good",
     "mbti": "ESFP",
     "zodiacSign": "Leo"
@@ -1857,8 +1981,8 @@
     "animal": "Borzoi",
     "occupation": "escort",
     "ethnicity": "white",
-    "alignment": "Neutral-Evil",
-    "mbti": "ESFP",
+    "alignment": "Lawful-Evil",
+    "mbti": "ESFJ",
     "zodiacSign": "Leo"
   },
   "us-165": {
@@ -1868,10 +1992,13 @@
     "animal": "Silver Fox",
     "occupation": "fashion designer",
     "ethnicity": "white",
-    "tags": ["extroverted", "lgbt"],
-    "alignment": "Neutral-Neutral",
+    "tags": [
+      "extroverted",
+      "lgbt"
+    ],
+    "alignment": "Chaotic-Evil",
     "mbti": "ESFP",
-    "zodiacSign": "Undefined"
+    "zodiacSign": "Leo"
   },
   "us-166": {
     "id": "us-166",
@@ -1902,7 +2029,9 @@
     "animal": "Weasel",
     "occupation": "politician",
     "ethnicity": "white",
-    "tags": ["rich"],
+    "tags": [
+      "rich"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "zodiacSign": "Capricorn"
@@ -1926,7 +2055,7 @@
     "occupation": "unknown",
     "ethnicity": "middle eastern",
     "alignment": "Lawful-Evil",
-    "mbti": "ISTJ",
+    "mbti": "INTJ",
     "zodiacSign": "Capricorn"
   },
   "us-171": {
@@ -1947,7 +2076,9 @@
     "animal": "Coyote",
     "occupation": "bricklayer",
     "ethnicity": "Latino",
-    "tags": ["poor"],
+    "tags": [
+      "poor"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "ESTJ",
     "zodiacSign": "Aries"
@@ -1960,8 +2091,8 @@
     "occupation": "nightlife promoter",
     "ethnicity": "White",
     "alignment": "Neutral-Good",
-    "mbti": "ESFP",
-    "zodiacSign": "Leo"
+    "mbti": "ENFP",
+    "zodiacSign": "Pisces"
   },
   "us-174": {
     "id": "us-174",
@@ -1992,8 +2123,8 @@
     "animal": "Mandrill",
     "occupation": "nightclub promoter",
     "ethnicity": "Black",
-    "alignment": "Neutral-Evil",
-    "mbti": "ESTP",
+    "alignment": "Lawful-Evil",
+    "mbti": "ESTJ",
     "zodiacSign": "Leo"
   },
   "us-177": {
@@ -2014,7 +2145,9 @@
     "animal": "Peacock",
     "occupation": "hip hop artist / pop star",
     "ethnicity": "black",
-    "tags": ["rich"],
+    "tags": [
+      "rich"
+    ],
     "alignment": "Chaotic-Good",
     "mbti": "ENFP",
     "zodiacSign": "Pisces"
@@ -2027,8 +2160,8 @@
     "occupation": "student / gamer",
     "ethnicity": "japanese",
     "alignment": "Lawful-Good",
-    "mbti": "INTJ",
-    "zodiacSign": "Virgo"
+    "mbti": "INFJ",
+    "zodiacSign": "Gemini"
   },
   "us-180": {
     "id": "us-180",
@@ -2037,7 +2170,9 @@
     "animal": "Andalusian Stallion",
     "occupation": "salsa dancer",
     "ethnicity": "latino",
-    "tags": ["muscular"],
+    "tags": [
+      "muscular"
+    ],
     "alignment": "Chaotic-Good",
     "mbti": "ESFP",
     "zodiacSign": "Leo"
@@ -2049,8 +2184,10 @@
     "animal": "Whippet",
     "occupation": "art curator",
     "ethnicity": "white",
-    "tags": ["rich"],
-    "alignment": "Lawful-Good",
+    "tags": [
+      "rich"
+    ],
+    "alignment": "Lawful-Evil",
     "mbti": "INTJ",
     "zodiacSign": "Capricorn"
   },
@@ -2061,9 +2198,9 @@
     "animal": "White Dove",
     "occupation": "masseuse",
     "ethnicity": "Asian",
-    "alignment": "Lawful-Evil",
+    "alignment": "Lawful-Good",
     "mbti": "INFJ",
-    "zodiacSign": "Capricorn"
+    "zodiacSign": "Cancer"
   },
   "us-183": {
     "id": "us-183",
@@ -2072,9 +2209,11 @@
     "animal": "Sloth",
     "occupation": "beggar",
     "ethnicity": "Latina",
-    "tags": ["poor"],
+    "tags": [
+      "poor"
+    ],
     "alignment": "Chaotic-Evil",
-    "mbti": "INFP",
+    "mbti": "INTP",
     "zodiacSign": "Pisces"
   },
   "us-184": {
@@ -2084,9 +2223,11 @@
     "animal": "Doberman Pinscher",
     "occupation": "stripper",
     "ethnicity": "unspecified",
-    "tags": ["muscular"],
-    "alignment": "Chaotic-Neutral",
-    "mbti": "ESFP",
+    "tags": [
+      "muscular"
+    ],
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
     "zodiacSign": "Leo"
   },
   "us-185": {
@@ -2109,8 +2250,8 @@
     "occupation": "food delivery dispatcher",
     "ethnicity": "black",
     "alignment": "Lawful-Evil",
-    "mbti": "ISTJ",
-    "zodiacSign": "Aries"
+    "mbti": "ISTP",
+    "zodiacSign": "Cancer"
   },
   "us-187": {
     "id": "us-187",
@@ -2120,7 +2261,7 @@
     "occupation": "social media influencer",
     "ethnicity": "black",
     "alignment": "Chaotic-Evil",
-    "mbti": "ESFJ",
+    "mbti": "ESFP",
     "zodiacSign": "Leo"
   },
   "us-188": {
@@ -2130,8 +2271,8 @@
     "animal": "Magpie",
     "occupation": "housekeeper",
     "ethnicity": "latina",
-    "alignment": "Lawful-Neutral",
-    "mbti": "ESFJ",
+    "alignment": "Lawful-Good",
+    "mbti": "ISFJ",
     "zodiacSign": "Cancer"
   },
   "us-189": {
@@ -2142,8 +2283,8 @@
     "occupation": "retail assistant",
     "ethnicity": "black",
     "alignment": "Lawful-Evil",
-    "mbti": "ESFJ",
-    "zodiacSign": "Leo"
+    "mbti": "ESFP",
+    "zodiacSign": "Cancer"
   },
   "us-190": {
     "id": "us-190",
@@ -2152,7 +2293,9 @@
     "animal": "Field Mouse",
     "occupation": "academic researcher",
     "ethnicity": "asian",
-    "tags": ["lgbt"],
+    "tags": [
+      "lgbt"
+    ],
     "alignment": "Lawful-Evil",
     "mbti": "INTJ",
     "zodiacSign": "Virgo"
@@ -2197,9 +2340,9 @@
     "animal": "Meerkat",
     "occupation": "high school student",
     "ethnicity": "latino",
-    "alignment": "Lawful-Evil",
+    "alignment": "Chaotic-Evil",
     "mbti": "ESTP",
-    "zodiacSign": "Aries"
+    "zodiacSign": "Sagittarius"
   },
   "us-195": {
     "id": "us-195",
@@ -2230,9 +2373,11 @@
     "animal": "Hedgehog",
     "occupation": "college student",
     "ethnicity": "asian",
-    "tags": ["nerd"],
+    "tags": [
+      "nerd"
+    ],
     "alignment": "Lawful-Good",
-    "mbti": "INFJ",
+    "mbti": "INTJ",
     "zodiacSign": "Virgo"
   },
   "us-198": {
@@ -2242,8 +2387,10 @@
     "animal": "Gazelle",
     "occupation": "church volunteer",
     "ethnicity": "latina",
-    "tags": ["religious"],
-    "alignment": "Lawful-Evil",
+    "tags": [
+      "religious"
+    ],
+    "alignment": "Lawful-Good",
     "mbti": "ISFJ",
     "zodiacSign": "Cancer"
   },
@@ -2254,9 +2401,11 @@
     "animal": "Great Horned Owl",
     "occupation": "hobbyist magician / cosplay performer",
     "ethnicity": "white",
-    "tags": ["nerd"],
+    "tags": [
+      "nerd"
+    ],
     "alignment": "Lawful-Good",
-    "mbti": "INFJ",
+    "mbti": "INTJ",
     "zodiacSign": "Virgo"
   },
   "us-200": {
@@ -2266,10 +2415,12 @@
     "animal": "Chameleon",
     "occupation": "graduate student / social activist",
     "ethnicity": "white",
-    "tags": ["lgbt"],
-    "alignment": "Neutral-Neutral",
+    "tags": [
+      "lgbt"
+    ],
+    "alignment": "Chaotic-Evil",
     "mbti": "INFP",
-    "zodiacSign": "Undefined"
+    "zodiacSign": "Aquarius"
   },
   "us-201": {
     "id": "us-201",
@@ -2278,7 +2429,7 @@
     "animal": "Badger",
     "occupation": "Food Truck Cook",
     "ethnicity": "Mexican",
-    "alignment": "Chaotic-Neutral",
+    "alignment": "Neutral-Evil",
     "mbti": "ESTP",
     "zodiacSign": "Aries"
   },
@@ -2289,9 +2440,9 @@
     "animal": "Toad",
     "occupation": "Retired",
     "ethnicity": "Italian",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ISTJ",
+    "zodiacSign": "Cancer"
   },
   "us-203": {
     "id": "us-203",
@@ -2300,9 +2451,9 @@
     "animal": "Basset Hound",
     "occupation": "Accountant",
     "ethnicity": "Japanese",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "INTJ",
+    "zodiacSign": "Virgo"
   },
   "us-204": {
     "id": "us-204",
@@ -2311,10 +2462,12 @@
     "animal": "Cheetah",
     "occupation": "Personal Trainer",
     "ethnicity": "Brazilian",
-    "tags": ["muscular"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "muscular"
+    ],
+    "alignment": "Lawful-Evil",
+    "mbti": "ESTJ",
+    "zodiacSign": "Aries"
   },
   "us-205": {
     "id": "us-205",
@@ -2323,10 +2476,13 @@
     "animal": "Bulldog",
     "occupation": "Pastor",
     "ethnicity": "Brazilian",
-    "tags": ["extroverted", "religious"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "extroverted",
+      "religious"
+    ],
+    "alignment": "Lawful-Evil",
+    "mbti": "ESTJ",
+    "zodiacSign": "Leo"
   },
   "us-206": {
     "id": "us-206",
@@ -2335,9 +2491,9 @@
     "animal": "Impala",
     "occupation": "Student",
     "ethnicity": "Afro-Brazilian",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Neutral",
+    "mbti": "INFJ",
+    "zodiacSign": "Cancer"
   },
   "us-207": {
     "id": "us-207",
@@ -2346,9 +2502,9 @@
     "animal": "Armadillo",
     "occupation": "Mariachi Musician",
     "ethnicity": "Mexican",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ISTJ",
+    "zodiacSign": "Capricorn"
   },
   "us-208": {
     "id": "us-208",
@@ -2357,10 +2513,12 @@
     "animal": "Lynx",
     "occupation": "Tattoo Artist",
     "ethnicity": "American",
-    "tags": ["lgbt"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "lgbt"
+    ],
+    "alignment": "Chaotic-Evil",
+    "mbti": "ENFP",
+    "zodiacSign": "Sagittarius"
   },
   "us-209": {
     "id": "us-209",
@@ -2369,9 +2527,9 @@
     "animal": "Jackal",
     "occupation": "Con Artist",
     "ethnicity": "Italian",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Aries"
   },
   "us-210": {
     "id": "us-210",
@@ -2380,9 +2538,9 @@
     "animal": "Toucan",
     "occupation": "Small Business Owner",
     "ethnicity": "Mexican",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESFJ",
+    "zodiacSign": "Cancer"
   },
   "us-211": {
     "id": "us-211",
@@ -2391,9 +2549,9 @@
     "animal": "Guinea Pig",
     "occupation": "Telemarketer",
     "ethnicity": "Indian",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Neutral",
+    "mbti": "INTJ",
+    "zodiacSign": "Virgo"
   },
   "us-212": {
     "id": "us-212",
@@ -2402,9 +2560,9 @@
     "animal": "Persian Cat",
     "occupation": "Socialite",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ESTJ",
+    "zodiacSign": "Aries"
   },
   "us-213": {
     "id": "us-213",
@@ -2413,9 +2571,9 @@
     "animal": "Black Panther",
     "occupation": "Impersonator",
     "ethnicity": "Brazilian",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ISFP",
+    "zodiacSign": "Cancer"
   },
   "us-214": {
     "id": "us-214",
@@ -2424,9 +2582,9 @@
     "animal": "Wolverine",
     "occupation": "Homemaker",
     "ethnicity": "Brazilian",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ISFJ",
+    "zodiacSign": "Cancer"
   },
   "us-215": {
     "id": "us-215",
@@ -2435,9 +2593,9 @@
     "animal": "Bighorn Sheep",
     "occupation": "Cult Leader",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "INTP",
+    "zodiacSign": "Pisces"
   },
   "us-216": {
     "id": "us-216",
@@ -2446,9 +2604,9 @@
     "animal": "Cottontail Rabbit",
     "occupation": "Software Engineer",
     "ethnicity": "Korean",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "INTJ",
+    "zodiacSign": "Aquarius"
   },
   "us-217": {
     "id": "us-217",
@@ -2457,9 +2615,9 @@
     "animal": "Harpy Eagle",
     "occupation": "Retired",
     "ethnicity": "Brazilian",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ESTJ",
+    "zodiacSign": "Capricorn"
   },
   "us-218": {
     "id": "us-218",
@@ -2468,9 +2626,9 @@
     "animal": "Cocker Spaniel",
     "occupation": "Cam Girl",
     "ethnicity": "Brazilian",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Leo"
   },
   "us-219": {
     "id": "us-219",
@@ -2479,9 +2637,9 @@
     "animal": "Black Leopard",
     "occupation": "Barber",
     "ethnicity": "Afro-American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Neutral-Evil",
+    "mbti": "ESTJ",
+    "zodiacSign": "Aries"
   },
   "us-220": {
     "id": "us-220",
@@ -2490,10 +2648,12 @@
     "animal": "Ring-tailed Lemur",
     "occupation": "Fashion Designer",
     "ethnicity": "Italian",
-    "tags": ["lgbt"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "lgbt"
+    ],
+    "alignment": "Chaotic-Evil",
+    "mbti": "ENFP",
+    "zodiacSign": "Leo"
   },
   "us-221": {
     "id": "us-221",
@@ -2502,9 +2662,9 @@
     "animal": "Stray Mongrel Dog",
     "occupation": "Survivalist",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Neutral-Evil",
+    "mbti": "INTJ",
+    "zodiacSign": "Aries"
   },
   "us-222": {
     "id": "us-222",
@@ -2513,10 +2673,12 @@
     "animal": "Red Panda",
     "occupation": "Startup Entrepreneur",
     "ethnicity": "American",
-    "tags": ["rich"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "rich"
+    ],
+    "alignment": "Lawful-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Aries"
   },
   "us-223": {
     "id": "us-223",
@@ -2525,9 +2687,9 @@
     "animal": "Musk Ox",
     "occupation": "Factory Worker",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ESTJ",
+    "zodiacSign": "Aries"
   },
   "us-224": {
     "id": "us-224",
@@ -2536,9 +2698,9 @@
     "animal": "Otter",
     "occupation": "Boba Barista",
     "ethnicity": "Vietnamese",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ENTJ",
+    "zodiacSign": "Virgo"
   },
   "us-225": {
     "id": "us-225",
@@ -2547,10 +2709,12 @@
     "animal": "Bull Terrier",
     "occupation": "Coach Influencer",
     "ethnicity": "American",
-    "tags": ["muscular"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "muscular"
+    ],
+    "alignment": "Neutral-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Leo"
   },
   "us-226": {
     "id": "us-226",
@@ -2559,9 +2723,9 @@
     "animal": "Border Collie",
     "occupation": "Nurse",
     "ethnicity": "Latina",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ISFJ",
+    "zodiacSign": "Cancer"
   },
   "us-227": {
     "id": "us-227",
@@ -2570,9 +2734,9 @@
     "animal": "Dingo",
     "occupation": "Retail Assistant",
     "ethnicity": "Afro-Brazilian",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Aries"
   },
   "us-228": {
     "id": "us-228",
@@ -2581,9 +2745,9 @@
     "animal": "Marmoset",
     "occupation": "Barista",
     "ethnicity": "Brazilian",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ISFJ",
+    "zodiacSign": "Cancer"
   },
   "us-229": {
     "id": "us-229",
@@ -2592,10 +2756,12 @@
     "animal": "Golden Jackal",
     "occupation": "Homemaker",
     "ethnicity": "American",
-    "tags": ["rich"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "rich"
+    ],
+    "alignment": "Lawful-Evil",
+    "mbti": "ESFJ",
+    "zodiacSign": "Leo"
   },
   "us-230": {
     "id": "us-230",
@@ -2604,10 +2770,13 @@
     "animal": "Manatee",
     "occupation": "Franciscan Friar",
     "ethnicity": "Italian",
-    "tags": ["poor", "religious"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "poor",
+      "religious"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "INTJ",
+    "zodiacSign": "Capricorn"
   },
   "us-231": {
     "id": "us-231",
@@ -2617,9 +2786,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-232": {
     "id": "us-232",
@@ -2629,9 +2798,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-233": {
     "id": "us-233",
@@ -2641,9 +2810,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-234": {
     "id": "us-234",
@@ -2653,9 +2822,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-235": {
     "id": "us-235",
@@ -2665,9 +2834,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-236": {
     "id": "us-236",
@@ -2677,9 +2846,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-237": {
     "id": "us-237",
@@ -2689,9 +2858,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-238": {
     "id": "us-238",
@@ -2701,9 +2870,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-239": {
     "id": "us-239",
@@ -2713,9 +2882,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-240": {
     "id": "us-240",
@@ -2725,9 +2894,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-241": {
     "id": "us-241",
@@ -2737,9 +2906,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-242": {
     "id": "us-242",
@@ -2749,9 +2918,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-243": {
     "id": "us-243",
@@ -2761,9 +2930,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-244": {
     "id": "us-244",
@@ -2773,9 +2942,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-245": {
     "id": "us-245",
@@ -2785,9 +2954,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-246": {
     "id": "us-246",
@@ -2797,9 +2966,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-247": {
     "id": "us-247",
@@ -2809,9 +2978,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-248": {
     "id": "us-248",
@@ -2821,9 +2990,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-249": {
     "id": "us-249",
@@ -2833,9 +3002,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-250": {
     "id": "us-250",
@@ -2845,9 +3014,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-251": {
     "id": "us-251",
@@ -2857,9 +3026,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-252": {
     "id": "us-252",
@@ -2869,9 +3038,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-253": {
     "id": "us-253",
@@ -2881,9 +3050,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-254": {
     "id": "us-254",
@@ -2893,9 +3062,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-255": {
     "id": "us-255",
@@ -2905,9 +3074,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-256": {
     "id": "us-256",
@@ -2917,9 +3086,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-257": {
     "id": "us-257",
@@ -2929,9 +3098,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-258": {
     "id": "us-258",
@@ -2941,9 +3110,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-259": {
     "id": "us-259",
@@ -2953,9 +3122,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-260": {
     "id": "us-260",
@@ -2965,9 +3134,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-261": {
     "id": "us-261",
@@ -2977,9 +3146,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-262": {
     "id": "us-262",
@@ -2989,9 +3158,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-263": {
     "id": "us-263",
@@ -3001,9 +3170,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-264": {
     "id": "us-264",
@@ -3013,9 +3182,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-265": {
     "id": "us-265",
@@ -3025,9 +3194,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-266": {
     "id": "us-266",
@@ -3037,9 +3206,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-267": {
     "id": "us-267",
@@ -3049,9 +3218,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-268": {
     "id": "us-268",
@@ -3061,9 +3230,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-269": {
     "id": "us-269",
@@ -3073,9 +3242,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-270": {
     "id": "us-270",
@@ -3085,9 +3254,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-271": {
     "id": "us-271",
@@ -3097,9 +3266,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-272": {
     "id": "us-272",
@@ -3109,9 +3278,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-273": {
     "id": "us-273",
@@ -3121,9 +3290,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-274": {
     "id": "us-274",
@@ -3133,9 +3302,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-275": {
     "id": "us-275",
@@ -3145,9 +3314,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-276": {
     "id": "us-276",
@@ -3157,9 +3326,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-277": {
     "id": "us-277",
@@ -3169,9 +3338,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-278": {
     "id": "us-278",
@@ -3181,9 +3350,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-279": {
     "id": "us-279",
@@ -3193,9 +3362,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-280": {
     "id": "us-280",
@@ -3205,9 +3374,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-281": {
     "id": "us-281",
@@ -3217,9 +3386,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-282": {
     "id": "us-282",
@@ -3229,9 +3398,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-283": {
     "id": "us-283",
@@ -3241,9 +3410,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-284": {
     "id": "us-284",
@@ -3253,9 +3422,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-285": {
     "id": "us-285",
@@ -3265,9 +3434,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-286": {
     "id": "us-286",
@@ -3277,9 +3446,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-287": {
     "id": "us-287",
@@ -3289,9 +3458,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-288": {
     "id": "us-288",
@@ -3301,9 +3470,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-289": {
     "id": "us-289",
@@ -3313,9 +3482,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-290": {
     "id": "us-290",
@@ -3325,9 +3494,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-291": {
     "id": "us-291",
@@ -3337,9 +3506,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-292": {
     "id": "us-292",
@@ -3349,9 +3518,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-293": {
     "id": "us-293",
@@ -3361,9 +3530,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-294": {
     "id": "us-294",
@@ -3373,9 +3542,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-295": {
     "id": "us-295",
@@ -3385,9 +3554,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-296": {
     "id": "us-296",
@@ -3397,9 +3566,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-297": {
     "id": "us-297",
@@ -3409,9 +3578,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-298": {
     "id": "us-298",
@@ -3421,9 +3590,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-299": {
     "id": "us-299",
@@ -3433,9 +3602,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-300": {
     "id": "us-300",
@@ -3445,9 +3614,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-301": {
     "id": "us-301",
@@ -3457,9 +3626,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-302": {
     "id": "us-302",
@@ -3469,9 +3638,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-303": {
     "id": "us-303",
@@ -3481,9 +3650,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-304": {
     "id": "us-304",
@@ -3493,9 +3662,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-305": {
     "id": "us-305",
@@ -3505,9 +3674,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-306": {
     "id": "us-306",
@@ -3517,9 +3686,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-307": {
     "id": "us-307",
@@ -3529,9 +3698,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-308": {
     "id": "us-308",
@@ -3541,9 +3710,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-309": {
     "id": "us-309",
@@ -3553,9 +3722,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-310": {
     "id": "us-310",
@@ -3565,9 +3734,9 @@
     "occupation": "",
     "ethnicity": "",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-311": {
     "id": "us-311",
@@ -3576,10 +3745,12 @@
     "animal": "Alpaca",
     "occupation": "Delivery Driver",
     "ethnicity": "Mexican",
-    "tags": ["poor"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "poor"
+    ],
+    "alignment": "Chaotic-Evil",
+    "mbti": "ENTP",
+    "zodiacSign": "Undefined"
   },
   "us-312": {
     "id": "us-312",
@@ -3588,9 +3759,9 @@
     "animal": "Quokka",
     "occupation": "Dog Groomer",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Neutral-Evil",
+    "mbti": "INFP",
+    "zodiacSign": "Cancer"
   },
   "us-313": {
     "id": "us-313",
@@ -3599,9 +3770,9 @@
     "animal": "Black Jaguar",
     "occupation": "Actress",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Neutral-Evil",
+    "mbti": "ESFP",
+    "zodiacSign": "Leo"
   },
   "us-314": {
     "id": "us-314",
@@ -3610,9 +3781,9 @@
     "animal": "Komodo Dragon",
     "occupation": "Tattoo Artist",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Aries"
   },
   "us-315": {
     "id": "us-315",
@@ -3621,9 +3792,9 @@
     "animal": "Husky",
     "occupation": "Cybersecurity Specialist",
     "ethnicity": "Japanese",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "INTP",
+    "zodiacSign": "Undefined"
   },
   "us-316": {
     "id": "us-316",
@@ -3632,9 +3803,9 @@
     "animal": "Secretary Bird",
     "occupation": "Pawn Shop Owner",
     "ethnicity": "Afro-American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Neutral-Evil",
+    "mbti": "ESFP",
+    "zodiacSign": "Cancer"
   },
   "us-317": {
     "id": "us-317",
@@ -3643,9 +3814,9 @@
     "animal": "Kodiak Bear",
     "occupation": "Pawn Shop Clerk",
     "ethnicity": "Italian",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Taurus"
   },
   "us-318": {
     "id": "us-318",
@@ -3654,9 +3825,9 @@
     "animal": "Parrot",
     "occupation": "Sneaker Reseller",
     "ethnicity": "Afro-American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Aries"
   },
   "us-319": {
     "id": "us-319",
@@ -3665,9 +3836,9 @@
     "animal": "Hyena",
     "occupation": "Musician Blogger",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Aries"
   },
   "us-320": {
     "id": "us-320",
@@ -3676,9 +3847,9 @@
     "animal": "Sea Lion",
     "occupation": "Pop Singer",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESFP",
+    "zodiacSign": "Leo"
   },
   "us-321": {
     "id": "us-321",
@@ -3687,9 +3858,9 @@
     "animal": "Ferret",
     "occupation": "Unemployed",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Good",
+    "mbti": "INFP",
+    "zodiacSign": "Pisces"
   },
   "us-322": {
     "id": "us-322",
@@ -3698,9 +3869,9 @@
     "animal": "Red Vixen",
     "occupation": "Baker",
     "ethnicity": "Irish",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "INFJ",
+    "zodiacSign": "Undefined"
   },
   "us-323": {
     "id": "us-323",
@@ -3709,9 +3880,9 @@
     "animal": "Iguana",
     "occupation": "Data entry clerk",
     "ethnicity": "white",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "INTP",
+    "zodiacSign": "Virgo"
   },
   "us-324": {
     "id": "us-324",
@@ -3720,9 +3891,9 @@
     "animal": "Honey Badger",
     "occupation": "Groupie",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Scorpio"
   },
   "us-325": {
     "id": "us-325",
@@ -3731,9 +3902,9 @@
     "animal": "Zebra",
     "occupation": "Model",
     "ethnicity": "Brazilian",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Neutral-Evil",
+    "mbti": "ESFP",
+    "zodiacSign": "Undefined"
   },
   "us-326": {
     "id": "us-326",
@@ -3742,10 +3913,12 @@
     "animal": "White Swan",
     "occupation": "Interior Designer",
     "ethnicity": "Swedish",
-    "tags": ["rich"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "rich"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "INFJ",
+    "zodiacSign": "Virgo"
   },
   "us-327": {
     "id": "us-327",
@@ -3754,10 +3927,12 @@
     "animal": "Barbary Lion",
     "occupation": "Motoboy",
     "ethnicity": "Brazilian",
-    "tags": ["poor"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "poor"
+    ],
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Aries"
   },
   "us-328": {
     "id": "us-328",
@@ -3766,9 +3941,9 @@
     "animal": "Emperor Penguin",
     "occupation": "Hotel Concierge",
     "ethnicity": "Afro-American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Neutral",
+    "mbti": "INTJ",
+    "zodiacSign": "Capricorn"
   },
   "us-329": {
     "id": "us-329",
@@ -3777,9 +3952,9 @@
     "animal": "Axolotl",
     "occupation": "Assistant",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Neutral-Good",
+    "mbti": "ISFP",
+    "zodiacSign": "Pisces"
   },
   "us-330": {
     "id": "us-330",
@@ -3788,9 +3963,9 @@
     "animal": "Rainbow Lorikeet",
     "occupation": "Club DJ",
     "ethnicity": "Japanese",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ENTP",
+    "zodiacSign": "Aries"
   },
   "us-331": {
     "id": "us-331",
@@ -3799,9 +3974,9 @@
     "animal": "Bloodhound",
     "occupation": "Parking Enforcement Officer",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Neutral-Evil",
+    "mbti": "ISTP",
+    "zodiacSign": "Pisces"
   },
   "us-332": {
     "id": "us-332",
@@ -3810,9 +3985,9 @@
     "animal": "Greyhound",
     "occupation": "Serial Killer",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "INTJ",
+    "zodiacSign": "Capricorn"
   },
   "us-333": {
     "id": "us-333",
@@ -3821,9 +3996,9 @@
     "animal": "Chimpanzee",
     "occupation": "Parking Attendant",
     "ethnicity": "Brazilian",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Aries"
   },
   "us-334": {
     "id": "us-334",
@@ -3832,10 +4007,12 @@
     "animal": "Gopher",
     "occupation": "Game Designer",
     "ethnicity": "American",
-    "tags": ["nerd"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "nerd"
+    ],
+    "alignment": "Chaotic-Evil",
+    "mbti": "INTP",
+    "zodiacSign": "Aries"
   },
   "us-335": {
     "id": "us-335",
@@ -3844,10 +4021,12 @@
     "animal": "Palomino Mare",
     "occupation": "Art Gallery Curator",
     "ethnicity": "American",
-    "tags": ["rich"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "rich"
+    ],
+    "alignment": "Lawful-Evil",
+    "mbti": "ENTJ",
+    "zodiacSign": "Aquarius"
   },
   "us-336": {
     "id": "us-336",
@@ -3856,9 +4035,9 @@
     "animal": "Tapir",
     "occupation": "Salaryman",
     "ethnicity": "Japanese",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ISTJ",
+    "zodiacSign": "Capricorn"
   },
   "us-337": {
     "id": "us-337",
@@ -3867,9 +4046,9 @@
     "animal": "Scottish Fold Cat",
     "occupation": "Retired",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "INFP",
+    "zodiacSign": "Pisces"
   },
   "us-338": {
     "id": "us-338",
@@ -3878,9 +4057,9 @@
     "animal": "Indian Elephant",
     "occupation": "Matchmaker",
     "ethnicity": "Indian",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Neutral",
+    "mbti": "ISTJ",
+    "zodiacSign": "Capricorn"
   },
   "us-339": {
     "id": "us-339",
@@ -3889,9 +4068,9 @@
     "animal": "Siamese Cat",
     "occupation": "Cleaner",
     "ethnicity": "Vietnamese",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Neutral-Evil",
+    "mbti": "INFP",
+    "zodiacSign": "Pisces"
   },
   "us-340": {
     "id": "us-340",
@@ -3900,10 +4079,12 @@
     "animal": "Bison",
     "occupation": "Personal Trainer",
     "ethnicity": "Brazilian",
-    "tags": ["muscular"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "muscular"
+    ],
+    "alignment": "Lawful-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Aries"
   },
   "us-341": {
     "id": "us-341",
@@ -3912,10 +4093,12 @@
     "animal": "Puma Cub",
     "occupation": "Barista",
     "ethnicity": "American",
-    "tags": ["lgbt"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "lgbt"
+    ],
+    "alignment": "Chaotic-Evil",
+    "mbti": "ENTP",
+    "zodiacSign": "Aries"
   },
   "us-342": {
     "id": "us-342",
@@ -3924,9 +4107,9 @@
     "animal": "Shar-Pei",
     "occupation": "Dry Cleaner",
     "ethnicity": "Chinese",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ISTJ",
+    "zodiacSign": "Cancer"
   },
   "us-343": {
     "id": "us-343",
@@ -3935,9 +4118,9 @@
     "animal": "Bengal Tiger",
     "occupation": "Actor",
     "ethnicity": "Indian",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Leo"
   },
   "us-344": {
     "id": "us-344",
@@ -3946,10 +4129,12 @@
     "animal": "Rhinoceros",
     "occupation": "Club Owner",
     "ethnicity": "Afro-American",
-    "tags": ["rich"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "rich"
+    ],
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Scorpio"
   },
   "us-345": {
     "id": "us-345",
@@ -3958,9 +4143,9 @@
     "animal": "Warthog",
     "occupation": "Cricket Umpire",
     "ethnicity": "Indian",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-346": {
     "id": "us-346",
@@ -3969,9 +4154,9 @@
     "animal": "Scottish Highland Cow",
     "occupation": "Concert Roadie",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Undefined"
   },
   "us-347": {
     "id": "us-347",
@@ -3980,9 +4165,9 @@
     "animal": "Golden Retriever",
     "occupation": "Sales Representative",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESFP",
+    "zodiacSign": "Leo"
   },
   "us-348": {
     "id": "us-348",
@@ -3991,9 +4176,9 @@
     "animal": "Cottontail",
     "occupation": "Environmentalist",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "INFP",
+    "zodiacSign": "Sagittarius"
   },
   "us-349": {
     "id": "us-349",
@@ -4002,9 +4187,9 @@
     "animal": "Harp Seal",
     "occupation": "Dental Hygienist",
     "ethnicity": "Afro-American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Good",
+    "mbti": "ISFP",
+    "zodiacSign": "Cancer"
   },
   "us-350": {
     "id": "us-350",
@@ -4013,10 +4198,12 @@
     "animal": "Cockatoo",
     "occupation": "Drag Performer",
     "ethnicity": "American",
-    "tags": ["lgbt"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "lgbt"
+    ],
+    "alignment": "Chaotic-Evil",
+    "mbti": "ENFP",
+    "zodiacSign": "Pisces"
   },
   "us-351": {
     "id": "us-351",
@@ -4025,9 +4212,9 @@
     "animal": "St. Bernard",
     "occupation": "Archivist",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Scorpio"
   },
   "us-352": {
     "id": "us-352",
@@ -4036,9 +4223,9 @@
     "animal": "Shoebill Stork",
     "occupation": "Book Restorer",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "INFJ",
+    "zodiacSign": "Cancer"
   },
   "us-353": {
     "id": "us-353",
@@ -4047,9 +4234,9 @@
     "animal": "Pink Flamingo",
     "occupation": "Fashion blogger",
     "ethnicity": "Afro-American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Good",
+    "mbti": "ESFP",
+    "zodiacSign": "Libra"
   },
   "us-354": {
     "id": "us-354",
@@ -4058,9 +4245,9 @@
     "animal": "Nine-tailed Fox",
     "occupation": "Cam Girl",
     "ethnicity": "Chinese",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Neutral",
+    "mbti": "ESFP",
+    "zodiacSign": "Leo"
   },
   "us-355": {
     "id": "us-355",
@@ -4069,9 +4256,9 @@
     "animal": "Orangutan",
     "occupation": "Con Artist",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "INFJ",
+    "zodiacSign": "Pisces"
   },
   "us-356": {
     "id": "us-356",
@@ -4080,9 +4267,9 @@
     "animal": "German Shepherd",
     "occupation": "Flight Instructor",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ESTJ",
+    "zodiacSign": "Capricorn"
   },
   "us-357": {
     "id": "us-357",
@@ -4091,9 +4278,9 @@
     "animal": "Gray Wolf",
     "occupation": "Bodega Clerk",
     "ethnicity": "Puerto Rican",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Aries"
   },
   "us-358": {
     "id": "us-358",
@@ -4102,9 +4289,9 @@
     "animal": "Black Wolf",
     "occupation": "Ticket Scalper",
     "ethnicity": "Mexican",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Aries"
   },
   "us-359": {
     "id": "us-359",
@@ -4113,9 +4300,9 @@
     "animal": "Cheshire Cat",
     "occupation": "Pharmaceutical Sales Rep",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-360": {
     "id": "us-360",
@@ -4124,9 +4311,9 @@
     "animal": "Woodchuck & Caterpillar",
     "occupation": "Puppeteer",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "INFJ",
+    "zodiacSign": "Cancer"
   },
   "us-361": {
     "id": "us-361",
@@ -4135,9 +4322,9 @@
     "animal": "Giraffe",
     "occupation": "Model",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "INFJ",
+    "zodiacSign": "Pisces"
   },
   "us-362": {
     "id": "us-362",
@@ -4146,9 +4333,9 @@
     "animal": "White Rabbit",
     "occupation": "Content Creator",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "INFJ",
+    "zodiacSign": "Virgo"
   },
   "us-363": {
     "id": "us-363",
@@ -4157,9 +4344,9 @@
     "animal": "Slender Loris",
     "occupation": "Store Clerk",
     "ethnicity": "Middle Eastern",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Aries"
   },
   "us-364": {
     "id": "us-364",
@@ -4168,9 +4355,9 @@
     "animal": "Cougar",
     "occupation": "Clinic concierge",
     "ethnicity": "Afro-American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ENTJ",
+    "zodiacSign": "Capricorn"
   },
   "us-365": {
     "id": "us-365",
@@ -4179,10 +4366,12 @@
     "animal": "Boxer Dog",
     "occupation": "Boxer",
     "ethnicity": "Afro-American",
-    "tags": ["muscular"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "muscular"
+    ],
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Aries"
   },
   "us-366": {
     "id": "us-366",
@@ -4191,9 +4380,9 @@
     "animal": "Polar Bear",
     "occupation": "Retired",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ISFP",
+    "zodiacSign": "Cancer"
   },
   "us-367": {
     "id": "us-367",
@@ -4202,9 +4391,9 @@
     "animal": "Ocelot",
     "occupation": "Witness",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "INFP",
+    "zodiacSign": "Pisces"
   },
   "us-368": {
     "id": "us-368",
@@ -4213,9 +4402,9 @@
     "animal": "Howler Monkey",
     "occupation": "Driver",
     "ethnicity": "Mexican",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Undefined"
   },
   "us-369": {
     "id": "us-369",
@@ -4224,9 +4413,9 @@
     "animal": "Terrier",
     "occupation": "Videographer",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ENTJ",
+    "zodiacSign": "Aries"
   },
   "us-370": {
     "id": "us-370",
@@ -4235,9 +4424,9 @@
     "animal": "Pygmy Hippo",
     "occupation": "Factory Worker",
     "ethnicity": "Afro-American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Neutral-Good",
+    "mbti": "ISFP",
+    "zodiacSign": "Cancer"
   },
   "us-371": {
     "id": "us-371",
@@ -4246,9 +4435,9 @@
     "animal": "Alligator",
     "occupation": "Enforcer",
     "ethnicity": "Japanese",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Aries"
   },
   "us-372": {
     "id": "us-372",
@@ -4257,9 +4446,9 @@
     "animal": "Poodle",
     "occupation": "Scholar",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "INTJ",
+    "zodiacSign": "Virgo"
   },
   "us-373": {
     "id": "us-373",
@@ -4268,9 +4457,9 @@
     "animal": "Dingo",
     "occupation": "Skateboarder",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Aries"
   },
   "us-374": {
     "id": "us-374",
@@ -4279,9 +4468,9 @@
     "animal": "Aye-aye",
     "occupation": "Convenience Store Clerk",
     "ethnicity": "Arab",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Aries"
   },
   "us-375": {
     "id": "us-375",
@@ -4290,9 +4479,9 @@
     "animal": "Mandrill",
     "occupation": "Insurance Fraudster",
     "ethnicity": "Afro-American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Chaotic-Evil",
+    "mbti": "ESTP",
+    "zodiacSign": "Aries"
   },
   "us-376": {
     "id": "us-376",
@@ -4301,9 +4490,9 @@
     "animal": "Crane",
     "occupation": "Contortionist",
     "ethnicity": "Chinese",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Neutral-Evil",
+    "mbti": "ENFP",
+    "zodiacSign": "Pisces"
   },
   "us-377": {
     "id": "us-377",
@@ -4312,9 +4501,9 @@
     "animal": "Giant Panda",
     "occupation": "Seamstress",
     "ethnicity": "Chinese",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ISFJ",
+    "zodiacSign": "Cancer"
   },
   "us-378": {
     "id": "us-378",
@@ -4323,9 +4512,9 @@
     "animal": "Ghost Bat",
     "occupation": "Unemployed",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "INTJ",
+    "zodiacSign": "Virgo"
   },
   "us-379": {
     "id": "us-379",
@@ -4334,9 +4523,9 @@
     "animal": "Vulture",
     "occupation": "Fortune Teller",
     "ethnicity": "Romani",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "INTJ",
+    "zodiacSign": "Virgo"
   },
   "us-380": {
     "id": "us-380",
@@ -4345,9 +4534,9 @@
     "animal": "One-Eyed Alley Cat",
     "occupation": "Actress",
     "ethnicity": "Mexican",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "INTJ",
+    "zodiacSign": "Capricorn"
   },
   "us-381": {
     "id": "us-381",
@@ -4356,9 +4545,9 @@
     "animal": "Blowfish",
     "occupation": "Novelty Prop",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "ENTJ",
+    "zodiacSign": "Capricorn"
   },
   "us-382": {
     "id": "us-382",
@@ -4367,9 +4556,9 @@
     "animal": "Armadillo",
     "occupation": "Android Assistant",
     "ethnicity": "Synthetic",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "INTJ",
+    "zodiacSign": "Capricorn"
   },
   "us-383": {
     "id": "us-383",
@@ -4378,9 +4567,9 @@
     "animal": "Naked Mole Rat",
     "occupation": "Store Display",
     "ethnicity": "Synthetic",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "INTJ",
+    "zodiacSign": "Capricorn"
   },
   "us-384": {
     "id": "us-384",
@@ -4389,9 +4578,9 @@
     "animal": "Giant Tube Worm",
     "occupation": "Advertising Mascot",
     "ethnicity": "American",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "INTJ",
+    "zodiacSign": "Capricorn"
   },
   "us-385": {
     "id": "us-385",
@@ -4400,9 +4589,9 @@
     "animal": "Chameleon",
     "occupation": "Extraterrestrial Observer",
     "ethnicity": "Extraterrestrial",
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Evil",
+    "mbti": "INTJ",
+    "zodiacSign": "Capricorn"
   },
   "us-386": {
     "id": "us-386",
@@ -4411,10 +4600,12 @@
     "animal": "Persian Cat",
     "occupation": "collectible toy",
     "ethnicity": "Synthetic",
-    "tags": ["creepy"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "creepy"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-387": {
     "id": "us-387",
@@ -4424,9 +4615,9 @@
     "occupation": "crop guardian",
     "ethnicity": "Synthetic",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-388": {
     "id": "us-388",
@@ -4436,9 +4627,9 @@
     "occupation": "virtual assistant",
     "ethnicity": "Synthetic",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-389": {
     "id": "us-389",
@@ -4448,9 +4639,9 @@
     "occupation": "advertising display",
     "ethnicity": "Synthetic",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-390": {
     "id": "us-390",
@@ -4460,9 +4651,9 @@
     "occupation": "forest wanderer",
     "ethnicity": "Cryptid",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-391": {
     "id": "us-391",
@@ -4471,10 +4662,12 @@
     "animal": "Meerkat",
     "occupation": "department store credit card saleswoman",
     "ethnicity": "Brazilian",
-    "tags": ["extroverted"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "extroverted"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-392": {
     "id": "us-392",
@@ -4484,9 +4677,9 @@
     "occupation": "accessibility consultant",
     "ethnicity": "black",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-393": {
     "id": "us-393",
@@ -4495,10 +4688,13 @@
     "animal": "Hippopotamus",
     "occupation": "bakery owner",
     "ethnicity": "white",
-    "tags": ["extroverted", "foodie"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "extroverted",
+      "foodie"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-394": {
     "id": "us-394",
@@ -4507,10 +4703,13 @@
     "animal": "German Shepherd",
     "occupation": "army soldier",
     "ethnicity": "Brazilian",
-    "tags": ["sports", "muscular"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "sports",
+      "muscular"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-395": {
     "id": "us-395",
@@ -4519,10 +4718,12 @@
     "animal": "Caracal",
     "occupation": "graphic designer",
     "ethnicity": "white",
-    "tags": ["introverted"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "introverted"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-396": {
     "id": "us-396",
@@ -4531,10 +4732,12 @@
     "animal": "Black Panther",
     "occupation": "contract assassin",
     "ethnicity": "white",
-    "tags": ["introverted"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "introverted"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-397": {
     "id": "us-397",
@@ -4543,10 +4746,12 @@
     "animal": "Golden Retriever",
     "occupation": "real estate agent",
     "ethnicity": "white",
-    "tags": ["extroverted"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "extroverted"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-398": {
     "id": "us-398",
@@ -4556,9 +4761,9 @@
     "occupation": "bookstore assistant",
     "ethnicity": "white",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-399": {
     "id": "us-399",
@@ -4567,10 +4772,13 @@
     "animal": "Sea Lion",
     "occupation": "boat rental business owner",
     "ethnicity": "Brazilian",
-    "tags": ["rich", "extroverted"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "rich",
+      "extroverted"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-400": {
     "id": "us-400",
@@ -4579,10 +4787,13 @@
     "animal": "Nightingale",
     "occupation": "steakhouse lounge singer",
     "ethnicity": "Brazilian",
-    "tags": ["artistic", "extroverted"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "artistic",
+      "extroverted"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-401": {
     "id": "us-401",
@@ -4591,10 +4802,14 @@
     "animal": "Brown Bear",
     "occupation": "rugby player",
     "ethnicity": "white",
-    "tags": ["sports", "muscular", "extroverted"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "sports",
+      "muscular",
+      "extroverted"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-402": {
     "id": "us-402",
@@ -4603,10 +4818,13 @@
     "animal": "Spider Monkey",
     "occupation": "street performer",
     "ethnicity": "Brazilian",
-    "tags": ["artistic", "poor"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "artistic",
+      "poor"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-403": {
     "id": "us-403",
@@ -4615,10 +4833,13 @@
     "animal": "Sad Basset Hound",
     "occupation": "children’s party entertainer",
     "ethnicity": "white",
-    "tags": ["artistic", "poor"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "artistic",
+      "poor"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-404": {
     "id": "us-404",
@@ -4627,10 +4848,12 @@
     "animal": "Parrot",
     "occupation": "social media content creator",
     "ethnicity": "white",
-    "tags": ["extroverted"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "extroverted"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-405": {
     "id": "us-405",
@@ -4639,10 +4862,13 @@
     "animal": "Capuchin Monkey",
     "occupation": "pagode musician",
     "ethnicity": "Afro-Brazilian",
-    "tags": ["artistic", "extroverted"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "artistic",
+      "extroverted"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-406": {
     "id": "us-406",
@@ -4651,10 +4877,12 @@
     "animal": "Red Fox",
     "occupation": "library assistant",
     "ethnicity": "white",
-    "tags": ["introverted"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "introverted"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-407": {
     "id": "us-407",
@@ -4664,9 +4892,9 @@
     "occupation": "bookshop assistant",
     "ethnicity": "white",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-408": {
     "id": "us-408",
@@ -4676,9 +4904,9 @@
     "occupation": "stay-at-home parent",
     "ethnicity": "white",
     "tags": [],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-409": {
     "id": "us-409",
@@ -4687,10 +4915,13 @@
     "animal": "Siamese Cat",
     "occupation": "financial analyst",
     "ethnicity": "Brazilian",
-    "tags": ["whiteCollar", "upperClass"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "whiteCollar",
+      "upperClass"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-410": {
     "id": "us-410",
@@ -4699,10 +4930,13 @@
     "animal": "Wolverine",
     "occupation": "roller derby athlete",
     "ethnicity": "white",
-    "tags": ["sports", "extroverted"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "sports",
+      "extroverted"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-411": {
     "id": "us-411",
@@ -4711,10 +4945,13 @@
     "animal": "Afghan Hound",
     "occupation": "beauty salon owner",
     "ethnicity": "white",
-    "tags": ["extroverted", "upperClass"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "extroverted",
+      "upperClass"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-412": {
     "id": "us-412",
@@ -4723,10 +4960,12 @@
     "animal": "Hippopotamus",
     "occupation": "school cafeteria cook",
     "ethnicity": "Afro-Brazilian",
-    "tags": ["foodie"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "foodie"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-413": {
     "id": "us-413",
@@ -4735,10 +4974,12 @@
     "animal": "White Peacock",
     "occupation": "retired beauty pageant contestant",
     "ethnicity": "white",
-    "tags": ["extroverted"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "extroverted"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-414": {
     "id": "us-414",
@@ -4747,10 +4988,12 @@
     "animal": "Barn Owl",
     "occupation": "esoteric shop clerk",
     "ethnicity": "white",
-    "tags": ["introverted"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "introverted"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-415": {
     "id": "us-415",
@@ -4759,10 +5002,12 @@
     "animal": "Cocker Spaniel",
     "occupation": "pet boutique owner",
     "ethnicity": "Brazilian",
-    "tags": ["extroverted"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "extroverted"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-416": {
     "id": "us-416",
@@ -4771,10 +5016,14 @@
     "animal": "Bird-of-Paradise",
     "occupation": "nightlife performer and fashion stylist",
     "ethnicity": "black",
-    "tags": ["lgbt", "artistic", "extroverted"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "lgbt",
+      "artistic",
+      "extroverted"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-417": {
     "id": "us-417",
@@ -4783,10 +5032,13 @@
     "animal": "Raccoon",
     "occupation": "event promoter",
     "ethnicity": "Brazilian",
-    "tags": ["drunk", "extroverted"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "drunk",
+      "extroverted"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-418": {
     "id": "us-418",
@@ -4795,10 +5047,13 @@
     "animal": "Calico Cat",
     "occupation": "nail artist",
     "ethnicity": "Vietnamese-Brazilian",
-    "tags": ["artistic", "extroverted"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "artistic",
+      "extroverted"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-419": {
     "id": "us-419",
@@ -4807,10 +5062,14 @@
     "animal": "Black Leopard",
     "occupation": "beach volleyball instructor",
     "ethnicity": "Afro-Brazilian",
-    "tags": ["sports", "muscular", "extroverted"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "sports",
+      "muscular",
+      "extroverted"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   },
   "us-420": {
     "id": "us-420",
@@ -4819,9 +5078,11 @@
     "animal": "Sloth",
     "occupation": "record store clerk",
     "ethnicity": "white",
-    "tags": ["foodie"],
-    "alignment": "",
-    "mbti": "",
-    "zodiacSign": ""
+    "tags": [
+      "foodie"
+    ],
+    "alignment": "Lawful-Good",
+    "mbti": "ESTJ",
+    "zodiacSign": "Undefined"
   }
 }

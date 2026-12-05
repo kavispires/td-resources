@@ -73,7 +73,15 @@
       "en": "the hipster",
       "pt": "o hipster"
     },
-    "features": ["hat", "scarf", "beard", "blondeHair", "longHair", "avoidingCamera", "blueClothes"],
+    "features": [
+      "hat",
+      "scarf",
+      "beard",
+      "blondeHair",
+      "longHair",
+      "avoidingCamera",
+      "blueClothes"
+    ],
     "labelTransform": "83.5|-0.5"
   },
   "us-004": {
@@ -124,7 +132,14 @@
       "en": "the snowboarder",
       "pt": "o snowboarder"
     },
-    "features": ["shortHair", "blondeHair", "showTeeth", "blueClothes", "glasses", "zipper"],
+    "features": [
+      "shortHair",
+      "blondeHair",
+      "showTeeth",
+      "blueClothes",
+      "glasses",
+      "zipper"
+    ],
     "labelTransform": "83|0"
   },
   "us-006": {
@@ -171,7 +186,14 @@
       "en": "the nerd",
       "pt": "o nerd"
     },
-    "features": ["shortHair", "brownHair", "glasses", "buttonShirt", "whiteShirt", "greenClothes"],
+    "features": [
+      "shortHair",
+      "brownHair",
+      "glasses",
+      "buttonShirt",
+      "whiteShirt",
+      "greenClothes"
+    ],
     "labelTransform": "83.5|2"
   },
   "us-008": {
@@ -190,7 +212,15 @@
       "en": "the amateur chess player retiree",
       "pt": "o aposentado jogador de xadrez amador"
     },
-    "features": ["scarf", "hat", "beard", "greyHair", "shortHair", "wearingStripes", "brownClothes"],
+    "features": [
+      "scarf",
+      "hat",
+      "beard",
+      "greyHair",
+      "shortHair",
+      "wearingStripes",
+      "brownClothes"
+    ],
     "labelTransform": "81.5|3.5"
   },
   "us-009": {
@@ -209,7 +239,13 @@
       "en": "the witch",
       "pt": "a bruxa"
     },
-    "features": ["hoodie", "longHair", "greyHair", "blueClothes", "greenClothes"],
+    "features": [
+      "hoodie",
+      "longHair",
+      "greyHair",
+      "blueClothes",
+      "greenClothes"
+    ],
     "labelTransform": "82.5|-1.5"
   },
   "us-010": {
@@ -284,7 +320,13 @@
       "en": "the loving auntie",
       "pt": "a tia amorosa"
     },
-    "features": ["longHair", "brownHair", "lipstick", "noAccessories", "pinkClothes"],
+    "features": [
+      "longHair",
+      "brownHair",
+      "lipstick",
+      "noAccessories",
+      "pinkClothes"
+    ],
     "labelTransform": "83.5|1"
   },
   "us-013": {
@@ -331,7 +373,15 @@
       "en": "the silent troubled boy",
       "pt": "o garoto silencioso e perturbado"
     },
-    "features": ["hoodie", "piercings", "blondeHair", "shortHair", "greenClothes", "noAccessories", "zipper"],
+    "features": [
+      "hoodie",
+      "piercings",
+      "blondeHair",
+      "shortHair",
+      "greenClothes",
+      "noAccessories",
+      "zipper"
+    ],
     "labelTransform": "84.5|0.5"
   },
   "us-015": {
@@ -408,7 +458,13 @@
       "en": "the grandma's boy",
       "pt": "o netinho da vovó"
     },
-    "features": ["brownHair", "shortHair", "noAccessories", "buttonShirt", "orangeClothes"],
+    "features": [
+      "brownHair",
+      "shortHair",
+      "noAccessories",
+      "buttonShirt",
+      "orangeClothes"
+    ],
     "labelTransform": "81.5|1.5"
   },
   "us-018": {
@@ -427,7 +483,14 @@
       "en": "the landowner",
       "pt": "o fazendeiro proprietário"
     },
-    "features": ["greyHair", "mustache", "shortHair", "hat", "buttonShirt", "greenClothes"],
+    "features": [
+      "greyHair",
+      "mustache",
+      "shortHair",
+      "hat",
+      "buttonShirt",
+      "greenClothes"
+    ],
     "labelTransform": "80.5|0"
   },
   "us-019": {
@@ -446,7 +509,15 @@
       "en": "the charming business man",
       "pt": "o empresário charmoso"
     },
-    "features": ["shortHair", "greyHair", "mustache", "goatee", "buttonShirt", "pinkClothes", "suspenders"],
+    "features": [
+      "shortHair",
+      "greyHair",
+      "mustache",
+      "goatee",
+      "buttonShirt",
+      "pinkClothes",
+      "suspenders"
+    ],
     "labelTransform": "81.5|0"
   },
   "us-020": {
@@ -465,7 +536,14 @@
       "en": "the chain-smoking aunt",
       "pt": "a tia fumante compulsiva"
     },
-    "features": ["necklace", "glasses", "redHair", "lipstick", "mediumHair", "greenClothes"],
+    "features": [
+      "necklace",
+      "glasses",
+      "redHair",
+      "lipstick",
+      "mediumHair",
+      "greenClothes"
+    ],
     "labelTransform": "82|0"
   },
   "us-021": {
@@ -484,7 +562,14 @@
       "en": "the muslim woman",
       "pt": "a mulher muçulmana"
     },
-    "features": ["headscarf", "lipstick", "showTeeth", "blueClothes", "redClothes", "noHairInfo"],
+    "features": [
+      "headscarf",
+      "lipstick",
+      "showTeeth",
+      "blueClothes",
+      "redClothes",
+      "noHairInfo"
+    ],
     "labelTransform": "83.5|0.5"
   },
   "us-022": {
@@ -503,7 +588,13 @@
       "en": "the troublemaker",
       "pt": "a encrenqueira"
     },
-    "features": ["longHair", "brownHair", "earrings", "pinkClothes", "hairTie"],
+    "features": [
+      "longHair",
+      "brownHair",
+      "earrings",
+      "pinkClothes",
+      "hairTie"
+    ],
     "labelTransform": "82|0"
   },
   "us-023": {
@@ -578,7 +669,14 @@
       "en": "the rich lady",
       "pt": "a senhora rica"
     },
-    "features": ["greyHair", "shortHair", "necklace", "earrings", "lipstick", "redClothes"],
+    "features": [
+      "greyHair",
+      "shortHair",
+      "necklace",
+      "earrings",
+      "lipstick",
+      "redClothes"
+    ],
     "labelTransform": "82.5|-2"
   },
   "us-026": {
@@ -597,7 +695,15 @@
       "en": "the coach",
       "pt": "o treinador"
     },
-    "features": ["shortHair", "blondeHair", "mustache", "hat", "buttonShirt", "showTeeth", "orangeClothes"],
+    "features": [
+      "shortHair",
+      "blondeHair",
+      "mustache",
+      "hat",
+      "buttonShirt",
+      "showTeeth",
+      "orangeClothes"
+    ],
     "labelTransform": "82|0"
   },
   "us-027": {
@@ -644,7 +750,13 @@
       "en": "the kindergarten teacher",
       "pt": "a professora do jardim de infância"
     },
-    "features": ["longHair", "redHair", "lipstick", "necklace", "purpleClothes"],
+    "features": [
+      "longHair",
+      "redHair",
+      "lipstick",
+      "necklace",
+      "purpleClothes"
+    ],
     "labelTransform": "83.5|0"
   },
   "us-029": {
@@ -663,7 +775,13 @@
       "en": "the mild-mannered office worker",
       "pt": "o funcionário de escritório tranquilo"
     },
-    "features": ["shortHair", "brownHair", "goatee", "scarf", "orangeClothes"],
+    "features": [
+      "shortHair",
+      "brownHair",
+      "goatee",
+      "scarf",
+      "orangeClothes"
+    ],
     "labelTransform": "84|0"
   },
   "us-030": {
@@ -682,7 +800,14 @@
       "en": "the corporate CEO",
       "pt": "o CEO corporativo"
     },
-    "features": ["blondeHair", "shortHair", "tie", "buttonShirt", "whiteShirt", "brownClothes"],
+    "features": [
+      "blondeHair",
+      "shortHair",
+      "tie",
+      "buttonShirt",
+      "whiteShirt",
+      "brownClothes"
+    ],
     "labelTransform": "82|1"
   },
   "us-031": {
@@ -701,7 +826,15 @@
       "en": "the flight attendant",
       "pt": "a comissária de bordo"
     },
-    "features": ["longHair", "blondeHair", "earrings", "hat", "lipstick", "wearingFlowers", "blueClothes"],
+    "features": [
+      "longHair",
+      "blondeHair",
+      "earrings",
+      "hat",
+      "lipstick",
+      "wearingFlowers",
+      "blueClothes"
+    ],
     "labelTransform": "81|0"
   },
   "us-032": {
@@ -720,7 +853,14 @@
       "en": "the petty mean woman",
       "pt": "a patricinha manipuladora"
     },
-    "features": ["shortHair", "coloredHair", "earrings", "lipstick", "avoidingCamera", "greenClothes"],
+    "features": [
+      "shortHair",
+      "coloredHair",
+      "earrings",
+      "lipstick",
+      "avoidingCamera",
+      "greenClothes"
+    ],
     "labelTransform": "81|0.5"
   },
   "us-033": {
@@ -739,7 +879,13 @@
       "en": "the overly friendly neighbor",
       "pt": "o vizinho simpático demais"
     },
-    "features": ["mustache", "blackHair", "shortHair", "scarf", "greenClothes"],
+    "features": [
+      "mustache",
+      "blackHair",
+      "shortHair",
+      "scarf",
+      "greenClothes"
+    ],
     "labelTransform": "83|1"
   },
   "us-034": {
@@ -758,7 +904,15 @@
       "en": "the mechanic",
       "pt": "o mecânico"
     },
-    "features": ["bald", "brownHair", "beard", "noAccessories", "showTeeth", "blueClothes", "hairyChest"],
+    "features": [
+      "bald",
+      "brownHair",
+      "beard",
+      "noAccessories",
+      "showTeeth",
+      "blueClothes",
+      "hairyChest"
+    ],
     "labelTransform": "82|0"
   },
   "us-035": {
@@ -777,7 +931,13 @@
       "en": "the dad-joke uncle",
       "pt": "o tio do pavê"
     },
-    "features": ["shortHair", "blackHair", "noAccessories", "showTeeth", "blueClothes"],
+    "features": [
+      "shortHair",
+      "blackHair",
+      "noAccessories",
+      "showTeeth",
+      "blueClothes"
+    ],
     "labelTransform": "81|0"
   },
   "us-036": {
@@ -855,7 +1015,15 @@
       "en": "the kind office aunt",
       "pt": "a tia simpática do escritório"
     },
-    "features": ["blackHair", "shortHair", "scarf", "hat", "earrings", "lipstick", "purpleClothes"],
+    "features": [
+      "blackHair",
+      "shortHair",
+      "scarf",
+      "hat",
+      "earrings",
+      "lipstick",
+      "purpleClothes"
+    ],
     "labelTransform": "81.5|0"
   },
   "us-039": {
@@ -987,7 +1155,14 @@
       "en": "the guarded serious woman",
       "pt": "a mulher séria e desconfiada"
     },
-    "features": ["longHair", "brownHair", "lipstick", "noAccessories", "avoidingCamera", "greenClothes"],
+    "features": [
+      "longHair",
+      "brownHair",
+      "lipstick",
+      "noAccessories",
+      "avoidingCamera",
+      "greenClothes"
+    ],
     "labelTransform": "84|0"
   },
   "us-044": {
@@ -1148,7 +1323,13 @@
       "en": "the socialite",
       "pt": "a socialite"
     },
-    "features": ["longHair", "blondeHair", "earrings", "lipstick", "yellowClothes"],
+    "features": [
+      "longHair",
+      "blondeHair",
+      "earrings",
+      "lipstick",
+      "yellowClothes"
+    ],
     "labelTransform": "83|0"
   },
   "us-050": {
@@ -1306,7 +1487,14 @@
       "en": "the craft store worker",
       "pt": "a atendente de loja de artesanato"
     },
-    "features": ["longHair", "coloredHair", "lipstick", "noAccessories", "blueClothes", "patternedShirt"],
+    "features": [
+      "longHair",
+      "coloredHair",
+      "lipstick",
+      "noAccessories",
+      "blueClothes",
+      "patternedShirt"
+    ],
     "labelTransform": "84.5|1.5"
   },
   "us-056": {
@@ -1325,7 +1513,14 @@
       "en": "the soccer mom",
       "pt": "a mãe do futebol"
     },
-    "features": ["blackHair", "earrings", "showTeeth", "blueClothes", "hairTie", "longHair"],
+    "features": [
+      "blackHair",
+      "earrings",
+      "showTeeth",
+      "blueClothes",
+      "hairTie",
+      "longHair"
+    ],
     "labelTransform": "82|0.5"
   },
   "us-057": {
@@ -1431,7 +1626,14 @@
       "en": "the sarcastic creative",
       "pt": "o criativo sarcástico"
     },
-    "features": ["earrings", "brownHair", "shortHair", "glasses", "orangeClothes", "yellowClothes"],
+    "features": [
+      "earrings",
+      "brownHair",
+      "shortHair",
+      "glasses",
+      "orangeClothes",
+      "yellowClothes"
+    ],
     "labelTransform": "82.5|0"
   },
   "us-061": {
@@ -1480,7 +1682,13 @@
       "en": "the peruvian guy",
       "pt": "o peruano"
     },
-    "features": ["shortHair", "blackHair", "tie", "buttonShirt", "blueClothes"],
+    "features": [
+      "shortHair",
+      "blackHair",
+      "tie",
+      "buttonShirt",
+      "blueClothes"
+    ],
     "labelTransform": "80|0"
   },
   "us-063": {
@@ -1499,7 +1707,13 @@
       "en": "the bitter office worker",
       "pt": "o funcionário ressentido"
     },
-    "features": ["brownHair", "shortHair", "glasses", "buttonShirt", "blueClothes"],
+    "features": [
+      "brownHair",
+      "shortHair",
+      "glasses",
+      "buttonShirt",
+      "blueClothes"
+    ],
     "labelTransform": "82|0"
   },
   "us-064": {
@@ -1546,7 +1760,12 @@
       "en": "the filipino",
       "pt": "o filipino"
     },
-    "features": ["shortHair", "brownHair", "noAccessories", "brownClothes"],
+    "features": [
+      "shortHair",
+      "brownHair",
+      "noAccessories",
+      "brownClothes"
+    ],
     "labelTransform": "80.5|0.5"
   },
   "us-066": {
@@ -1622,7 +1841,13 @@
       "en": "the native chief",
       "pt": "o chefe indígena"
     },
-    "features": ["longHair", "blackHair", "necklace", "brownClothes", "patternedShirt"],
+    "features": [
+      "longHair",
+      "blackHair",
+      "necklace",
+      "brownClothes",
+      "patternedShirt"
+    ],
     "labelTransform": "82|0"
   },
   "us-069": {
@@ -1641,7 +1866,14 @@
       "en": "the sketchy slacker",
       "pt": "o vagabundo suspeito"
     },
-    "features": ["hat", "earrings", "brownHair", "shortHair", "showTeeth", "orangeClothes"],
+    "features": [
+      "hat",
+      "earrings",
+      "brownHair",
+      "shortHair",
+      "showTeeth",
+      "orangeClothes"
+    ],
     "labelTransform": "82.5|0"
   },
   "us-070": {
@@ -1660,7 +1892,13 @@
       "en": "the naughty old lady",
       "pt": "a velhinha safada"
     },
-    "features": ["greyHair", "earrings", "headscarf", "purpleClothes", "mediumHair"],
+    "features": [
+      "greyHair",
+      "earrings",
+      "headscarf",
+      "purpleClothes",
+      "mediumHair"
+    ],
     "labelTransform": "84|0"
   },
   "us-071": {
@@ -1708,7 +1946,12 @@
       "en": "the quiet realist",
       "pt": "o realista quieto"
     },
-    "features": ["shortHair", "brownHair", "noAccessories", "greenClothes"],
+    "features": [
+      "shortHair",
+      "brownHair",
+      "noAccessories",
+      "greenClothes"
+    ],
     "labelTransform": "82.5|0"
   },
   "us-073": {
@@ -1727,7 +1970,14 @@
       "en": "the innocent bookworm",
       "pt": "a leitora inocente"
     },
-    "features": ["redHair", "shortHair", "lipstick", "noAccessories", "redClothes", "turtleNeck"],
+    "features": [
+      "redHair",
+      "shortHair",
+      "lipstick",
+      "noAccessories",
+      "redClothes",
+      "turtleNeck"
+    ],
     "labelTransform": "84.5|0"
   },
   "us-074": {
@@ -1746,7 +1996,14 @@
       "en": "the friendly tech guy",
       "pt": "o cara simpático da tecnologia"
     },
-    "features": ["redHair", "shortHair", "beard", "glasses", "blueClothes", "zipper"],
+    "features": [
+      "redHair",
+      "shortHair",
+      "beard",
+      "glasses",
+      "blueClothes",
+      "zipper"
+    ],
     "labelTransform": "81|1"
   },
   "us-075": {
@@ -1793,7 +2050,15 @@
       "en": "the cozy neighborhood baker",
       "pt": "a padeira acolhedora do bairro"
     },
-    "features": ["blackHair", "glasses", "lipstick", "mediumHair", "whiteShirt", "earrings", "necklace"],
+    "features": [
+      "blackHair",
+      "glasses",
+      "lipstick",
+      "mediumHair",
+      "whiteShirt",
+      "earrings",
+      "necklace"
+    ],
     "labelTransform": "83.5|0"
   },
   "us-077": {
@@ -1812,7 +2077,15 @@
       "en": "the strict master chef",
       "pt": "o chef rigoroso"
     },
-    "features": ["shortHair", "blackHair", "glasses", "hat", "avoidingCamera", "buttonShirt", "whiteShirt"],
+    "features": [
+      "shortHair",
+      "blackHair",
+      "glasses",
+      "hat",
+      "avoidingCamera",
+      "buttonShirt",
+      "whiteShirt"
+    ],
     "labelTransform": "82.5|-1"
   },
   "us-078": {
@@ -1831,7 +2104,14 @@
       "en": "the disciplined marine",
       "pt": "o fuzileiro disciplinado"
     },
-    "features": ["blackHair", "shortHair", "hat", "buttonShirt", "blueClothes", "avoidingCamera"],
+    "features": [
+      "blackHair",
+      "shortHair",
+      "hat",
+      "buttonShirt",
+      "blueClothes",
+      "avoidingCamera"
+    ],
     "labelTransform": "84|0"
   },
   "us-079": {
@@ -1850,7 +2130,13 @@
       "en": "the tough-minded lesbian",
       "pt": "a lésbica durona"
     },
-    "features": ["shortHair", "lipstick", "glasses", "blackHair", "whiteShirt"],
+    "features": [
+      "shortHair",
+      "lipstick",
+      "glasses",
+      "blackHair",
+      "whiteShirt"
+    ],
     "labelTransform": "83|0"
   },
   "us-080": {
@@ -1869,7 +2155,12 @@
       "en": "the caring doctor",
       "pt": "a médica dedicada"
     },
-    "features": ["brownHair", "mediumHair", "blueClothes", "lipstick"],
+    "features": [
+      "brownHair",
+      "mediumHair",
+      "blueClothes",
+      "lipstick"
+    ],
     "labelTransform": "82|0"
   },
   "us-081": {
@@ -1888,7 +2179,15 @@
       "en": "the eccentric vampire",
       "pt": "o vampiro excêntrico"
     },
-    "features": ["shortHair", "greyHair", "tie", "buttonShirt", "blackClothes", "bow", "whiteShirt"],
+    "features": [
+      "shortHair",
+      "greyHair",
+      "tie",
+      "buttonShirt",
+      "blackClothes",
+      "bow",
+      "whiteShirt"
+    ],
     "labelTransform": "80.5|0"
   },
   "us-082": {
@@ -1907,7 +2206,15 @@
       "en": "the fat mafia boss",
       "pt": "o chefão mafioso gordo"
     },
-    "features": ["hat", "blackHair", "shortHair", "tie", "buttonShirt", "whiteShirt", "blackClothes"],
+    "features": [
+      "hat",
+      "blackHair",
+      "shortHair",
+      "tie",
+      "buttonShirt",
+      "whiteShirt",
+      "blackClothes"
+    ],
     "labelTransform": "81.5|0"
   },
   "us-083": {
@@ -1926,7 +2233,13 @@
       "en": "the arctic survivor",
       "pt": "o sobrevivente do ártico"
     },
-    "features": ["blackHair", "shortHair", "hoodie", "orangeClothes", "bow"],
+    "features": [
+      "blackHair",
+      "shortHair",
+      "hoodie",
+      "orangeClothes",
+      "bow"
+    ],
     "labelTransform": "80|0"
   },
   "us-084": {
@@ -1945,7 +2258,15 @@
       "en": "the golden retriever boyfriend",
       "pt": "o namorado golden retriever"
     },
-    "features": ["brownHair", "shortHair", "beard", "hoodie", "showTeeth", "greenClothes", "noAccessories"],
+    "features": [
+      "brownHair",
+      "shortHair",
+      "beard",
+      "hoodie",
+      "showTeeth",
+      "greenClothes",
+      "noAccessories"
+    ],
     "labelTransform": "80|0"
   },
   "us-085": {
@@ -1964,7 +2285,14 @@
       "en": "the student",
       "pt": "a estudante"
     },
-    "features": ["brownHair", "glasses", "pinkClothes", "redClothes", "lipstick", "mediumHair"],
+    "features": [
+      "brownHair",
+      "glasses",
+      "pinkClothes",
+      "redClothes",
+      "lipstick",
+      "mediumHair"
+    ],
     "labelTransform": "83|0"
   },
   "us-086": {
@@ -1983,7 +2311,13 @@
       "en": "the geisha",
       "pt": "a gueixa"
     },
-    "features": ["blackHair", "longHair", "wearingFlowers", "brownClothes", "lipstick"],
+    "features": [
+      "blackHair",
+      "longHair",
+      "wearingFlowers",
+      "brownClothes",
+      "lipstick"
+    ],
     "labelTransform": "83|-0.5"
   },
   "us-087": {
@@ -2002,7 +2336,16 @@
       "en": "the abroad exchange student",
       "pt": "a estudante de intercâmbio"
     },
-    "features": ["hat", "redHair", "longHair", "lipstick", "earrings", "showTeeth", "necklace", "redClothes"],
+    "features": [
+      "hat",
+      "redHair",
+      "longHair",
+      "lipstick",
+      "earrings",
+      "showTeeth",
+      "necklace",
+      "redClothes"
+    ],
     "labelTransform": "81.5|-1"
   },
   "us-088": {
@@ -2021,7 +2364,12 @@
       "en": "the golden child",
       "pt": "o filho exemplar"
     },
-    "features": ["shortHair", "brownHair", "noAccessories", "blueClothes"],
+    "features": [
+      "shortHair",
+      "brownHair",
+      "noAccessories",
+      "blueClothes"
+    ],
     "labelTransform": "81|0"
   },
   "us-089": {
@@ -2040,7 +2388,14 @@
       "en": "the calm professional",
       "pt": "a profissional tranquila"
     },
-    "features": ["earrings", "necklace", "lipstick", "blackHair", "longHair", "blueClothes"],
+    "features": [
+      "earrings",
+      "necklace",
+      "lipstick",
+      "blackHair",
+      "longHair",
+      "blueClothes"
+    ],
     "labelTransform": "82|-0.5"
   },
   "us-090": {
@@ -2059,7 +2414,14 @@
       "en": "the bombshell",
       "pt": "a mulher fatal"
     },
-    "features": ["lipstick", "longHair", "redHair", "noAccessories", "showTeeth", "redClothes"],
+    "features": [
+      "lipstick",
+      "longHair",
+      "redHair",
+      "noAccessories",
+      "showTeeth",
+      "redClothes"
+    ],
     "labelTransform": "84.5|0"
   },
   "us-091": {
@@ -2078,7 +2440,11 @@
       "en": "the karate master",
       "pt": "o mestre de karatê"
     },
-    "features": ["shortHair", "blackHair", "noAccessories"],
+    "features": [
+      "shortHair",
+      "blackHair",
+      "noAccessories"
+    ],
     "labelTransform": "83.5|0"
   },
   "us-092": {
@@ -2097,7 +2463,14 @@
       "en": "the government worker",
       "pt": "a funcionária pública"
     },
-    "features": ["longHair", "brownHair", "glasses", "earrings", "necklace", "greenClothes"],
+    "features": [
+      "longHair",
+      "brownHair",
+      "glasses",
+      "earrings",
+      "necklace",
+      "greenClothes"
+    ],
     "labelTransform": "82.5|1"
   },
   "us-093": {
@@ -2116,7 +2489,13 @@
       "en": "the nice guy",
       "pt": "o cara gente boa"
     },
-    "features": ["redHair", "shortHair", "noAccessories", "showTeeth", "blueClothes"],
+    "features": [
+      "redHair",
+      "shortHair",
+      "noAccessories",
+      "showTeeth",
+      "blueClothes"
+    ],
     "labelTransform": "80|0"
   },
   "us-094": {
@@ -2135,7 +2514,12 @@
       "en": "the bearded everyman",
       "pt": "o homem comum barbudo"
     },
-    "features": ["shortHair", "brownHair", "beard", "noAccessories"],
+    "features": [
+      "shortHair",
+      "brownHair",
+      "beard",
+      "noAccessories"
+    ],
     "labelTransform": "81|0"
   },
   "us-095": {
@@ -2154,7 +2538,13 @@
       "en": "the low-profile freelancer",
       "pt": "o freelancer discreto"
     },
-    "features": ["shortHair", "beard", "brownHair", "noAccessories", "orangeClothes"],
+    "features": [
+      "shortHair",
+      "beard",
+      "brownHair",
+      "noAccessories",
+      "orangeClothes"
+    ],
     "labelTransform": "82.5|0"
   },
   "us-096": {
@@ -2203,7 +2593,12 @@
       "en": "the street punk enforcer",
       "pt": "o capanga punk de rua"
     },
-    "features": ["earrings", "bald", "blackClothes", "noHairInfo"],
+    "features": [
+      "earrings",
+      "bald",
+      "blackClothes",
+      "noHairInfo"
+    ],
     "labelTransform": "84|0"
   },
   "us-098": {
@@ -2222,7 +2617,13 @@
       "en": "the intimidating bar regular",
       "pt": "o frequentador intimidador de bar"
     },
-    "features": ["brownHair", "shortHair", "beard", "noAccessories", "blackClothes"],
+    "features": [
+      "brownHair",
+      "shortHair",
+      "beard",
+      "noAccessories",
+      "blackClothes"
+    ],
     "labelTransform": "84|0"
   },
   "us-099": {
@@ -2241,7 +2642,15 @@
       "en": "the samba girl",
       "pt": "a passista de samba"
     },
-    "features": ["brownHair", "shortHair", "earrings", "necklace", "showTeeth", "patternedShirt", "lipstick"],
+    "features": [
+      "brownHair",
+      "shortHair",
+      "earrings",
+      "necklace",
+      "showTeeth",
+      "patternedShirt",
+      "lipstick"
+    ],
     "labelTransform": "81|-0.5"
   },
   "us-100": {
@@ -2289,7 +2698,14 @@
       "en": "the bargain shop owner",
       "pt": "o dono da lojinha de tudo barato"
     },
-    "features": ["hat", "glasses", "shortHair", "blackHair", "avoidingCamera", "greyClothes"],
+    "features": [
+      "hat",
+      "glasses",
+      "shortHair",
+      "blackHair",
+      "avoidingCamera",
+      "greyClothes"
+    ],
     "labelTransform": "82.5|0"
   },
   "us-102": {
@@ -2337,7 +2753,14 @@
       "en": "the thoughtful community regular",
       "pt": "o frequentador reflexivo da comunidade"
     },
-    "features": ["glasses", "beard", "shortHair", "hat", "brownHair", "brownClothes"],
+    "features": [
+      "glasses",
+      "beard",
+      "shortHair",
+      "hat",
+      "brownHair",
+      "brownClothes"
+    ],
     "labelTransform": "81|-1"
   },
   "us-104": {
@@ -2356,7 +2779,13 @@
       "en": "the handsome priest",
       "pt": "o padre bonito"
     },
-    "features": ["shortHair", "brownHair", "beard", "noAccessories", "blackClothes"],
+    "features": [
+      "shortHair",
+      "brownHair",
+      "beard",
+      "noAccessories",
+      "blackClothes"
+    ],
     "labelTransform": "83|0"
   },
   "us-105": {
@@ -2404,7 +2833,14 @@
       "en": "the community leader",
       "pt": "a líder comunitária"
     },
-    "features": ["necklace", "earrings", "brownHair", "longHair", "lipstick", "blueClothes"],
+    "features": [
+      "necklace",
+      "earrings",
+      "brownHair",
+      "longHair",
+      "lipstick",
+      "blueClothes"
+    ],
     "labelTransform": "80.5|0"
   },
   "us-107": {
@@ -2453,7 +2889,13 @@
       "en": "the soccer player",
       "pt": "o jogador de futebol"
     },
-    "features": ["earrings", "brownHair", "shortHair", "showTeeth", "yellowClothes"],
+    "features": [
+      "earrings",
+      "brownHair",
+      "shortHair",
+      "showTeeth",
+      "yellowClothes"
+    ],
     "labelTransform": "82|0"
   },
   "us-109": {
@@ -2472,7 +2914,15 @@
       "en": "the nun",
       "pt": "a freira"
     },
-    "features": ["blackHair", "hat", "lipstick", "headscarf", "avoidingCamera", "blackClothes", "noHairInfo"],
+    "features": [
+      "blackHair",
+      "hat",
+      "lipstick",
+      "headscarf",
+      "avoidingCamera",
+      "blackClothes",
+      "noHairInfo"
+    ],
     "labelTransform": "84.5|0"
   },
   "us-110": {
@@ -2520,7 +2970,15 @@
       "en": "the drag queen",
       "pt": "a drag queen extravagante"
     },
-    "features": ["necklace", "redHair", "longHair", "earrings", "lipstick", "wearingFlowers", "pinkClothes"],
+    "features": [
+      "necklace",
+      "redHair",
+      "longHair",
+      "earrings",
+      "lipstick",
+      "wearingFlowers",
+      "pinkClothes"
+    ],
     "labelTransform": "82|-0.5"
   },
   "us-112": {
@@ -2539,7 +2997,15 @@
       "en": "the Jamaican",
       "pt": "o jamaicano"
     },
-    "features": ["hat", "brownHair", "longHair", "goatee", "mustache", "greenClothes", "zipper"],
+    "features": [
+      "hat",
+      "brownHair",
+      "longHair",
+      "goatee",
+      "mustache",
+      "greenClothes",
+      "zipper"
+    ],
     "labelTransform": "85|0"
   },
   "us-113": {
@@ -2558,7 +3024,13 @@
       "en": "the korean boy",
       "pt": "o garoto coreano"
     },
-    "features": ["shortHair", "brownHair", "noAccessories", "whiteShirt", "blueClothes"],
+    "features": [
+      "shortHair",
+      "brownHair",
+      "noAccessories",
+      "whiteShirt",
+      "blueClothes"
+    ],
     "labelTransform": "84|0"
   },
   "us-114": {
@@ -2577,7 +3049,15 @@
       "en": "the archaeologist",
       "pt": "o arqueólogo"
     },
-    "features": ["shortHair", "brownHair", "beard", "hat", "buttonShirt", "whiteShirt", "brownClothes"],
+    "features": [
+      "shortHair",
+      "brownHair",
+      "beard",
+      "hat",
+      "buttonShirt",
+      "whiteShirt",
+      "brownClothes"
+    ],
     "labelTransform": "83|0"
   },
   "us-115": {
@@ -2596,7 +3076,14 @@
       "en": "the Hawaiian boy",
       "pt": "o garoto havaiano"
     },
-    "features": ["shortHair", "brownHair", "necklace", "showTeeth", "wearingFlowers", "orangeClothes"],
+    "features": [
+      "shortHair",
+      "brownHair",
+      "necklace",
+      "showTeeth",
+      "wearingFlowers",
+      "orangeClothes"
+    ],
     "labelTransform": "83|-2"
   },
   "us-116": {
@@ -2643,7 +3130,13 @@
       "en": "the awkward introvert",
       "pt": "o introvertido tímido"
     },
-    "features": ["glasses", "shortHair", "blackHair", "avoidingCamera", "patternedShirt"],
+    "features": [
+      "glasses",
+      "shortHair",
+      "blackHair",
+      "avoidingCamera",
+      "patternedShirt"
+    ],
     "labelTransform": "84|1.5"
   },
   "us-118": {
@@ -2692,7 +3185,14 @@
       "en": "the shy tech student",
       "pt": "o estudante de tecnologia tímido"
     },
-    "features": ["shortHair", "blackHair", "mustache", "glasses", "orangeClothes", "patternedShirt"],
+    "features": [
+      "shortHair",
+      "blackHair",
+      "mustache",
+      "glasses",
+      "orangeClothes",
+      "patternedShirt"
+    ],
     "labelTransform": "85.5|0"
   },
   "us-120": {
@@ -2739,7 +3239,12 @@
       "en": "the mexican mom",
       "pt": "a mãe mexicana"
     },
-    "features": ["brownHair", "shortHair", "earrings", "patternedShirt"],
+    "features": [
+      "brownHair",
+      "shortHair",
+      "earrings",
+      "patternedShirt"
+    ],
     "labelTransform": "83.5|0"
   },
   "us-122": {
@@ -2758,7 +3263,15 @@
       "en": "the \"superhero\" autistic man",
       "pt": "o \"super-herói\" autista"
     },
-    "features": ["shortHair", "bald", "glasses", "brownHair", "blueClothes", "redClothes", "patternedShirt"],
+    "features": [
+      "shortHair",
+      "bald",
+      "glasses",
+      "brownHair",
+      "blueClothes",
+      "redClothes",
+      "patternedShirt"
+    ],
     "labelTransform": "86|0"
   },
   "us-123": {
@@ -2777,7 +3290,14 @@
       "en": "the tiger mom",
       "pt": "a mãe tigre"
     },
-    "features": ["longHair", "blackHair", "necklace", "buttonShirt", "whiteShirt", "hairTie"],
+    "features": [
+      "longHair",
+      "blackHair",
+      "necklace",
+      "buttonShirt",
+      "whiteShirt",
+      "hairTie"
+    ],
     "labelTransform": "82|0.5"
   },
   "us-124": {
@@ -2796,7 +3316,13 @@
       "en": "the goth girl",
       "pt": "a garota gótica"
     },
-    "features": ["blackHair", "longHair", "lipstick", "noAccessories", "blackClothes"],
+    "features": [
+      "blackHair",
+      "longHair",
+      "lipstick",
+      "noAccessories",
+      "blackClothes"
+    ],
     "labelTransform": "79|2.5"
   },
   "us-125": {
@@ -2844,7 +3370,14 @@
       "en": "the model",
       "pt": "o modelo"
     },
-    "features": ["shortHair", "blackHair", "glasses", "buttonShirt", "blueClothes", "hairyChest"],
+    "features": [
+      "shortHair",
+      "blackHair",
+      "glasses",
+      "buttonShirt",
+      "blueClothes",
+      "hairyChest"
+    ],
     "labelTransform": "82.5|0"
   },
   "us-127": {
@@ -2863,7 +3396,13 @@
       "en": "the black bald model",
       "pt": "a modelo negra careca"
     },
-    "features": ["bald", "lipstick", "noAccessories", "yellowClothes", "blackHair"],
+    "features": [
+      "bald",
+      "lipstick",
+      "noAccessories",
+      "yellowClothes",
+      "blackHair"
+    ],
     "labelTransform": "82.5|2"
   },
   "us-128": {
@@ -2915,7 +3454,14 @@
       "en": "the vitiligo girl",
       "pt": "a garota com vitiligo"
     },
-    "features": ["mediumHair", "blackHair", "earrings", "buttonShirt", "whiteShirt", "lipstick"],
+    "features": [
+      "mediumHair",
+      "blackHair",
+      "earrings",
+      "buttonShirt",
+      "whiteShirt",
+      "lipstick"
+    ],
     "labelTransform": "83|2"
   },
   "us-130": {
@@ -2961,7 +3507,13 @@
       "en": "the plastic surgery doll",
       "pt": "a boneca de cirurgia plástica"
     },
-    "features": ["shortHair", "blondeHair", "lipstick", "noAccessories", "shirtless"],
+    "features": [
+      "shortHair",
+      "blondeHair",
+      "lipstick",
+      "noAccessories",
+      "shirtless"
+    ],
     "labelTransform": "82|-1"
   },
   "us-132": {
@@ -2980,7 +3532,13 @@
       "en": "the hooligan",
       "pt": "o hooligan"
     },
-    "features": ["mediumHair", "bald", "coloredHair", "noAccessories", "whiteShirt"],
+    "features": [
+      "mediumHair",
+      "bald",
+      "coloredHair",
+      "noAccessories",
+      "whiteShirt"
+    ],
     "labelTransform": "82.5|1"
   },
   "us-133": {
@@ -2999,7 +3557,13 @@
       "en": "the monk",
       "pt": "o monge"
     },
-    "features": ["bald", "greyHair", "noAccessories", "avoidingCamera", "brownClothes"],
+    "features": [
+      "bald",
+      "greyHair",
+      "noAccessories",
+      "avoidingCamera",
+      "brownClothes"
+    ],
     "labelTransform": "81|0"
   },
   "us-134": {
@@ -3018,7 +3582,14 @@
       "en": "the spoiled heir",
       "pt": "o herdeiro mimado"
     },
-    "features": ["brownHair", "shortHair", "tie", "buttonShirt", "whiteShirt", "blueClothes"],
+    "features": [
+      "brownHair",
+      "shortHair",
+      "tie",
+      "buttonShirt",
+      "whiteShirt",
+      "blueClothes"
+    ],
     "labelTransform": "83.5|-1.5|0.9"
   },
   "us-135": {
@@ -3037,7 +3608,12 @@
       "en": "the bodybuilder",
       "pt": "o fisiculturista"
     },
-    "features": ["shortHair", "blondeHair", "noAccessories", "shirtless"],
+    "features": [
+      "shortHair",
+      "blondeHair",
+      "noAccessories",
+      "shirtless"
+    ],
     "labelTransform": "80.5|-1"
   },
   "us-136": {
@@ -3056,7 +3632,12 @@
       "en": "the pierced rebel",
       "pt": "a rebelde perfurada"
     },
-    "features": ["bald", "earrings", "piercings", "brownHair"],
+    "features": [
+      "bald",
+      "earrings",
+      "piercings",
+      "brownHair"
+    ],
     "labelTransform": "81|2.5"
   },
   "us-137": {
@@ -3075,7 +3656,13 @@
       "en": "the karen",
       "pt": "a karen"
     },
-    "features": ["shortHair", "blondeHair", "earrings", "wearingStripes", "patternedShirt"],
+    "features": [
+      "shortHair",
+      "blondeHair",
+      "earrings",
+      "wearingStripes",
+      "patternedShirt"
+    ],
     "labelTransform": "82|-0.5"
   },
   "us-138": {
@@ -3094,7 +3681,15 @@
       "en": "the disney adult",
       "pt": "a adulta da disney"
     },
-    "features": ["brownHair", "mediumHair", "earrings", "showTeeth", "pinkClothes", "bow", "patternedShirt"],
+    "features": [
+      "brownHair",
+      "mediumHair",
+      "earrings",
+      "showTeeth",
+      "pinkClothes",
+      "bow",
+      "patternedShirt"
+    ],
     "labelTransform": "83.5|0"
   },
   "us-139": {
@@ -3113,7 +3708,13 @@
       "en": "the dwarf",
       "pt": "o anão"
     },
-    "features": ["shortHair", "blondeHair", "noAccessories", "showTeeth", "blueClothes"],
+    "features": [
+      "shortHair",
+      "blondeHair",
+      "noAccessories",
+      "showTeeth",
+      "blueClothes"
+    ],
     "labelTransform": "82|0"
   },
   "us-140": {
@@ -3160,7 +3761,14 @@
       "en": "the pervert incel",
       "pt": "o incel pervertido"
     },
-    "features": ["bald", "shortHair", "brownHair", "glasses", "hairyChest", "shirtless"],
+    "features": [
+      "bald",
+      "shortHair",
+      "brownHair",
+      "glasses",
+      "hairyChest",
+      "shirtless"
+    ],
     "labelTransform": "82.5|0"
   },
   "us-142": {
@@ -3208,7 +3816,13 @@
       "en": "the emo",
       "pt": "o emo"
     },
-    "features": ["mediumHair", "blackHair", "piercings", "avoidingCamera", "blackClothes"],
+    "features": [
+      "mediumHair",
+      "blackHair",
+      "piercings",
+      "avoidingCamera",
+      "blackClothes"
+    ],
     "labelTransform": "83|0"
   },
   "us-144": {
@@ -3227,7 +3841,12 @@
       "en": "the ex-con",
       "pt": "o ex-presidiário"
     },
-    "features": ["bald", "goatee", "whiteShirt", "brownHair"],
+    "features": [
+      "bald",
+      "goatee",
+      "whiteShirt",
+      "brownHair"
+    ],
     "labelTransform": "81.5|2.5"
   },
   "us-145": {
@@ -3246,7 +3865,13 @@
       "en": "the exhausted clerk",
       "pt": "a atendente exausta"
     },
-    "features": ["mediumHair", "blackHair", "buttonShirt", "whiteShirt", "blueClothes"],
+    "features": [
+      "mediumHair",
+      "blackHair",
+      "buttonShirt",
+      "whiteShirt",
+      "blueClothes"
+    ],
     "labelTransform": "82|0"
   },
   "us-146": {
@@ -3294,7 +3919,13 @@
       "en": "the meth addict",
       "pt": "o dependente de metanfetamina"
     },
-    "features": ["blondeHair", "shortHair", "noAccessories", "showTeeth", "beigeClothes"],
+    "features": [
+      "blondeHair",
+      "shortHair",
+      "noAccessories",
+      "showTeeth",
+      "beigeClothes"
+    ],
     "labelTransform": "83|2"
   },
   "us-148": {
@@ -3313,7 +3944,12 @@
       "en": "the albino",
       "pt": "o albino"
     },
-    "features": ["noAccessories", "blackClothes", "shortHair", "blondeHair"],
+    "features": [
+      "noAccessories",
+      "blackClothes",
+      "shortHair",
+      "blondeHair"
+    ],
     "labelTransform": "83|1.5"
   },
   "us-149": {
@@ -3332,7 +3968,11 @@
       "en": "the native girl",
       "pt": "a jovem indígena"
     },
-    "features": ["longHair", "blackHair", "patternedShirt"],
+    "features": [
+      "longHair",
+      "blackHair",
+      "patternedShirt"
+    ],
     "labelTransform": "81.5|2"
   },
   "us-150": {
@@ -3351,7 +3991,12 @@
       "en": "The Dominatrix",
       "pt": "A Dominadora"
     },
-    "features": ["mediumHair", "blackHair", "lipstick", "blackClothes"],
+    "features": [
+      "mediumHair",
+      "blackHair",
+      "lipstick",
+      "blackClothes"
+    ],
     "labelTransform": "83|0"
   },
   "us-151": {
@@ -3370,7 +4015,13 @@
       "en": "The Bouncer",
       "pt": "O Segurança"
     },
-    "features": ["shortHair", "blackHair", "beard", "blackClothes", "buttonShirt"],
+    "features": [
+      "shortHair",
+      "blackHair",
+      "beard",
+      "blackClothes",
+      "buttonShirt"
+    ],
     "labelTransform": "81.5|0.5"
   },
   "us-152": {
@@ -3389,7 +4040,13 @@
       "en": "The Furry",
       "pt": "O Furry"
     },
-    "features": ["longHair", "brownHair", "whiteShirt", "pinkClothes", "hat"],
+    "features": [
+      "longHair",
+      "brownHair",
+      "whiteShirt",
+      "pinkClothes",
+      "hat"
+    ],
     "labelTransform": "82|0"
   },
   "us-153": {
@@ -3408,7 +4065,15 @@
       "en": "The Rice Field Elder",
       "pt": "O Ancião do Arrozal"
     },
-    "features": ["greyHair", "shortHair", "bald", "showTeeth", "blueClothes", "hat", "buttonShirt"],
+    "features": [
+      "greyHair",
+      "shortHair",
+      "bald",
+      "showTeeth",
+      "blueClothes",
+      "hat",
+      "buttonShirt"
+    ],
     "labelTransform": "82.5|0.5|1.1"
   },
   "us-154": {
@@ -3427,7 +4092,14 @@
       "en": "The Gentle Optimist",
       "pt": "O Otimista Gentil"
     },
-    "features": ["shortHair", "brownHair", "blueClothes", "noAccessories", "buttonShirt", "avoidingCamera"],
+    "features": [
+      "shortHair",
+      "brownHair",
+      "blueClothes",
+      "noAccessories",
+      "buttonShirt",
+      "avoidingCamera"
+    ],
     "labelTransform": "82|0"
   },
   "us-155": {
@@ -3446,7 +4118,13 @@
       "en": "The Grumpy Housewife",
       "pt": "A Dona de Casa Mal-Humorada"
     },
-    "features": ["blueClothes", "mediumHair", "lipstick", "longHair", "brownHair"],
+    "features": [
+      "blueClothes",
+      "mediumHair",
+      "lipstick",
+      "longHair",
+      "brownHair"
+    ],
     "labelTransform": "80.5|-1"
   },
   "us-156": {
@@ -3465,7 +4143,13 @@
       "en": "The Candomblé Priestess",
       "pt": "Mãe de Santo"
     },
-    "features": ["avoidingCamera", "headscarf", "necklace", "whiteShirt", "noHairInfo"],
+    "features": [
+      "avoidingCamera",
+      "headscarf",
+      "necklace",
+      "whiteShirt",
+      "noHairInfo"
+    ],
     "labelTransform": "83.5|0"
   },
   "us-157": {
@@ -3484,7 +4168,15 @@
       "en": "The Cheerful Scout Leader",
       "pt": "Líder Escoteira Animada"
     },
-    "features": ["blondeHair", "scarf", "longHair", "showTeeth", "hairTie", "buttonShirt", "beigeClothes"],
+    "features": [
+      "blondeHair",
+      "scarf",
+      "longHair",
+      "showTeeth",
+      "hairTie",
+      "buttonShirt",
+      "beigeClothes"
+    ],
     "labelTransform": "83|0"
   },
   "us-158": {
@@ -3531,7 +4223,15 @@
       "en": "The Sassy Tracksuit Queen",
       "pt": "A diva  atrevida"
     },
-    "features": ["earrings", "hoodie", "greenClothes", "lipstick", "brownHair", "mediumHair", "zipper"],
+    "features": [
+      "earrings",
+      "hoodie",
+      "greenClothes",
+      "lipstick",
+      "brownHair",
+      "mediumHair",
+      "zipper"
+    ],
     "labelTransform": "0|0"
   },
   "us-160": {
@@ -3550,7 +4250,13 @@
       "en": "The Grumpy Foodie",
       "pt": "O Comilão Rabugento"
     },
-    "features": ["avoidingCamera", "blackHair", "noAccessories", "greenClothes", "shortHair"],
+    "features": [
+      "avoidingCamera",
+      "blackHair",
+      "noAccessories",
+      "greenClothes",
+      "shortHair"
+    ],
     "labelTransform": "0|0"
   },
   "us-161": {
@@ -3569,7 +4275,13 @@
       "en": "the elegant trans woman",
       "pt": "a mulher trans elegante"
     },
-    "features": ["blackClothes", "earrings", "necklace", "brownHair", "longHair"],
+    "features": [
+      "blackClothes",
+      "earrings",
+      "necklace",
+      "brownHair",
+      "longHair"
+    ],
     "labelTransform": "0|0"
   },
   "us-162": {
@@ -3588,7 +4300,13 @@
       "en": "the conjoined twins",
       "pt": "as gêmeas siamesas"
     },
-    "features": ["avoidingCamera", "blondeHair", "noAccessories", "patternedShirt", "longHair"],
+    "features": [
+      "avoidingCamera",
+      "blondeHair",
+      "noAccessories",
+      "patternedShirt",
+      "longHair"
+    ],
     "labelTransform": "81|0"
   },
   "us-163": {
@@ -3607,7 +4325,12 @@
       "en": "the skinny gay boy",
       "pt": "a gay poc"
     },
-    "features": ["blackClothes", "brownHair", "shortHair", "necklace"],
+    "features": [
+      "blackClothes",
+      "brownHair",
+      "shortHair",
+      "necklace"
+    ],
     "labelTransform": "0|0"
   },
   "us-164": {
@@ -3626,7 +4349,14 @@
       "en": "the call girl",
       "pt": "a garota de programa"
     },
-    "features": ["blondeHair", "brownClothes", "earrings", "necklace", "lipstick", "mediumHair"],
+    "features": [
+      "blondeHair",
+      "brownClothes",
+      "earrings",
+      "necklace",
+      "lipstick",
+      "mediumHair"
+    ],
     "labelTransform": "0|0"
   },
   "us-165": {
@@ -3707,7 +4437,15 @@
       "en": "the confident arab sheikh",
       "pt": "o sheique árabe confiante"
     },
-    "features": ["avoidingCamera", "beard", "blackHair", "hat", "headscarf", "whiteShirt", "shortHair"],
+    "features": [
+      "avoidingCamera",
+      "beard",
+      "blackHair",
+      "hat",
+      "headscarf",
+      "whiteShirt",
+      "shortHair"
+    ],
     "labelTransform": "83.5|-0.5"
   },
   "us-168": {
@@ -3726,7 +4464,14 @@
       "en": "the corrupt politician",
       "pt": "o político corrupto"
     },
-    "features": ["avoidingCamera", "blueClothes", "tie", "buttonShirt", "greyHair", "shortHair"],
+    "features": [
+      "avoidingCamera",
+      "blueClothes",
+      "tie",
+      "buttonShirt",
+      "greyHair",
+      "shortHair"
+    ],
     "labelTransform": "81.5|0"
   },
   "us-169": {
@@ -3745,7 +4490,15 @@
       "en": "the crazy rich asian",
       "pt": "a asiática riquíssima extravagante"
     },
-    "features": ["blackHair", "earrings", "necklace", "greenClothes", "longHair", "hairTie", "lipstick"],
+    "features": [
+      "blackHair",
+      "earrings",
+      "necklace",
+      "greenClothes",
+      "longHair",
+      "hairTie",
+      "lipstick"
+    ],
     "labelTransform": "82|-1"
   },
   "us-170": {
@@ -3764,7 +4517,13 @@
       "en": "the burqa woman",
       "pt": "a mulher de burca misteriosa"
     },
-    "features": ["avoidingCamera", "blackClothes", "headscarf", "noHairInfo", "noAccessories"],
+    "features": [
+      "avoidingCamera",
+      "blackClothes",
+      "headscarf",
+      "noHairInfo",
+      "noAccessories"
+    ],
     "labelTransform": "80.5|0.5"
   },
   "us-171": {
@@ -3841,7 +4600,14 @@
       "en": "The Drunk Party Girl",
       "pt": "A Garota da Festa Bêbada"
     },
-    "features": ["pinkClothes", "lipstick", "redHair", "mediumHair", "showTeeth", "necklace"],
+    "features": [
+      "pinkClothes",
+      "lipstick",
+      "redHair",
+      "mediumHair",
+      "showTeeth",
+      "necklace"
+    ],
     "labelTransform": "81|2"
   },
   "us-174": {
@@ -3888,7 +4654,13 @@
       "en": "the moody aunt",
       "pt": "a tia de mau humor"
     },
-    "features": ["earrings", "necklace", "whiteShirt", "brownHair", "shortHair"],
+    "features": [
+      "earrings",
+      "necklace",
+      "whiteShirt",
+      "brownHair",
+      "shortHair"
+    ],
     "labelTransform": "0|0"
   },
   "us-176": {
@@ -3991,7 +4763,12 @@
       "en": "the gamer girl",
       "pt": "a garota gamer"
     },
-    "features": ["blueClothes", "hoodie", "brownHair", "longHair"],
+    "features": [
+      "blueClothes",
+      "hoodie",
+      "brownHair",
+      "longHair"
+    ],
     "labelTransform": "0|0"
   },
   "us-180": {
@@ -4039,7 +4816,14 @@
       "en": "the curator",
       "pt": "o curador"
     },
-    "features": ["greenClothes", "greyHair", "scarf", "buttonShirt", "whiteShirt", "mediumHair"],
+    "features": [
+      "greenClothes",
+      "greyHair",
+      "scarf",
+      "buttonShirt",
+      "whiteShirt",
+      "mediumHair"
+    ],
     "labelTransform": "0|0"
   },
   "us-182": {
@@ -4058,7 +4842,14 @@
       "en": "the quiet masseuse",
       "pt": "a massagista reservada"
     },
-    "features": ["hairTie", "pinkClothes", "lipstick", "blackHair", "longHair", "noAccessories"],
+    "features": [
+      "hairTie",
+      "pinkClothes",
+      "lipstick",
+      "blackHair",
+      "longHair",
+      "noAccessories"
+    ],
     "labelTransform": "0|0"
   },
   "us-183": {
@@ -4077,7 +4868,12 @@
       "en": "the street beggar",
       "pt": "a moradora de rua"
     },
-    "features": ["necklace", "brownClothes", "brownHair", "longHair"],
+    "features": [
+      "necklace",
+      "brownClothes",
+      "brownHair",
+      "longHair"
+    ],
     "labelTransform": "0|0"
   },
   "us-184": {
@@ -4096,7 +4892,14 @@
       "en": "the stripper",
       "pt": "o stripper"
     },
-    "features": ["glasses", "hat", "blueClothes", "blackHair", "shortHair", "shirtless"],
+    "features": [
+      "glasses",
+      "hat",
+      "blueClothes",
+      "blackHair",
+      "shortHair",
+      "shirtless"
+    ],
     "labelTransform": "0|0"
   },
   "us-185": {
@@ -4115,7 +4918,14 @@
       "en": "the truck driver",
       "pt": "o caminhoneiro"
     },
-    "features": ["necklace", "whiteShirt", "goatee", "mustache", "greyHair", "shortHair"],
+    "features": [
+      "necklace",
+      "whiteShirt",
+      "goatee",
+      "mustache",
+      "greyHair",
+      "shortHair"
+    ],
     "labelTransform": "0|0"
   },
   "us-186": {
@@ -4134,7 +4944,13 @@
       "en": "the foodie",
       "pt": "o comilão"
     },
-    "features": ["patternedShirt", "whiteShirt", "mustache", "blackHair", "shortHair"],
+    "features": [
+      "patternedShirt",
+      "whiteShirt",
+      "mustache",
+      "blackHair",
+      "shortHair"
+    ],
     "labelTransform": "0|0"
   },
   "us-187": {
@@ -4180,7 +4996,14 @@
       "en": "the maid",
       "pt": "a empregada doméstica"
     },
-    "features": ["hat", "blackClothes", "lipstick", "blackHair", "longHair", "hairTie"],
+    "features": [
+      "hat",
+      "blackClothes",
+      "lipstick",
+      "blackHair",
+      "longHair",
+      "hairTie"
+    ],
     "labelTransform": "0|0"
   },
   "us-189": {
@@ -4199,7 +5022,13 @@
       "en": "the confident curvy queen",
       "pt": "a rainha curvilínea confiante"
     },
-    "features": ["blackClothes", "lipstick", "blackHair", "mediumHair", "noAccessories"],
+    "features": [
+      "blackClothes",
+      "lipstick",
+      "blackHair",
+      "mediumHair",
+      "noAccessories"
+    ],
     "labelTransform": "0|0"
   },
   "us-190": {
@@ -4218,7 +5047,14 @@
       "en": "the awkward lesbian",
       "pt": "a lésbica desajeitada"
     },
-    "features": ["glasses", "blueClothes", "buttonShirt", "blackHair", "mediumHair", "showTeeth"],
+    "features": [
+      "glasses",
+      "blueClothes",
+      "buttonShirt",
+      "blackHair",
+      "mediumHair",
+      "showTeeth"
+    ],
     "labelTransform": "0|0"
   },
   "us-191": {
@@ -4237,7 +5073,14 @@
       "en": "the wiccan",
       "pt": "a wiccana"
     },
-    "features": ["earrings", "necklace", "whiteShirt", "greyHair", "mediumHair", "avoidingCamera"],
+    "features": [
+      "earrings",
+      "necklace",
+      "whiteShirt",
+      "greyHair",
+      "mediumHair",
+      "avoidingCamera"
+    ],
     "labelTransform": "80.5|1|1.05"
   },
   "us-192": {
@@ -4256,7 +5099,15 @@
       "en": "the voodoo witch doctor",
       "pt": "a feiticeira vodu"
     },
-    "features": ["earrings", "hat", "necklace", "piercings", "blackClothes", "mediumHair", "blackHair"],
+    "features": [
+      "earrings",
+      "hat",
+      "necklace",
+      "piercings",
+      "blackClothes",
+      "mediumHair",
+      "blackHair"
+    ],
     "labelTransform": "0|0"
   },
   "us-193": {
@@ -4275,7 +5126,14 @@
       "en": "the Scottish girl",
       "pt": "a garota escocesa"
     },
-    "features": ["scarf", "greenClothes", "lipstick", "redHair", "longHair", "avoidingCamera"],
+    "features": [
+      "scarf",
+      "greenClothes",
+      "lipstick",
+      "redHair",
+      "longHair",
+      "avoidingCamera"
+    ],
     "labelTransform": "0|0"
   },
   "us-194": {
@@ -4294,7 +5152,15 @@
       "en": "the acne boy",
       "pt": "o garoto com acne"
     },
-    "features": ["hat", "hoodie", "purpleClothes", "whiteShirt", "mustache", "blackHair", "shortHair"],
+    "features": [
+      "hat",
+      "hoodie",
+      "purpleClothes",
+      "whiteShirt",
+      "mustache",
+      "blackHair",
+      "shortHair"
+    ],
     "labelTransform": "0|0"
   },
   "us-195": {
@@ -4313,7 +5179,14 @@
       "en": "the Russian henchman",
       "pt": "o capanga russo"
     },
-    "features": ["necklace", "blackClothes", "beard", "blondeHair", "bald", "zipper"],
+    "features": [
+      "necklace",
+      "blackClothes",
+      "beard",
+      "blondeHair",
+      "bald",
+      "zipper"
+    ],
     "labelTransform": "0|0"
   },
   "us-196": {
@@ -4332,7 +5205,12 @@
       "en": "the cancer survivor",
       "pt": "a sobrevivente do câncer"
     },
-    "features": ["headscarf", "bald", "greyClothes", "noHairInfo"],
+    "features": [
+      "headscarf",
+      "bald",
+      "greyClothes",
+      "noHairInfo"
+    ],
     "labelTransform": "0|0"
   },
   "us-197": {
@@ -4378,7 +5256,13 @@
       "en": "the devoted believer",
       "pt": "a devota fiel"
     },
-    "features": ["headscarf", "longHair", "brownHair", "brownClothes", "holdingSomething"],
+    "features": [
+      "headscarf",
+      "longHair",
+      "brownHair",
+      "brownClothes",
+      "holdingSomething"
+    ],
     "labelTransform": "0|0"
   },
   "us-199": {
@@ -4397,7 +5281,14 @@
       "en": "the cosplayer",
       "pt": "o cosplayer"
     },
-    "features": ["blackClothes", "brownClothes", "glasses", "hat", "shortHair", "brownHair"],
+    "features": [
+      "blackClothes",
+      "brownClothes",
+      "glasses",
+      "hat",
+      "shortHair",
+      "brownHair"
+    ],
     "labelTransform": "0|0"
   },
   "us-200": {
@@ -4416,7 +5307,13 @@
       "en": "the feminist",
       "pt": "a feminista"
     },
-    "features": ["pinkClothes", "coloredHair", "piercings", "mediumHair", "buttonShirt"],
+    "features": [
+      "pinkClothes",
+      "coloredHair",
+      "piercings",
+      "mediumHair",
+      "buttonShirt"
+    ],
     "labelTransform": "0|0"
   },
   "us-201": {
@@ -4523,7 +5420,14 @@
       "en": "the gym rat",
       "pt": "a malhada da academia"
     },
-    "features": ["noAccessories", "blueClothes", "longHair", "brownHair", "avoidingCamera", "hairTie"],
+    "features": [
+      "noAccessories",
+      "blueClothes",
+      "longHair",
+      "brownHair",
+      "avoidingCamera",
+      "hairTie"
+    ],
     "gbExclusive": true,
     "labelTransform": "0|0"
   },
@@ -4724,7 +5628,14 @@
       "en": "the telemarketer",
       "pt": "o atendente de telemarketing"
     },
-    "features": ["blueClothes", "buttonShirt", "beard", "blackHair", "showTeeth", "shortHair"],
+    "features": [
+      "blueClothes",
+      "buttonShirt",
+      "beard",
+      "blackHair",
+      "showTeeth",
+      "shortHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "0|0"
   },
@@ -4772,7 +5683,14 @@
       "en": "Michael Jackson impersonator",
       "pt": "o cover de Michael Jackson"
     },
-    "features": ["blackClothes", "buttonShirt", "blackHair", "avoidingCamera", "longHair", "lipstick"],
+    "features": [
+      "blackClothes",
+      "buttonShirt",
+      "blackHair",
+      "avoidingCamera",
+      "longHair",
+      "lipstick"
+    ],
     "gbExclusive": true,
     "labelTransform": "83|0.5"
   },
@@ -4849,7 +5767,13 @@
       "en": "the software engineer",
       "pt": "a engenheira de software"
     },
-    "features": ["noAccessories", "purpleClothes", "blackHair", "longHair", "avoidingCamera"],
+    "features": [
+      "noAccessories",
+      "purpleClothes",
+      "blackHair",
+      "longHair",
+      "avoidingCamera"
+    ],
     "gbExclusive": true,
     "labelTransform": "0|0"
   },
@@ -4898,7 +5822,15 @@
       "en": "the cam girl",
       "pt": "a garota de câmera"
     },
-    "features": ["earrings", "hairTie", "necklace", "pinkClothes", "lipstick", "longHair", "brownHair"],
+    "features": [
+      "earrings",
+      "hairTie",
+      "necklace",
+      "pinkClothes",
+      "lipstick",
+      "longHair",
+      "brownHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "0|0"
   },
@@ -4918,7 +5850,15 @@
       "en": "the barber",
       "pt": "o barbeiro"
     },
-    "features": ["necklace", "blackClothes", "beard", "blackHair", "avoidingCamera", "shortHair", "earrings"],
+    "features": [
+      "necklace",
+      "blackClothes",
+      "beard",
+      "blackHair",
+      "avoidingCamera",
+      "shortHair",
+      "earrings"
+    ],
     "gbExclusive": true,
     "labelTransform": "0|0"
   },
@@ -5003,7 +5943,15 @@
       "en": "the tech bro",
       "pt": "o brother da tech"
     },
-    "features": ["hoodie", "blackClothes", "shortHair", "brownHair", "beard", "holdingSomething", "zipper"],
+    "features": [
+      "hoodie",
+      "blackClothes",
+      "shortHair",
+      "brownHair",
+      "beard",
+      "holdingSomething",
+      "zipper"
+    ],
     "gbExclusive": true,
     "labelTransform": "0|0"
   },
@@ -5023,7 +5971,15 @@
       "en": "the right-wing blue collar",
       "pt": "o operário de direita"
     },
-    "features": ["hat", "blueClothes", "whiteShirt", "avoidingCamera", "shortHair", "greyHair", "zipper"],
+    "features": [
+      "hat",
+      "blueClothes",
+      "whiteShirt",
+      "avoidingCamera",
+      "shortHair",
+      "greyHair",
+      "zipper"
+    ],
     "gbExclusive": true,
     "labelTransform": "0|0"
   },
@@ -5043,7 +5999,12 @@
       "en": "the boba shop worker",
       "pt": "o atendente da loja de boba"
     },
-    "features": ["blackClothes", "blackHair", "shortHair", "avoidingCamera"],
+    "features": [
+      "blackClothes",
+      "blackHair",
+      "shortHair",
+      "avoidingCamera"
+    ],
     "gbExclusive": true,
     "labelTransform": "0|0"
   },
@@ -5063,7 +6024,14 @@
       "en": "The chad",
       "pt": "O harmonizado"
     },
-    "features": ["noAccessories", "blackClothes", "buttonShirt", "blackHair", "brownHair", "shortHair"],
+    "features": [
+      "noAccessories",
+      "blackClothes",
+      "buttonShirt",
+      "blackHair",
+      "brownHair",
+      "shortHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "0|0"
   },
@@ -5167,7 +6135,14 @@
       "en": "the trad wife",
       "pt": "a esposa tradicional"
     },
-    "features": ["earrings", "necklace", "lipstick", "blondeHair", "whiteShirt", "longHair"],
+    "features": [
+      "earrings",
+      "necklace",
+      "lipstick",
+      "blondeHair",
+      "whiteShirt",
+      "longHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "0|0"
   },
@@ -5187,7 +6162,13 @@
       "en": "the Franciscan",
       "pt": "O franciscano"
     },
-    "features": ["shortHair", "greyHair", "bald", "noAccessories", "brownClothes"],
+    "features": [
+      "shortHair",
+      "greyHair",
+      "bald",
+      "noAccessories",
+      "brownClothes"
+    ],
     "gbExclusive": true,
     "labelTransform": "0|0"
   },
@@ -5203,7 +6184,13 @@
     "age": "0-10",
     "height": "medium",
     "build": "thin",
-    "features": ["noAccessories", "blueClothes", "whiteShirt", "blondeHair", "shortHair"],
+    "features": [
+      "noAccessories",
+      "blueClothes",
+      "whiteShirt",
+      "blondeHair",
+      "shortHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "82.5|0"
   },
@@ -5219,7 +6206,12 @@
     "age": "0-10",
     "height": "medium",
     "build": "thin",
-    "features": ["hairTie", "pinkClothes", "mediumHair", "brownHair"],
+    "features": [
+      "hairTie",
+      "pinkClothes",
+      "mediumHair",
+      "brownHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "82|0"
   },
@@ -5235,7 +6227,14 @@
     "age": "0-10",
     "height": "medium",
     "build": "thin",
-    "features": ["greenClothes", "wearingStripes", "shortHair", "brownHair", "showTeeth", "noAccessories"],
+    "features": [
+      "greenClothes",
+      "wearingStripes",
+      "shortHair",
+      "brownHair",
+      "showTeeth",
+      "noAccessories"
+    ],
     "gbExclusive": true,
     "labelTransform": "80|0"
   },
@@ -5251,7 +6250,13 @@
     "age": "0-10",
     "height": "short",
     "build": "thin",
-    "features": ["noAccessories", "purpleClothes", "blackHair", "shortHair", "avoidingCamera"],
+    "features": [
+      "noAccessories",
+      "purpleClothes",
+      "blackHair",
+      "shortHair",
+      "avoidingCamera"
+    ],
     "gbExclusive": true,
     "labelTransform": "83|0"
   },
@@ -5267,7 +6272,12 @@
     "age": "0-10",
     "height": "medium",
     "build": "large",
-    "features": ["glasses", "redClothes", "shortHair", "brownHair"],
+    "features": [
+      "glasses",
+      "redClothes",
+      "shortHair",
+      "brownHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "81|0"
   },
@@ -5283,7 +6293,12 @@
     "age": "0-10",
     "height": "tall",
     "build": "thin",
-    "features": ["wearingFlowers", "yellowClothes", "blondeHair", "longHair"],
+    "features": [
+      "wearingFlowers",
+      "yellowClothes",
+      "blondeHair",
+      "longHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "82.5|0"
   },
@@ -5325,7 +6340,14 @@
     "age": "0-10",
     "height": "short",
     "build": "thin",
-    "features": ["hairTie", "orangeClothes", "showTeeth", "longHair", "brownHair", "earrings"],
+    "features": [
+      "hairTie",
+      "orangeClothes",
+      "showTeeth",
+      "longHair",
+      "brownHair",
+      "earrings"
+    ],
     "gbExclusive": true,
     "labelTransform": "85|-1|0.9"
   },
@@ -5341,7 +6363,14 @@
     "age": "0-10",
     "height": "medium",
     "build": "thin",
-    "features": ["glasses", "buttonShirt", "greenClothes", "shortHair", "brownHair", "avoidingCamera"],
+    "features": [
+      "glasses",
+      "buttonShirt",
+      "greenClothes",
+      "shortHair",
+      "brownHair",
+      "avoidingCamera"
+    ],
     "gbExclusive": true,
     "labelTransform": "84|0"
   },
@@ -6598,7 +7627,13 @@
       "en": "the tattoo artist",
       "pt": "o tatuador"
     },
-    "features": ["blackClothes", "beard", "blackHair", "shortHair", "holdingSomething"],
+    "features": [
+      "blackClothes",
+      "beard",
+      "blackHair",
+      "shortHair",
+      "holdingSomething"
+    ],
     "gbExclusive": true,
     "labelTransform": "83|0"
   },
@@ -6618,7 +7653,13 @@
       "en": "the tech ninja",
       "pt": "o ninja da tecnologia"
     },
-    "features": ["blackClothes", "blackHair", "shortHair", "avoidingCamera", "zipper"],
+    "features": [
+      "blackClothes",
+      "blackHair",
+      "shortHair",
+      "avoidingCamera",
+      "zipper"
+    ],
     "gbExclusive": true,
     "labelTransform": "82.5|0"
   },
@@ -6667,7 +7708,15 @@
       "en": "the pawn shop clerk",
       "pt": "o atendente de penhores"
     },
-    "features": ["necklace", "beard", "blackHair", "bald", "shortHair", "hairyChest", "greyClothes"],
+    "features": [
+      "necklace",
+      "beard",
+      "blackHair",
+      "bald",
+      "shortHair",
+      "hairyChest",
+      "greyClothes"
+    ],
     "gbExclusive": true,
     "labelTransform": "81.5|0"
   },
@@ -6776,7 +7825,13 @@
       "en": "the alien target",
       "pt": "o alvo alienígena"
     },
-    "features": ["hat", "greyClothes", "shortHair", "brownHair", "avoidingCamera"],
+    "features": [
+      "hat",
+      "greyClothes",
+      "shortHair",
+      "brownHair",
+      "avoidingCamera"
+    ],
     "gbExclusive": true,
     "labelTransform": "0|0"
   },
@@ -6796,7 +7851,15 @@
       "en": "the baker",
       "pt": "a confeiteira"
     },
-    "features": ["bow", "headscarf", "greenClothes", "avoidingCamera", "redHair", "longHair", "beigeClothes"],
+    "features": [
+      "bow",
+      "headscarf",
+      "greenClothes",
+      "avoidingCamera",
+      "redHair",
+      "longHair",
+      "beigeClothes"
+    ],
     "gbExclusive": true,
     "labelTransform": "0|0"
   },
@@ -6816,7 +7879,13 @@
       "en": "the deaf",
       "pt": "o surdo"
     },
-    "features": ["buttonShirt", "yellowClothes", "brownHair", "shortHair", "avoidingCamera"],
+    "features": [
+      "buttonShirt",
+      "yellowClothes",
+      "brownHair",
+      "shortHair",
+      "avoidingCamera"
+    ],
     "gbExclusive": true,
     "labelTransform": "0|0"
   },
@@ -6867,7 +7936,13 @@
       "en": "the glamorous model",
       "pt": "a modelo exuberante"
     },
-    "features": ["earrings", "greenClothes", "lipstick", "blackHair", "longHair"],
+    "features": [
+      "earrings",
+      "greenClothes",
+      "lipstick",
+      "blackHair",
+      "longHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "0|0"
   },
@@ -6887,7 +7962,13 @@
       "en": "the minimalist lady",
       "pt": "a mulher minimalista"
     },
-    "features": ["noAccessories", "buttonShirt", "blondeHair", "mediumHair", "whiteShirt"],
+    "features": [
+      "noAccessories",
+      "buttonShirt",
+      "blondeHair",
+      "mediumHair",
+      "whiteShirt"
+    ],
     "gbExclusive": true,
     "labelTransform": "0|0"
   },
@@ -7052,7 +8133,12 @@
       "en": "the likely serial killer",
       "pt": "o provável assassino em série"
     },
-    "features": ["noAccessories", "redClothes", "brownHair", "shortHair"],
+    "features": [
+      "noAccessories",
+      "redClothes",
+      "brownHair",
+      "shortHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "81|0.5"
   },
@@ -7072,7 +8158,15 @@
       "en": "the street parking hustler",
       "pt": "o flanelinha"
     },
-    "features": ["hat", "whiteShirt", "beard", "brownHair", "goatee", "shortHair", "avoidingCamera"],
+    "features": [
+      "hat",
+      "whiteShirt",
+      "beard",
+      "brownHair",
+      "goatee",
+      "shortHair",
+      "avoidingCamera"
+    ],
     "gbExclusive": true,
     "labelTransform": "84.5|0"
   },
@@ -7092,7 +8186,14 @@
       "en": "the board gamer",
       "pt": "o jogador de tabuleiro"
     },
-    "features": ["glasses", "blackClothes", "patternedShirt", "beard", "brownHair", "shortHair"],
+    "features": [
+      "glasses",
+      "blackClothes",
+      "patternedShirt",
+      "beard",
+      "brownHair",
+      "shortHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "85|1"
   },
@@ -7112,7 +8213,15 @@
       "en": "the art-world nepo baby",
       "pt": "a herdeira das artes"
     },
-    "features": ["earrings", "scarf", "blackClothes", "lipstick", "blondeHair", "mediumHair", "longHair"],
+    "features": [
+      "earrings",
+      "scarf",
+      "blackClothes",
+      "lipstick",
+      "blondeHair",
+      "mediumHair",
+      "longHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "82|0.5"
   },
@@ -7132,7 +8241,14 @@
       "en": "the corporate drone",
       "pt": "o funcionário esgotado"
     },
-    "features": ["tie", "buttonShirt", "shortHair", "blackHair", "greyHair", "blueClothes"],
+    "features": [
+      "tie",
+      "buttonShirt",
+      "shortHair",
+      "blackHair",
+      "greyHair",
+      "blueClothes"
+    ],
     "gbExclusive": true,
     "labelTransform": "83.5|0"
   },
@@ -7152,7 +8268,13 @@
       "en": "the cat lady",
       "pt": "a louca dos gatos"
     },
-    "features": ["purpleClothes", "lipstick", "greyHair", "mediumHair", "turtleNeck"],
+    "features": [
+      "purpleClothes",
+      "lipstick",
+      "greyHair",
+      "mediumHair",
+      "turtleNeck"
+    ],
     "gbExclusive": true,
     "labelTransform": "85|1.5"
   },
@@ -7203,7 +8325,14 @@
       "en": "the germaphobe cleaner",
       "pt": "a maníaca por limpeza"
     },
-    "features": ["hairTie", "buttonShirt", "lipstick", "blackHair", "longHair", "purpleClothes"],
+    "features": [
+      "hairTie",
+      "buttonShirt",
+      "lipstick",
+      "blackHair",
+      "longHair",
+      "purpleClothes"
+    ],
     "gbExclusive": true,
     "labelTransform": "82.5|0"
   },
@@ -7223,7 +8352,12 @@
       "en": "the gym juice dealer",
       "pt": "o fornecedor da academia"
     },
-    "features": ["noAccessories", "blackClothes", "shortHair", "brownHair"],
+    "features": [
+      "noAccessories",
+      "blackClothes",
+      "shortHair",
+      "brownHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "84|0.5"
   },
@@ -7243,7 +8377,14 @@
       "en": "the transgender male",
       "pt": "o homem trans"
     },
-    "features": ["earrings", "blackClothes", "blackHair", "shortHair", "beard", "brownHair"],
+    "features": [
+      "earrings",
+      "blackClothes",
+      "blackHair",
+      "shortHair",
+      "beard",
+      "brownHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "82|0.5"
   },
@@ -7263,7 +8404,14 @@
       "en": "the dry cleaner",
       "pt": "o dono da lavanderia"
     },
-    "features": ["blackClothes", "blueClothes", "blackHair", "greenClothes", "buttonShirt", "shortHair"],
+    "features": [
+      "blackClothes",
+      "blueClothes",
+      "blackHair",
+      "greenClothes",
+      "buttonShirt",
+      "shortHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "86.5|1"
   },
@@ -7314,7 +8462,13 @@
       "en": "the pimp",
       "pt": "o cafetão"
     },
-    "features": ["necklace", "purpleClothes", "mustache", "blackHair", "shortHair"],
+    "features": [
+      "necklace",
+      "purpleClothes",
+      "mustache",
+      "blackHair",
+      "shortHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "83|0"
   },
@@ -7334,7 +8488,15 @@
       "en": "the rigid cricket umpire",
       "pt": "o árbitro de críquete"
     },
-    "features": ["hat", "buttonShirt", "whiteShirt", "mustache", "blackHair", "necklace", "shortHair"],
+    "features": [
+      "hat",
+      "buttonShirt",
+      "whiteShirt",
+      "mustache",
+      "blackHair",
+      "necklace",
+      "shortHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "82|0"
   },
@@ -7354,7 +8516,14 @@
       "en": "the concert roadie",
       "pt": "o roadie veterano"
     },
-    "features": ["patternedShirt", "redClothes", "blondeHair", "greyHair", "longHair", "mustache"],
+    "features": [
+      "patternedShirt",
+      "redClothes",
+      "blondeHair",
+      "greyHair",
+      "longHair",
+      "mustache"
+    ],
     "gbExclusive": true,
     "labelTransform": "84|0"
   },
@@ -7404,7 +8573,13 @@
       "en": "the naturalist",
       "pt": "a naturalista excêntrica"
     },
-    "features": ["hairTie", "noAccessories", "blondeHair", "longHair", "shirtless"],
+    "features": [
+      "hairTie",
+      "noAccessories",
+      "blondeHair",
+      "longHair",
+      "shirtless"
+    ],
     "gbExclusive": true,
     "labelTransform": "84|0"
   },
@@ -7424,7 +8599,14 @@
       "en": "the dental hygienist",
       "pt": "a higienista dental"
     },
-    "features": ["hairTie", "noAccessories", "blueClothes", "lipstick", "blackHair", "longHair"],
+    "features": [
+      "hairTie",
+      "noAccessories",
+      "blueClothes",
+      "lipstick",
+      "blackHair",
+      "longHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "82.5|0.5"
   },
@@ -7444,7 +8626,14 @@
       "en": "the veteran drag queen",
       "pt": "a drag queen veterana"
     },
-    "features": ["earrings", "necklace", "purpleClothes", "lipstick", "blondeHair", "mediumHair"],
+    "features": [
+      "earrings",
+      "necklace",
+      "purpleClothes",
+      "lipstick",
+      "blondeHair",
+      "mediumHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "83|0.5"
   },
@@ -7464,7 +8653,13 @@
       "en": "the vinyl collector",
       "pt": "o colecionador de vinil"
     },
-    "features": ["glasses", "buttonShirt", "greenClothes", "brownHair", "shortHair"],
+    "features": [
+      "glasses",
+      "buttonShirt",
+      "greenClothes",
+      "brownHair",
+      "shortHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "82.5|0"
   },
@@ -7484,7 +8679,13 @@
       "en": "the library book restorer",
       "pt": "a restauradora de livros"
     },
-    "features": ["glasses", "greenClothes", "greyHair", "turtleNeck", "mediumHair"],
+    "features": [
+      "glasses",
+      "greenClothes",
+      "greyHair",
+      "turtleNeck",
+      "mediumHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "83|0"
   },
@@ -7504,7 +8705,13 @@
       "en": "the y2k girl",
       "pt": "a garota y2k"
     },
-    "features": ["glasses", "hairTie", "lipstick", "blackHair", "longHair"],
+    "features": [
+      "glasses",
+      "hairTie",
+      "lipstick",
+      "blackHair",
+      "longHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "84|1"
   },
@@ -7524,7 +8731,12 @@
       "en": "the high-earning cam girl",
       "pt": "a garota de câmera de elite"
     },
-    "features": ["hairTie", "lipstick", "blackHair", "longHair"],
+    "features": [
+      "hairTie",
+      "lipstick",
+      "blackHair",
+      "longHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "85.5|0"
   },
@@ -7573,7 +8785,13 @@
       "en": "the flight instructor",
       "pt": "o instrutor de voo veterano"
     },
-    "features": ["noAccessories", "blueClothes", "greyHair", "shortHair", "zipper"],
+    "features": [
+      "noAccessories",
+      "blueClothes",
+      "greyHair",
+      "shortHair",
+      "zipper"
+    ],
     "gbExclusive": true,
     "labelTransform": "83.5|0.5"
   },
@@ -7623,7 +8841,12 @@
       "en": "the ticket scalper",
       "pt": "o cambista"
     },
-    "features": ["blackClothes", "blackHair", "shortHair", "avoidingCamera"],
+    "features": [
+      "blackClothes",
+      "blackHair",
+      "shortHair",
+      "avoidingCamera"
+    ],
     "gbExclusive": true,
     "labelTransform": "82|0"
   },
@@ -7643,7 +8866,14 @@
       "en": "the pharma sales rep",
       "pt": "o propagandista de medicamentos"
     },
-    "features": ["tie", "buttonShirt", "whiteShirt", "blondeHair", "showTeeth", "shortHair"],
+    "features": [
+      "tie",
+      "buttonShirt",
+      "whiteShirt",
+      "blondeHair",
+      "showTeeth",
+      "shortHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "83|0"
   },
@@ -7663,7 +8893,13 @@
       "en": "the puppet confidant",
       "pt": "o titereiro assustador"
     },
-    "features": ["buttonShirt", "redClothes", "blueClothes", "greyHair", "shortHair"],
+    "features": [
+      "buttonShirt",
+      "redClothes",
+      "blueClothes",
+      "greyHair",
+      "shortHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "84.5|1"
   },
@@ -7711,7 +8947,13 @@
       "en": "the asmr creator",
       "pt": "a criadora de asmr"
     },
-    "features": ["hoodie", "noAccessories", "longHair", "beigeClothes", "brownHair"],
+    "features": [
+      "hoodie",
+      "noAccessories",
+      "longHair",
+      "beigeClothes",
+      "brownHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "82.5|0"
   },
@@ -7731,7 +8973,14 @@
       "en": "the night shift clerk",
       "pt": "o atendente da madrugada"
     },
-    "features": ["noAccessories", "buttonShirt", "blueClothes", "beard", "blackHair", "shortHair"],
+    "features": [
+      "noAccessories",
+      "buttonShirt",
+      "blueClothes",
+      "beard",
+      "blackHair",
+      "shortHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "84|0"
   },
@@ -7751,7 +9000,13 @@
       "en": "the rehab concierge",
       "pt": "o recepcionista da clínica"
     },
-    "features": ["noAccessories", "greyClothes", "shortHair", "zipper", "blackHair"],
+    "features": [
+      "noAccessories",
+      "greyClothes",
+      "shortHair",
+      "zipper",
+      "blackHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "83.5|-0.5"
   },
@@ -7771,7 +9026,13 @@
       "en": "the boxer",
       "pt": "o lutador de boxe"
     },
-    "features": ["noAccessories", "hoodie", "redClothes", "blackHair", "shortHair"],
+    "features": [
+      "noAccessories",
+      "hoodie",
+      "redClothes",
+      "blackHair",
+      "shortHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "83|0"
   },
@@ -7820,7 +9081,14 @@
       "en": "the crucial witness",
       "pt": "a testemunha chave"
     },
-    "features": ["hairTie", "noAccessories", "blackClothes", "lipstick", "blackHair", "longHair"],
+    "features": [
+      "hairTie",
+      "noAccessories",
+      "blackClothes",
+      "lipstick",
+      "blackHair",
+      "longHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "82.5|0"
   },
@@ -7870,7 +9138,13 @@
       "en": "the videographer",
       "pt": "o cinegrafista"
     },
-    "features": ["noAccessories", "blackClothes", "brownHair", "shortHair", "avoidingCamera"],
+    "features": [
+      "noAccessories",
+      "blackClothes",
+      "brownHair",
+      "shortHair",
+      "avoidingCamera"
+    ],
     "gbExclusive": true,
     "labelTransform": "83.5|0"
   },
@@ -7890,7 +9164,14 @@
       "en": "the fed-up worker",
       "pt": "a funcionária esgotada"
     },
-    "features": ["earrings", "greenClothes", "yellowClothes", "blackHair", "shortHair", "greyHair"],
+    "features": [
+      "earrings",
+      "greenClothes",
+      "yellowClothes",
+      "blackHair",
+      "shortHair",
+      "greyHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "85.5|0"
   },
@@ -7910,7 +9191,11 @@
       "en": "the masked enforcer",
       "pt": "o capanga mascarado"
     },
-    "features": ["greenClothes", "blackHair", "shortHair"],
+    "features": [
+      "greenClothes",
+      "blackHair",
+      "shortHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "85.5|-0.5"
   },
@@ -7959,7 +9244,12 @@
       "en": "the aging skater",
       "pt": "o skatista veterano"
     },
-    "features": ["hat", "blondeHair", "greyClothes", "shortHair"],
+    "features": [
+      "hat",
+      "blondeHair",
+      "greyClothes",
+      "shortHair"
+    ],
     "gbExclusive": true,
     "labelTransform": "85.5|0"
   },
@@ -8039,7 +9329,14 @@
       "en": "the contortionist",
       "pt": "a contorcionista"
     },
-    "features": ["hairTie", "purpleClothes", "lipstick", "blackHair", "longHair", "noAccessories"],
+    "features": [
+      "hairTie",
+      "purpleClothes",
+      "lipstick",
+      "blackHair",
+      "longHair",
+      "noAccessories"
+    ],
     "gbExclusive": true,
     "labelTransform": "84.5|0"
   },
@@ -8089,7 +9386,12 @@
       "en": "a noiva abandonada",
       "pt": "the jilted bride"
     },
-    "features": ["lipstick", "brownHair", "longHair", "showTeeth"],
+    "features": [
+      "lipstick",
+      "brownHair",
+      "longHair",
+      "showTeeth"
+    ],
     "gbExclusive": true,
     "labelTransform": "82.5|0"
   },
@@ -8166,7 +9468,13 @@
       "en": "the blow-up doll",
       "pt": "a boneca inflável"
     },
-    "features": ["noAccessories", "lipstick", "blondeHair", "shortHair", "shirtless"],
+    "features": [
+      "noAccessories",
+      "lipstick",
+      "blondeHair",
+      "shortHair",
+      "shirtless"
+    ],
     "gbExclusive": true,
     "labelTransform": "84|0"
   },
@@ -8186,7 +9494,12 @@
       "en": "the android helper",
       "pt": "o robô assistente"
     },
-    "features": ["noAccessories", "orangeClothes", "noHairInfo", "bald"],
+    "features": [
+      "noAccessories",
+      "orangeClothes",
+      "noHairInfo",
+      "bald"
+    ],
     "gbExclusive": true,
     "labelTransform": "84.5|0"
   },
@@ -8206,7 +9519,14 @@
       "en": "the mannequin",
       "pt": "o manequim"
     },
-    "features": ["noAccessories", "buttonShirt", "patternedShirt", "yellowClothes", "noHairInfo", "bald"],
+    "features": [
+      "noAccessories",
+      "buttonShirt",
+      "patternedShirt",
+      "yellowClothes",
+      "noHairInfo",
+      "bald"
+    ],
     "gbExclusive": true,
     "labelTransform": "83|0"
   },
@@ -8226,7 +9546,13 @@
       "en": "the inflatable tube man",
       "pt": "o boneco do posto"
     },
-    "features": ["blondeHair", "shortHair", "showTeeth", "noAccessories", "redClothes"],
+    "features": [
+      "blondeHair",
+      "shortHair",
+      "showTeeth",
+      "noAccessories",
+      "redClothes"
+    ],
     "gbExclusive": true,
     "labelTransform": "81|1"
   },
@@ -8246,7 +9572,12 @@
       "en": "the alien visitor",
       "pt": "o alienígena misterioso"
     },
-    "features": ["greyClothes", "bald", "noHairInfo", "turtleNeck"],
+    "features": [
+      "greyClothes",
+      "bald",
+      "noHairInfo",
+      "turtleNeck"
+    ],
     "gbExclusive": true,
     "labelTransform": "81.5|1.5"
   },
@@ -8266,7 +9597,13 @@
       "en": "the doll",
       "pt": "a boneca"
     },
-    "features": ["longHair", "blondeHair", "pinkClothes", "bow", "lipstick"],
+    "features": [
+      "longHair",
+      "blondeHair",
+      "pinkClothes",
+      "bow",
+      "lipstick"
+    ],
     "labelTransform": "83.5|0"
   },
   "us-387": {
@@ -8285,7 +9622,14 @@
       "en": "the scarecrow",
       "pt": "o espantalho"
     },
-    "features": ["blondeHair", "mediumHair", "redClothes", "blueClothes", "buttonShirt", "hat"],
+    "features": [
+      "blondeHair",
+      "mediumHair",
+      "redClothes",
+      "blueClothes",
+      "buttonShirt",
+      "hat"
+    ],
     "labelTransform": "83.5|0"
   },
   "us-388": {
@@ -8304,7 +9648,11 @@
       "en": "an artificial intelligence",
       "pt": "a inteligência artificial"
     },
-    "features": ["noHairInfo", "avoidingCamera", "noAccessories"],
+    "features": [
+      "noHairInfo",
+      "avoidingCamera",
+      "noAccessories"
+    ],
     "labelTransform": "82.5|0"
   },
   "us-389": {
@@ -8323,7 +9671,13 @@
       "en": "the cardboard cutout",
       "pt": "o boneco de papelão"
     },
-    "features": ["brownHair", "shortHair", "blueClothes", "showTeeth", "buttonShirt"],
+    "features": [
+      "brownHair",
+      "shortHair",
+      "blueClothes",
+      "showTeeth",
+      "buttonShirt"
+    ],
     "labelTransform": "83.5|0"
   },
   "us-390": {
@@ -8342,7 +9696,14 @@
       "en": "the Bigfoot-Yeti hybrid",
       "pt": "o híbrido de Pé Grande e Yeti"
     },
-    "features": ["mediumHair", "brownHair", "beard", "avoidingCamera", "showTeeth", "noAccessories"],
+    "features": [
+      "mediumHair",
+      "brownHair",
+      "beard",
+      "avoidingCamera",
+      "showTeeth",
+      "noAccessories"
+    ],
     "labelTransform": "83|0"
   },
   "us-391": {
@@ -8446,7 +9807,14 @@
       "en": "the soldier",
       "pt": "a soldada"
     },
-    "features": ["hat", "shortHair", "blackHair", "greenClothes", "brownClothes", "patternedShirt"],
+    "features": [
+      "hat",
+      "shortHair",
+      "blackHair",
+      "greenClothes",
+      "brownClothes",
+      "patternedShirt"
+    ],
     "labelTransform": "82.5|-1"
   },
   "us-395": {
@@ -8492,7 +9860,15 @@
       "en": "the assassin",
       "pt": "a assassina"
     },
-    "features": ["longHair", "blackHair", "lipstick", "avoidingCamera", "zipper", "blackClothes", "earrings"],
+    "features": [
+      "longHair",
+      "blackHair",
+      "lipstick",
+      "avoidingCamera",
+      "zipper",
+      "blackClothes",
+      "earrings"
+    ],
     "labelTransform": "82|1"
   },
   "us-397": {
@@ -8540,7 +9916,13 @@
       "en": "girl with a bad haircut",
       "pt": "a moça com o corte de cabelo horrível"
     },
-    "features": ["shortHair", "brownHair", "earrings", "lipstick", "purpleClothes"],
+    "features": [
+      "shortHair",
+      "brownHair",
+      "earrings",
+      "lipstick",
+      "purpleClothes"
+    ],
     "labelTransform": "81|-1"
   },
   "us-399": {
@@ -8790,7 +10172,14 @@
       "en": "the twin with the scar",
       "pt": "o gêmeo com cicatriz"
     },
-    "features": ["shortHair", "brownHair", "avoidingCamera", "noAccessories", "whiteShirt", "redClothes"],
+    "features": [
+      "shortHair",
+      "brownHair",
+      "avoidingCamera",
+      "noAccessories",
+      "whiteShirt",
+      "redClothes"
+    ],
     "labelTransform": "81.5|-1"
   },
   "us-408": {
@@ -9027,7 +10416,7 @@
       "pt": "Dante"
     },
     "deck": "adult",
-    "gender": "male",
+    "gender": "fluid",
     "race": "black",
     "age": "21-30",
     "height": "tall",
