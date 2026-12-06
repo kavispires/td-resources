@@ -10,7 +10,10 @@
         "en": "High-energy stories driven by physical feats and fast-paced sequences.",
         "pt": "Histórias cheias de energia focadas em ação física e ritmo acelerado."
       },
-      "rolesIds": ["protagonist", "sidekick"],
+      "rolesIds": [
+        "protagonist",
+        "sidekick"
+      ],
       "rating": 2
     },
     "comedy": {
@@ -23,7 +26,10 @@
         "en": "Humorous stories designed to amuse and provoke laughter.",
         "pt": "Histórias engraçadas criadas para divertir e provocar risadas."
       },
-      "rolesIds": ["protagonist", "comic-relief"],
+      "rolesIds": [
+        "protagonist",
+        "comic-relief"
+      ],
       "rating": 1
     },
     "drama": {
@@ -36,7 +42,10 @@
         "en": "Serious stories focusing on realistic characters and emotional themes.",
         "pt": "Histórias sérias com foco em personagens realistas e temas emocionais."
       },
-      "rolesIds": ["protagonist", "family-member"],
+      "rolesIds": [
+        "protagonist",
+        "family-member"
+      ],
       "rating": 2
     },
     "horror": {
@@ -49,7 +58,10 @@
         "en": "Scary stories intended to frighten and induce panic.",
         "pt": "Histórias assustadoras com o objetivo de dar medo e causar pânico."
       },
-      "rolesIds": ["protagonist", "first-to-die"],
+      "rolesIds": [
+        "protagonist",
+        "first-to-die"
+      ],
       "rating": 2
     },
     "scifi": {
@@ -62,7 +74,10 @@
         "en": "Stories exploring imaginative and futuristic concepts, technology, or space.",
         "pt": "Histórias que exploram conceitos futuristas, tecnologia e o espaço."
       },
-      "rolesIds": ["protagonist", "ally"],
+      "rolesIds": [
+        "protagonist",
+        "ally"
+      ],
       "rating": 1
     }
   },
@@ -78,7 +93,13 @@
         "pt": "Foca nas ações ilícitas de criminosos e bandidos."
       },
       "rating": 2,
-      "rolesIds": ["villain", "henchman", "eye-candy", "family-member", "extra"]
+      "rolesIds": [
+        "villain",
+        "henchman",
+        "eye-candy",
+        "informant",
+        "rookie"
+      ]
     },
     "adventure": {
       "id": "adventure",
@@ -91,7 +112,13 @@
         "pt": "Uma jornada épica que envolve descobertas, exploração e perigos."
       },
       "rating": 1,
-      "rolesIds": ["villain", "mentor", "love-interest", "partner", "extra"]
+      "rolesIds": [
+        "villain",
+        "mentor",
+        "love-interest",
+        "partner",
+        "pet"
+      ]
     },
     "fantasy": {
       "id": "fantasy",
@@ -104,7 +131,13 @@
         "pt": "Baseado em magia, criaturas míticas e mundos imaginários."
       },
       "rating": 1,
-      "rolesIds": ["villain", "mentor", "comic-relief", "best-friend", "extra"]
+      "rolesIds": [
+        "villain",
+        "mentor",
+        "best-friend",
+        "pet",
+        "cameo"
+      ]
     },
     "war": {
       "id": "war",
@@ -117,7 +150,13 @@
         "pt": "Ambientado no cenário de um conflito armado de grande escala."
       },
       "rating": 2,
-      "rolesIds": ["antagonist", "mentor", "partner", "love-interest", "victim"]
+      "rolesIds": [
+        "antagonist",
+        "mentor",
+        "rookie",
+        "traitor",
+        "victim"
+      ]
     },
     "epic": {
       "id": "epic",
@@ -130,7 +169,13 @@
         "pt": "Uma história grandiosa com temas abrangentes e jornadas heroicas."
       },
       "rating": 2,
-      "rolesIds": ["antagonist", "love-interest", "narrator", "victim"]
+      "rolesIds": [
+        "antagonist",
+        "love-interest",
+        "narrator",
+        "victim",
+        "cameo"
+      ]
     },
     "western": {
       "id": "western",
@@ -143,7 +188,13 @@
         "pt": "Ambientado no Velho Oeste americano, focado em caubóis e foras da lei."
       },
       "rating": 2,
-      "rolesIds": ["villain", "love-interest", "narrator", "extra"]
+      "rolesIds": [
+        "villain",
+        "love-interest",
+        "narrator",
+        "bystander",
+        "cameo"
+      ]
     },
     "romance": {
       "id": "romance",
@@ -156,7 +207,13 @@
         "pt": "Movido pelo desenvolvimento de um relacionamento amoroso e passional."
       },
       "rating": 1,
-      "rolesIds": ["antagonist", "love-interest", "best-friend", "family-member"]
+      "rolesIds": [
+        "antagonist",
+        "love-interest",
+        "best-friend",
+        "family-member",
+        "rival"
+      ]
     },
     "supernatural": {
       "id": "supernatural",
@@ -169,7 +226,13 @@
         "pt": "Envolve elementos paranormais, fantasmas, demônios ou fenômenos psíquicos."
       },
       "rating": 2,
-      "rolesIds": ["antagonist", "victim", "mentor", "family-member", "extra"]
+      "rolesIds": [
+        "antagonist",
+        "victim",
+        "mentor",
+        "skeptic",
+        "family-member"
+      ]
     },
     "space": {
       "id": "space",
@@ -182,7 +245,13 @@
         "pt": "Ambientado principalmente no espaço sideral ou em planetas alienígenas."
       },
       "rating": 1,
-      "rolesIds": ["antagonist", "family-member", "mentor", "extra"]
+      "rolesIds": [
+        "antagonist",
+        "mentor",
+        "rookie",
+        "expert",
+        "cameo"
+      ]
     },
     "monster": {
       "id": "monster",
@@ -195,7 +264,13 @@
         "pt": "Apresenta uma criatura aterrorizante ou extraterrestre como a grande ameaça."
       },
       "rating": 2,
-      "rolesIds": ["antagonist", "sidekick", "love-interest", "victim"]
+      "rolesIds": [
+        "antagonist",
+        "skeptic",
+        "love-interest",
+        "victim",
+        "first-to-die"
+      ]
     },
     "mystery": {
       "id": "mystery",
@@ -208,7 +283,13 @@
         "pt": "Gira em torno de solucionar um quebra-cabeça, crime ou segredo."
       },
       "rating": 2,
-      "rolesIds": ["mastermind", "witness", "expert", "victim", "bystander"]
+      "rolesIds": [
+        "mastermind",
+        "suspect",
+        "witness",
+        "expert",
+        "bystander"
+      ]
     },
     "disaster": {
       "id": "disaster",
@@ -221,7 +302,13 @@
         "pt": "Personagens lutam para sobreviver a uma catástrofe colossal."
       },
       "rating": 1,
-      "rolesIds": ["antagonist", "love-interest", "family-member", "victim", "first-to-die"]
+      "rolesIds": [
+        "antagonist",
+        "skeptic",
+        "family-member",
+        "victim",
+        "first-to-die"
+      ]
     },
     "sports": {
       "id": "sports",
@@ -234,7 +321,13 @@
         "pt": "Focado em competições atléticas, treinamento e dinâmica de equipe."
       },
       "rating": 1,
-      "rolesIds": ["rival", "authority-figure", "partner", "ally", "extra"]
+      "rolesIds": [
+        "rival",
+        "authority-figure",
+        "rookie",
+        "partner",
+        "cameo"
+      ]
     },
     "heist": {
       "id": "heist",
@@ -247,7 +340,13 @@
         "pt": "Foca no planejamento e execução de um roubo complexo."
       },
       "rating": 2,
-      "rolesIds": ["mastermind", "expert", "wildcard", "partner", "antagonist"]
+      "rolesIds": [
+        "mastermind",
+        "expert",
+        "wildcard",
+        "traitor",
+        "partner"
+      ]
     },
     "coming-of-age": {
       "id": "coming-of-age",
@@ -260,7 +359,165 @@
         "pt": "Explora o crescimento moral e psicológico da juventude à vida adulta."
       },
       "rating": 1,
-      "rolesIds": ["rival", "authority-figure", "best-friend", "love-interest", "comic-relief"]
+      "rolesIds": [
+        "rival",
+        "authority-figure",
+        "best-friend",
+        "love-interest",
+        "troublemaker"
+      ]
+    },
+    "thriller": {
+      "id": "thriller",
+      "name": {
+        "en": "Thriller",
+        "pt": "Suspense"
+      },
+      "description": {
+        "en": "Driven by high tension, suspense, and psychological stakes.",
+        "pt": "Movido por alta tensão, suspense e conflitos psicológicos."
+      },
+      "rating": 2,
+      "rolesIds": [
+        "antagonist",
+        "suspect",
+        "witness",
+        "wildcard",
+        "victim"
+      ]
+    },
+    "espionage": {
+      "id": "espionage",
+      "name": {
+        "en": "Espionage",
+        "pt": "Espionagem"
+      },
+      "description": {
+        "en": "Centers on covert agents, secret missions, and international intrigue.",
+        "pt": "Focado em agentes secretos, missões confidenciais e intriga internacional."
+      },
+      "rating": 2,
+      "rolesIds": [
+        "villain",
+        "traitor",
+        "partner",
+        "expert",
+        "eye-candy"
+      ]
+    },
+    "survival": {
+      "id": "survival",
+      "name": {
+        "en": "Survival",
+        "pt": "Sobrevivência"
+      },
+      "description": {
+        "en": "Characters fight to stay alive in harsh, isolated, or hostile conditions.",
+        "pt": "Personagens lutam para permanecer vivos em condições extremas ou isoladas."
+      },
+      "rating": 2,
+      "rolesIds": [
+        "antagonist",
+        "skeptic",
+        "ally",
+        "wildcard",
+        "first-to-die"
+      ]
+    },
+    "legal": {
+      "id": "legal",
+      "name": {
+        "en": "Legal",
+        "pt": "Jurídico"
+      },
+      "description": {
+        "en": "Revolves around trials, attorneys, investigations, and the pursuit of justice.",
+        "pt": "Gira em torno de julgamentos, advogados, investigações e a busca por justiça."
+      },
+      "rating": 2,
+      "rolesIds": [
+        "rival",
+        "authority-figure",
+        "suspect",
+        "witness",
+        "expert"
+      ]
+    },
+    "martial-arts": {
+      "id": "martial-arts",
+      "name": {
+        "en": "Martial Arts",
+        "pt": "Artes Marciais"
+      },
+      "description": {
+        "en": "Showcases disciplined hand-to-hand combat, training, and honor.",
+        "pt": "Destaca combates corpo a corpo disciplinados, treinamento e honra."
+      },
+      "rating": 2,
+      "rolesIds": [
+        "villain",
+        "mentor",
+        "rival",
+        "rookie",
+        "henchman"
+      ]
+    },
+    "noir": {
+      "id": "noir",
+      "name": {
+        "en": "Noir",
+        "pt": "Noir"
+      },
+      "description": {
+        "en": "Cynical, shadowy stories steeped in moral ambiguity and urban intrigue.",
+        "pt": "Histórias cínicas e sombrias marcadas por ambiguidade moral e intriga urbana."
+      },
+      "rating": 2,
+      "rolesIds": [
+        "mastermind",
+        "love-interest",
+        "narrator",
+        "informant",
+        "suspect"
+      ]
+    },
+    "political": {
+      "id": "political",
+      "name": {
+        "en": "Political",
+        "pt": "Político"
+      },
+      "description": {
+        "en": "Explores power struggles, conspiracies, and corrupt institutions.",
+        "pt": "Explora disputas de poder, conspirações e instituições corruptas."
+      },
+      "rating": 2,
+      "rolesIds": [
+        "antagonist",
+        "authority-figure",
+        "traitor",
+        "informant",
+        "ally"
+      ]
+    },
+    "kids-family": {
+      "id": "kids-family",
+      "name": {
+        "en": "Kids/Family",
+        "pt": "Infantil/Família"
+      },
+      "description": {
+        "en": "Lighthearted, accessible stories meant to be enjoyed by audiences of all ages.",
+        "pt": "Histórias leves e acessíveis criadas para divertir públicos de todas as idades."
+      },
+      "rating": -1,
+      "rolesIds": [
+        "family-member",
+        "best-friend",
+        "pet",
+        "troublemaker",
+        "comic-relief"
+      ]
     }
   },
   "features": {
@@ -471,6 +728,175 @@
       },
       "probability": 0.05,
       "rating": 2
+    },
+    "mockumentary": {
+      "id": "mockumentary",
+      "name": {
+        "en": "Mockumentary",
+        "pt": "Falso Documentário"
+      },
+      "description": {
+        "en": "Filmed in a documentary style with characters speaking directly to the camera.",
+        "pt": "Filmado em estilo documental com personagens falando diretamente para a câmera."
+      },
+      "probability": 0.05,
+      "rating": 1
+    },
+    "parody": {
+      "id": "parody",
+      "name": {
+        "en": "Parody",
+        "pt": "Paródia"
+      },
+      "description": {
+        "en": "Comically exaggerates and pokes fun at well-known tropes and clichés.",
+        "pt": "Exagera de forma cômica e satiriza clichês e convenções conhecidas."
+      },
+      "probability": 0.05,
+      "rating": 1
+    },
+    "too-many-plot-twists": {
+      "id": "too-many-plot-twists",
+      "name": {
+        "en": "Too Many Plot Twists",
+        "pt": "Reviravoltas Demais"
+      },
+      "description": {
+        "en": "Piles on constant, outrageous narrative twists until nothing is what it seems.",
+        "pt": "Acumula reviravoltas constantes e absurdas até que nada seja o que parece."
+      },
+      "probability": 0.1,
+      "rating": 1
+    },
+    "multiverse": {
+      "id": "multiverse",
+      "name": {
+        "en": "Multiverse",
+        "pt": "Multiverso"
+      },
+      "description": {
+        "en": "Characters cross between parallel dimensions and alternate realities.",
+        "pt": "Personagens atravessam dimensões paralelas e realidades alternativas."
+      },
+      "probability": 0.05,
+      "rating": 1
+    },
+    "talking-animals": {
+      "id": "talking-animals",
+      "name": {
+        "en": "Talking Animals",
+        "pt": "Animais Falantes"
+      },
+      "description": {
+        "en": "Animals can speak and interact like humans throughout the story.",
+        "pt": "Animais conseguem falar e interagir como humanos ao longo da história."
+      },
+      "probability": 0.05,
+      "rating": -1
+    },
+    "sequel": {
+      "id": "sequel",
+      "name": {
+        "en": "Sequel",
+        "pt": "Sequência"
+      },
+      "description": {
+        "en": "Treats the story as a follow-up, constantly referencing an imaginary first movie.",
+        "pt": "Trata a história como continuação, referenciando um primeiro filme imaginário."
+      },
+      "probability": 0.1,
+      "rating": 1
+    },
+    "whodunit": {
+      "id": "whodunit",
+      "name": {
+        "en": "Whodunit",
+        "pt": "Quem Matou?"
+      },
+      "description": {
+        "en": "Centers on uncovering the culprit among a closed group of suspects.",
+        "pt": "Foca em descobrir o culpado entre um grupo fechado de suspeitos."
+      },
+      "probability": 0.05,
+      "rating": 2
+    },
+    "amnesia": {
+      "id": "amnesia",
+      "name": {
+        "en": "Amnesia",
+        "pt": "Amnésia"
+      },
+      "description": {
+        "en": "A central character loses their memory and must piece together the truth.",
+        "pt": "Um personagem central perde a memória e precisa juntar as peças da verdade."
+      },
+      "probability": 0.05,
+      "rating": 1
+    },
+    "body-swap": {
+      "id": "body-swap",
+      "name": {
+        "en": "Body Swap",
+        "pt": "Troca de Corpos"
+      },
+      "description": {
+        "en": "Two characters mysteriously switch bodies and must navigate each other's lives.",
+        "pt": "Dois personagens trocam de corpo misteriosamente e precisam viver a vida um do outro."
+      },
+      "probability": 0.05,
+      "rating": 1
+    },
+    "time-loop": {
+      "id": "time-loop",
+      "name": {
+        "en": "Time Loop",
+        "pt": "Loop Temporal"
+      },
+      "description": {
+        "en": "Characters are trapped reliving the exact same day or event over and over.",
+        "pt": "Personagens ficam presos revivendo o mesmo dia ou evento repetidamente."
+      },
+      "probability": 0.05,
+      "rating": 1
+    },
+    "fourth-wall": {
+      "id": "fourth-wall",
+      "name": {
+        "en": "Breaking the Fourth Wall",
+        "pt": "Quebra da Quarta Parede"
+      },
+      "description": {
+        "en": "Characters know they are in a movie and address the audience directly.",
+        "pt": "Os personagens sabem que estão em um filme e falam diretamente com o público."
+      },
+      "probability": 0.05,
+      "rating": 1
+    },
+    "single-location": {
+      "id": "single-location",
+      "name": {
+        "en": "Single Location",
+        "pt": "Cenário Único"
+      },
+      "description": {
+        "en": "The entire story unfolds inside one confined setting from start to finish.",
+        "pt": "Toda a história acontece dentro de um único ambiente confinado do início ao fim."
+      },
+      "probability": 0.1,
+      "rating": 1
+    },
+    "real-time": {
+      "id": "real-time",
+      "name": {
+        "en": "Real-Time",
+        "pt": "Tempo Real"
+      },
+      "description": {
+        "en": "Events play out continuously in real time with no time skips.",
+        "pt": "Os acontecimentos se desenrolam continuamente em tempo real, sem saltos no tempo."
+      },
+      "probability": 0.05,
+      "rating": 1
     }
   },
   "roles": {
@@ -600,15 +1026,15 @@
       "pool": "small",
       "type": "secondary"
     },
-    "extra": {
-      "id": "extra",
+    "cameo": {
+      "id": "cameo",
       "title": {
-        "en": "Extra",
-        "pt": "Figurante"
+        "en": "Cameo",
+        "pt": "Participação Especial"
       },
       "description": {
-        "en": "A background character with a minor role.",
-        "pt": "Um personagem de fundo com um papel secundário."
+        "en": "A brief, memorable appearance by a notable or unexpected character.",
+        "pt": "Uma aparição breve e memorável de um personagem marcante ou inesperado."
       },
       "complexity": 1,
       "pool": "small",
@@ -808,6 +1234,104 @@
       },
       "complexity": 2,
       "pool": "medium",
+      "type": "secondary"
+    },
+    "traitor": {
+      "id": "traitor",
+      "title": {
+        "en": "Traitor",
+        "pt": "Traidor"
+      },
+      "description": {
+        "en": "An insider who secretly betrays the protagonist or the group.",
+        "pt": "Um aliado infiltrado que trai secretamente o protagonista ou o grupo."
+      },
+      "complexity": 3,
+      "pool": "medium",
+      "type": "anti"
+    },
+    "suspect": {
+      "id": "suspect",
+      "title": {
+        "en": "Suspect",
+        "pt": "Suspeito"
+      },
+      "description": {
+        "en": "A character under suspicion who may be hiding a key secret.",
+        "pt": "Um personagem sob suspeita que pode estar escondendo um segredo crucial."
+      },
+      "complexity": 2,
+      "pool": "medium",
+      "type": "secondary"
+    },
+    "skeptic": {
+      "id": "skeptic",
+      "title": {
+        "en": "The Skeptic",
+        "pt": "O Cético"
+      },
+      "description": {
+        "en": "A doubter who refuses to believe the warning or threat until it is too late.",
+        "pt": "Um descrente que se recusa a acreditar no aviso ou ameaça até ser tarde demais."
+      },
+      "complexity": 2,
+      "pool": "small",
+      "type": "secondary"
+    },
+    "pet": {
+      "id": "pet",
+      "title": {
+        "en": "Pet / Mascot",
+        "pt": "Mascote"
+      },
+      "description": {
+        "en": "A charming animal companion or group mascot that brings heart and levity.",
+        "pt": "Um animal companheiro ou mascote carismático que traz leveza e afeto à história."
+      },
+      "complexity": 1,
+      "pool": "small",
+      "type": "supporting"
+    },
+    "troublemaker": {
+      "id": "troublemaker",
+      "title": {
+        "en": "Troublemaker",
+        "pt": "Encrenqueiro"
+      },
+      "description": {
+        "en": "A mischievous or rebellious character who constantly stirs up chaos.",
+        "pt": "Um personagem travesso ou rebelde que está sempre causando confusão."
+      },
+      "complexity": 2,
+      "pool": "medium",
+      "type": "secondary"
+    },
+    "rookie": {
+      "id": "rookie",
+      "title": {
+        "en": "The Rookie",
+        "pt": "O Novato"
+      },
+      "description": {
+        "en": "An eager newcomer learning the ropes and trying to prove their worth.",
+        "pt": "Um iniciante entusiasmado aprendendo o ofício e tentando provar seu valor."
+      },
+      "complexity": 2,
+      "pool": "medium",
+      "type": "supporting"
+    },
+    "informant": {
+      "id": "informant",
+      "title": {
+        "en": "Informant",
+        "pt": "Informante"
+      },
+      "description": {
+        "en": "A shadowy source who supplies crucial tips, leads, or inside intel.",
+        "pt": "Uma fonte discreta que fornece pistas cruciais ou informações privilegiadas."
+      },
+      "complexity": 1,
+      "pool": "small",
       "type": "secondary"
     }
   }
