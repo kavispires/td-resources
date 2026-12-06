@@ -6410,6 +6410,9 @@
     "age": "0-10",
     "height": "",
     "build": "",
+    "persona": {
+      "en": "a dog"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "82|0"
@@ -6426,6 +6429,9 @@
     "age": "0-10",
     "height": "",
     "build": "",
+    "persona": {
+      "en": "a cat"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "83.5|0"
@@ -6442,6 +6448,9 @@
     "age": "0-10",
     "height": "",
     "build": "",
+    "persona": {
+      "en": "a pet turtle"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "82|0"
@@ -6458,6 +6467,9 @@
     "age": "0-10",
     "height": "",
     "build": "",
+    "persona": {
+      "en": "a pet bunny"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "81.5|0"
@@ -6474,6 +6486,9 @@
     "age": "0-10",
     "height": "",
     "build": "",
+    "persona": {
+      "en": "a pet hamster"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "83|0"
@@ -6490,6 +6505,9 @@
     "age": "0-10",
     "height": "",
     "build": "",
+    "persona": {
+      "en": "a pet parakeet"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "80.5|0"
@@ -6506,6 +6524,9 @@
     "age": "0-10",
     "height": "",
     "build": "",
+    "persona": {
+      "en": "a fish in bowl"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "83|0"
@@ -6522,6 +6543,9 @@
     "age": "0-10",
     "height": "",
     "build": "",
+    "persona": {
+      "en": "a pet iguana"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "81.5|0"
@@ -6529,7 +6553,7 @@
   "us-249": {
     "id": "us-249",
     "name": {
-      "en": "The tarantula",
+      "en": "The spider",
       "pt": "A aranha"
     },
     "deck": "pet",
@@ -6538,6 +6562,9 @@
     "age": "0-10",
     "height": "",
     "build": "",
+    "persona": {
+      "en": "a pet tarantula"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "84|0"
@@ -6554,6 +6581,9 @@
     "age": "0-10",
     "height": "",
     "build": "",
+    "persona": {
+      "en": "a not well taken care of house plant"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "82|0"
@@ -6570,6 +6600,10 @@
     "age": "14-17",
     "height": "tall",
     "build": "average",
+    "persona": {
+      "en": "Captain of the football team",
+      "pt": "Capitão do time de futebol"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "0|0"
@@ -6586,6 +6620,10 @@
     "age": "14-17",
     "height": "medium",
     "build": "average",
+    "persona": {
+      "en": "The Cheerleader",
+      "pt": "A líder de torcida"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "0|0"
@@ -6602,6 +6640,10 @@
     "age": "14-17",
     "height": "short",
     "build": "large",
+    "persona": {
+      "en": "The Wrestler",
+      "pt": "O lutador"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "0|0"
@@ -6617,7 +6659,11 @@
     "race": "brown",
     "age": "14-17",
     "height": "tall",
-    "build": "small",
+    "build": "thin",
+    "persona": {
+      "en": "The Jogger",
+      "pt": "A corredora"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "0|0"
@@ -6633,7 +6679,11 @@
     "race": "black",
     "age": "14-17",
     "height": "short",
-    "build": "small",
+    "build": "thin",
+    "persona": {
+      "en": "The gymnast",
+      "pt": "A ginasta"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "0|0"
@@ -6650,6 +6700,10 @@
     "age": "14-17",
     "height": "medium",
     "build": "large",
+    "persona": {
+      "en": "The Karate kid",
+      "pt": "O carateca"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "0|0"
@@ -6666,6 +6720,10 @@
     "age": "14-17",
     "height": "tall",
     "build": "large",
+    "persona": {
+      "en": "The Junkie",
+      "pt": "O drogado"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "0|0"
@@ -6682,6 +6740,10 @@
     "age": "14-17",
     "height": "tall",
     "build": "average",
+    "persona": {
+      "en": "The Bully",
+      "pt": "O valentão"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "0|0"
@@ -6698,6 +6760,10 @@
     "age": "14-17",
     "height": "short",
     "build": "average",
+    "persona": {
+      "en": "The Smoker",
+      "pt": "A fumante"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "0|0"
@@ -6713,7 +6779,11 @@
     "race": "white",
     "age": "14-17",
     "height": "short",
-    "build": "small",
+    "build": "thin",
+    "persona": {
+      "en": "The Stoner",
+      "pt": "O maconheiro"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "0|0"
@@ -6729,7 +6799,11 @@
     "race": "white",
     "age": "14-17",
     "height": "medium",
-    "build": "small",
+    "build": "thin",
+    "persona": {
+      "en": "The Pyromaniac",
+      "pt": "O piromaníaco"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "0|0"
@@ -6746,6 +6820,10 @@
     "age": "14-17",
     "height": "medium",
     "build": "large",
+    "persona": {
+      "en": "The dealer",
+      "pt": "A contrabandista"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "0|0"
@@ -6762,6 +6840,10 @@
     "age": "14-17",
     "height": "medium",
     "build": "average",
+    "persona": {
+      "en": "Assistant Coach",
+      "pt": "O assistente técnico"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "0|0"
@@ -6778,6 +6860,10 @@
     "age": "14-17",
     "height": "medium",
     "build": "large",
+    "persona": {
+      "en": "Teacher's Pet",
+      "pt": "A queridinha da professora"
+    },
     "features": [],
     "gbExclusive": true,
     "labelTransform": "0|0"
@@ -6793,10 +6879,14 @@
     "race": "white",
     "age": "14-17",
     "height": "tall",
-    "build": "small",
+    "build": "thin",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The hall monitor",
+      "pt": "A monitora do corredor"
+    }
   },
   "us-266": {
     "id": "us-266",
@@ -6812,7 +6902,11 @@
     "build": "average",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The Overachiever Burnout",
+      "pt": "O burnout esforçado"
+    }
   },
   "us-267": {
     "id": "us-267",
@@ -6828,7 +6922,11 @@
     "build": "average",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The announcer",
+      "pt": "O presidente do grêmio"
+    }
   },
   "us-268": {
     "id": "us-268",
@@ -6844,7 +6942,11 @@
     "build": "large",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "87.5|0"
+    "labelTransform": "87.5|0",
+    "persona": {
+      "en": "The newspaper editor",
+      "pt": "A editora do jornal"
+    }
   },
   "us-269": {
     "id": "us-269",
@@ -6857,10 +6959,14 @@
     "race": "brown",
     "age": "14-17",
     "height": "medium",
-    "build": "small",
+    "build": "thin",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The indian kid",
+      "pt": "O garoto indiano"
+    }
   },
   "us-270": {
     "id": "us-270",
@@ -6876,7 +6982,11 @@
     "build": "large",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "89|0.5|0.85"
+    "labelTransform": "89|0.5|0.85",
+    "persona": {
+      "en": "The muslin",
+      "pt": "A muçulmana"
+    }
   },
   "us-271": {
     "id": "us-271",
@@ -6889,10 +6999,14 @@
     "race": "asian",
     "age": "14-17",
     "height": "tall",
-    "build": "small",
+    "build": "thin",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The asian foreigner",
+      "pt": "O estrangeiro asiático"
+    }
   },
   "us-272": {
     "id": "us-272",
@@ -6908,7 +7022,11 @@
     "build": "large",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The handsome latino",
+      "pt": "O latino bonitão"
+    }
   },
   "us-273": {
     "id": "us-273",
@@ -6924,7 +7042,11 @@
     "build": "average",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The exchange student",
+      "pt": "O estudante de intercâmbio"
+    }
   },
   "us-274": {
     "id": "us-274",
@@ -6940,7 +7062,11 @@
     "build": "large",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The Rural Kid",
+      "pt": "O caipira"
+    }
   },
   "us-275": {
     "id": "us-275",
@@ -6953,10 +7079,14 @@
     "race": "white",
     "age": "14-17",
     "height": "medium",
-    "build": "small",
+    "build": "thin",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The heir",
+      "pt": "O herdeiro"
+    }
   },
   "us-276": {
     "id": "us-276",
@@ -6972,7 +7102,11 @@
     "build": "large",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The jewish",
+      "pt": "O judeu"
+    }
   },
   "us-277": {
     "id": "us-277",
@@ -6988,7 +7122,11 @@
     "build": "average",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The Mean Girl's Sidekick",
+      "pt": "A amiga da garota má"
+    }
   },
   "us-278": {
     "id": "us-278",
@@ -7004,7 +7142,11 @@
     "build": "average",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The Bombshell",
+      "pt": "A gostosona"
+    }
   },
   "us-279": {
     "id": "us-279",
@@ -7017,10 +7159,14 @@
     "race": "brown",
     "age": "14-17",
     "height": "tall",
-    "build": "small",
+    "build": "thin",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The Gay Fashionista",
+      "pt": "O gay fashion"
+    }
   },
   "us-280": {
     "id": "us-280",
@@ -7036,7 +7182,11 @@
     "build": "average",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The Cello Player",
+      "pt": "A violoncelista"
+    }
   },
   "us-281": {
     "id": "us-281",
@@ -7052,7 +7202,11 @@
     "build": "large",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "Comic book guy",
+      "pt": "O cara dos quadrinhos"
+    }
   },
   "us-282": {
     "id": "us-282",
@@ -7065,10 +7219,14 @@
     "race": "asian",
     "age": "14-17",
     "height": "tall",
-    "build": "small",
+    "build": "thin",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "Bookworm",
+      "pt": "A leitora"
+    }
   },
   "us-283": {
     "id": "us-283",
@@ -7084,7 +7242,11 @@
     "build": "average",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The spell bee champion",
+      "pt": "A campeã de soletração"
+    }
   },
   "us-284": {
     "id": "us-284",
@@ -7097,10 +7259,14 @@
     "race": "white",
     "age": "14-17",
     "height": "medium",
-    "build": "small",
+    "build": "thin",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The gamer",
+      "pt": "O gamer"
+    }
   },
   "us-285": {
     "id": "us-285",
@@ -7116,7 +7282,11 @@
     "build": "large",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "Anime fanatic",
+      "pt": "O fã de anime"
+    }
   },
   "us-286": {
     "id": "us-286",
@@ -7132,7 +7302,11 @@
     "build": "average",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "Hacker",
+      "pt": "A hacker"
+    }
   },
   "us-287": {
     "id": "us-287",
@@ -7145,10 +7319,14 @@
     "race": "brown",
     "age": "14-17",
     "height": "short",
-    "build": "small",
+    "build": "thin",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The handicap",
+      "pt": "A deficiente"
+    }
   },
   "us-288": {
     "id": "us-288",
@@ -7164,7 +7342,11 @@
     "build": "average",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The blind",
+      "pt": "A cega"
+    }
   },
   "us-289": {
     "id": "us-289",
@@ -7180,7 +7362,11 @@
     "build": "average",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The 'in-the-spectrum'",
+      "pt": "O garoto no espectro"
+    }
   },
   "us-290": {
     "id": "us-290",
@@ -7196,7 +7382,11 @@
     "build": "large",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "Bubble boy",
+      "pt": "O garoto-bolha"
+    }
   },
   "us-291": {
     "id": "us-291",
@@ -7212,7 +7402,11 @@
     "build": "average",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The Kid with the Body Brace",
+      "pt": "O garoto com o colete ortopédico"
+    }
   },
   "us-292": {
     "id": "us-292",
@@ -7228,7 +7422,11 @@
     "build": "large",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The Self-conscious Fat Kid",
+      "pt": "O gordinho inseguro"
+    }
   },
   "us-293": {
     "id": "us-293",
@@ -7241,10 +7439,14 @@
     "race": "white",
     "age": "14-17",
     "height": "short",
-    "build": "small",
+    "build": "thin",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "Goth",
+      "pt": "A gótica"
+    }
   },
   "us-294": {
     "id": "us-294",
@@ -7260,7 +7462,11 @@
     "build": "average",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "Metalhead",
+      "pt": "O metaleiro"
+    }
   },
   "us-295": {
     "id": "us-295",
@@ -7276,7 +7482,11 @@
     "build": "large",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The witch",
+      "pt": "A bruxa"
+    }
   },
   "us-296": {
     "id": "us-296",
@@ -7289,10 +7499,14 @@
     "race": "black",
     "age": "14-17",
     "height": "tall",
-    "build": "small",
+    "build": "thin",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "81|0"
+    "labelTransform": "81|0",
+    "persona": {
+      "en": "The non-binary",
+      "pt": "O não-binário"
+    }
   },
   "us-297": {
     "id": "us-297",
@@ -7308,7 +7522,11 @@
     "build": "average",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The Activist",
+      "pt": "A ativista"
+    }
   },
   "us-298": {
     "id": "us-298",
@@ -7324,7 +7542,11 @@
     "build": "large",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The Bug Collector",
+      "pt": "O colecionador de insetos"
+    }
   },
   "us-299": {
     "id": "us-299",
@@ -7340,7 +7562,11 @@
     "build": "large",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The photographer",
+      "pt": "O fotógrafo"
+    }
   },
   "us-300": {
     "id": "us-300",
@@ -7353,10 +7579,14 @@
     "race": "white",
     "age": "14-17",
     "height": "short",
-    "build": "small",
+    "build": "thin",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The Actress",
+      "pt": "A atriz"
+    }
   },
   "us-301": {
     "id": "us-301",
@@ -7372,7 +7602,11 @@
     "build": "average",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The Dancer",
+      "pt": "O dançarino"
+    }
   },
   "us-302": {
     "id": "us-302",
@@ -7385,10 +7619,14 @@
     "race": "white",
     "age": "14-17",
     "height": "medium",
-    "build": "small",
+    "build": "thin",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The Band Kid",
+      "pt": "O menino da banda"
+    }
   },
   "us-303": {
     "id": "us-303",
@@ -7404,7 +7642,11 @@
     "build": "large",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The class clown",
+      "pt": "O palhaço da turma"
+    }
   },
   "us-304": {
     "id": "us-304",
@@ -7420,7 +7662,11 @@
     "build": "average",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The artist",
+      "pt": "O artista"
+    }
   },
   "us-305": {
     "id": "us-305",
@@ -7433,10 +7679,14 @@
     "race": "white",
     "age": "14-17",
     "height": "short",
-    "build": "small",
+    "build": "thin",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The Principal's son",
+      "pt": "O filho do diretor"
+    }
   },
   "us-306": {
     "id": "us-306",
@@ -7449,10 +7699,14 @@
     "race": "white",
     "age": "14-17",
     "height": "short",
-    "build": "small",
+    "build": "thin",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The religious",
+      "pt": "A religiosa"
+    }
   },
   "us-307": {
     "id": "us-307",
@@ -7468,7 +7722,11 @@
     "build": "large",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The golden daughter",
+      "pt": "A filha dourada"
+    }
   },
   "us-308": {
     "id": "us-308",
@@ -7481,10 +7739,14 @@
     "race": "white",
     "age": "14-17",
     "height": "medium",
-    "build": "small",
+    "build": "thin",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The observer",
+      "pt": "O observador"
+    }
   },
   "us-309": {
     "id": "us-309",
@@ -7497,10 +7759,14 @@
     "race": "white",
     "age": "14-17",
     "height": "medium",
-    "build": "small",
+    "build": "thin",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "0|0"
+    "labelTransform": "0|0",
+    "persona": {
+      "en": "The chatterbox",
+      "pt": "A tagarela"
+    }
   },
   "us-310": {
     "id": "us-310",
@@ -7516,7 +7782,11 @@
     "build": "large",
     "features": [],
     "gbExclusive": true,
-    "labelTransform": "85|1"
+    "labelTransform": "85|1",
+    "persona": {
+      "en": "The Scholarship Kid",
+      "pt": "O bolsista"
+    }
   },
   "us-311": {
     "id": "us-311",
@@ -10089,7 +10359,8 @@
       "avoidingCamera",
       "noAccessories",
       "beigeClothes",
-      "showTeeth"
+      "showTeeth",
+      "whiteShirt"
     ],
     "labelTransform": "82.5|0"
   },
