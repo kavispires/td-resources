@@ -1,0 +1,1682 @@
+{
+  "adventurer": {
+    "id": "adventurer",
+    "name": "Aventureiro",
+    "group": "passion",
+    "positive": {
+      "aspect": "Prospera no desconhecido",
+      "description": "Prospera na incerteza e em desafios inesperados, levando energia, adaptabilidade e coragem ao desconhecido. Transforma obstáculos em histórias empolgantes."
+    },
+    "negative": {
+      "aspect": "Busca emoção acima do dever",
+      "description": "Busca adrenalina e novidade à custa de deveres constantes e promessas feitas aos outros. A responsabilidade parece entediante perto da próxima emoção."
+    },
+    "official": true
+  },
+  "alchemist": {
+    "id": "alchemist",
+    "name": "Alquimista",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Transforma falhas em ouro",
+      "description": "Encontra valor oculto em falhas ignoradas, transformando erros e contratempos brutos em avanços inesperados. Enxerga potencial onde os outros veem apenas fracasso."
+    },
+    "negative": {
+      "aspect": "Obcecado por fórmulas proibidas",
+      "description": "Fica obcecado em perseguir ideias arriscadas ou questionáveis só para ver o que acontece. A curiosidade supera a cautela, levando a caminhos perigosos ou antiéticos."
+    },
+    "official": true
+  },
+  "analyst": {
+    "id": "analyst",
+    "name": "Analista",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Filtra o ruído até os fatos",
+      "description": "Atravessa o ruído emocional e a confusão para isolar os fatos essenciais e a lógica clara. Sua objetividade traz ordem a problemas caóticos e confusos."
+    },
+    "negative": {
+      "aspect": "Ignora o elemento humano",
+      "description": "Deixa de lado o elemento humano — sentimentos, moral e nuances vividas — porque não pode ser quantificado com precisão. A lógica pura pode parecer fria e insensível."
+    },
+    "official": false
+  },
+  "apprentice": {
+    "id": "apprentice",
+    "name": "Aprendiz",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Sede de dominar o ofício",
+      "description": "Encara seu ofício com humildade, entusiasmo e mente aberta, absorvendo lições rapidamente. Sua fome genuína de aprender faz com que seja um prazer orientá-lo."
+    },
+    "negative": {
+      "aspect": "Duvida de estar pronto",
+      "description": "Questiona constantemente as próprias habilidades, hesitando em assumir a frente mesmo quando é plenamente capaz. A autossabotagem faz com que espere uma permissão que nunca chega."
+    },
+    "official": true
+  },
+  "architect": {
+    "id": "architect",
+    "name": "Arquiteto",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Projeta obras duradouras",
+      "description": "Pensa em sistemas coesos, projetando estruturas e planos cuidadosos feitos para resistir ao teste do tempo. Equilibra visão com previsão meticulosa."
+    },
+    "negative": {
+      "aspect": "Complica o que é simples",
+      "description": "Complica tarefas simples ao construir sistemas elaborados onde uma abordagem direta resolveria. Seu amor pela complexidade pode atrasar todo mundo."
+    },
+    "official": false
+  },
+  "artisan": {
+    "id": "artisan",
+    "name": "Artesão",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Honra a paciência e a técnica",
+      "description": "Respeita a tradição, a paciência e o trabalho manual cuidadoso, orgulhando-se de entregas consistentes e de alta qualidade. Nunca pega atalhos ao construir algo significativo."
+    },
+    "negative": {
+      "aspect": "Lento para se adaptar a mudanças",
+      "description": "Resiste a novos métodos e circunstâncias em transformação, apegando-se a rotinas familiares mesmo quando não funcionam mais. Seu ritmo cauteloso pode deixá-lo para trás."
+    },
+    "official": false
+  },
+  "artist": {
+    "id": "artist",
+    "name": "Artista",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Vê beleza em tudo",
+      "description": "Percebe beleza sutil, emoção e significado no cotidiano, expressando o que os outros têm dificuldade em colocar em palavras. Sua sensibilidade enriquece o mundo ao redor."
+    },
+    "negative": {
+      "aspect": "Paralisado pela autocrítica",
+      "description": "Fica paralisado por uma autocrítica severa, destruindo o próprio trabalho antes que qualquer pessoa possa vê-lo. O medo da imperfeição muitas vezes trava sua criatividade."
+    },
+    "official": true
+  },
+  "avenger": {
+    "id": "avenger",
+    "name": "Vingador",
+    "group": "passion",
+    "positive": {
+      "aspect": "Busca justiça sem descanso",
+      "description": "Busca justiça e responsabilização incansavelmente em nome de quem foi injustiçado. Recusa-se a deixar a crueldade sem resposta."
+    },
+    "negative": {
+      "aspect": "Consumido por mágoas passadas",
+      "description": "Permite que ressentimentos antigos e a sede de revanche consumam toda a sua identidade. Viver para a vingança mantém a pessoa acorrentada às feridas do passado."
+    },
+    "official": false
+  },
+  "bard": {
+    "id": "bard",
+    "name": "Bardo",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Tece histórias inesquecíveis",
+      "description": "Cativa as pessoas com narrativas vívidas, entrelaçando emoção e sentido em experiências memoráveis. Sabe fazer os outros se sentirem vistos e conectados por meio das histórias."
+    },
+    "negative": {
+      "aspect": "Enfeita a verdade",
+      "description": "Estica ou molda a verdade para criar uma história melhor, borrando a linha entre fato e encenação. Com o tempo, os outros podem ter dificuldade em saber quando está sendo sincero."
+    },
+    "official": false
+  },
+  "believer": {
+    "id": "believer",
+    "name": "Fiel",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Mantém fé inabalável",
+      "description": "Carrega convicção firme e fé sincera que servem de âncora em meio à incerteza e às dificuldades. Sua devoção traz força serena e esperança."
+    },
+    "negative": {
+      "aspect": "Facilmente enganado por dogmas",
+      "description": "Aceita doutrinas rígidas sem questionar, deixando figuras de autoridade ou ideologias sobreporem seu próprio julgamento. A fé cega torna-o vulnerável à manipulação."
+    },
+    "official": true
+  },
+  "brute": {
+    "id": "brute",
+    "name": "Bruto",
+    "group": "courage",
+    "positive": {
+      "aspect": "Gigante gentil",
+      "description": "Combina força imponente com afeto inesperado, usando sua presença para acolher em vez de intimidar. Sob a aparência dura existe um coração firme e protetor."
+    },
+    "negative": {
+      "aspect": "Força punitiva",
+      "description": "Deixa a força bruta superar o autocontrole, reagindo à frustração ou ao conflito com intensidade desproporcional. Sua potência pode ferir os outros facilmente, mesmo sem querer."
+    },
+    "official": true
+  },
+  "bully": {
+    "id": "bully",
+    "name": "Valentão",
+    "group": "courage",
+    "positive": {
+      "aspect": "Nunca recua",
+      "description": "Projeta determinação feroz e se recusa a ser intimidado, mantendo sua posição mesmo contra probabilidades esmagadoras. Sua tenacidade torna difícil abalá-lo ou dobrá-lo."
+    },
+    "negative": {
+      "aspect": "Oprime os mais fracos",
+      "description": "Direciona sua dureza para baixo, atacando quem tem menos poder para se sentir forte. Confunde intimidação com respeito e crueldade com força."
+    },
+    "official": true
+  },
+  "capitalist": {
+    "id": "capitalist",
+    "name": "Capitalista",
+    "group": "passion",
+    "positive": {
+      "aspect": "Cria valor próspero",
+      "description": "Cria valor sólido e sustentável ao identificar oportunidades e construir sistemas que recompensam a iniciativa. Entende como transformar ideias em prosperidade concreta."
+    },
+    "negative": {
+      "aspect": "Prioriza o lucro sobre pessoas",
+      "description": "Mede tudo — inclusive pessoas e relacionamentos — estritamente pelo retorno financeiro ou utilidade. O lucro vem antes da empatia e da justiça."
+    },
+    "official": true
+  },
+  "caregiver": {
+    "id": "caregiver",
+    "name": "Cuidador",
+    "group": "love",
+    "positive": {
+      "aspect": "Nutre o crescimento dos outros",
+      "description": "Nutre o crescimento das pessoas com paciência, carinho e incentivo prático. Os outros se sentem seguros para se curar e florescer sob seus cuidados."
+    },
+    "negative": {
+      "aspect": "Negligencia as próprias necessidades",
+      "description": "Ignora o próprio cansaço e suas necessidades pessoais enquanto cuida de todo mundo. A autonegligência acaba levando a um esgotamento silencioso."
+    },
+    "official": true
+  },
+  "champion": {
+    "id": "champion",
+    "name": "Campeão",
+    "group": "courage",
+    "positive": {
+      "aspect": "Defende firmemente os vulneráveis",
+      "description": "Defende os vulneráveis sem vacilar, canalizando sua força em proteção baseada em princípios e esforço nobre. Sua coragem inspira os outros a também se manterem de pé."
+    },
+    "negative": {
+      "aspect": "Imprudente em batalha",
+      "description": "Lança-se de cabeça no conflito sem pesar riscos ou consequências. A ânsia de se provar pode colocar tanto a si quanto seus aliados em perigo."
+    },
+    "official": false
+  },
+  "charmer": {
+    "id": "charmer",
+    "name": "Encantador",
+    "group": "love",
+    "positive": {
+      "aspect": "Conquista corações sem esforço",
+      "description": "Atrai as pessoas naturalmente com calor humano, atenção e desenvoltura social, fazendo os outros se sentirem valorizados. Cria sintonia em praticamente qualquer ambiente."
+    },
+    "negative": {
+      "aspect": "Usa o afeto para manipular",
+      "description": "Usa afeto, bajulação e simpatia de forma estratégica para conduzir os outros a fazer o que deseja. A conexão vira instrumento de vantagem em vez de cuidado genuíno."
+    },
+    "official": true
+  },
+  "child": {
+    "id": "child",
+    "name": "Criança",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Mantém a leveza viva",
+      "description": "Preserva a curiosidade, a brincadeira e o encantamento, lembrando os outros de não levar a vida tão a sério. Seu espírito leve traz calor e alegria renovada ao ambiente."
+    },
+    "negative": {
+      "aspect": "Recusa-se a crescer",
+      "description": "Foge de responsabilidades adultas e conversas difíceis, esperando que os outros consertem a bagunça. A recusa em amadurecer frustra quem precisa de uma parceria confiável."
+    },
+    "official": true
+  },
+  "chronicler": {
+    "id": "chronicler",
+    "name": "Cronista",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Preserva a verdade para a posteridade",
+      "description": "Preserva histórias vitais, lições e relatos humanos com precisão para que verdades conquistadas a duras penas não sejam esquecidas. Honra o passado com cuidado e integridade."
+    },
+    "negative": {
+      "aspect": "Observa em vez de agir",
+      "description": "Foca tão completamente em registrar os acontecimentos que hesita em intervir e moldar os resultados por conta própria. A documentação vira substituta da ação."
+    },
+    "official": false
+  },
+  "comedian": {
+    "id": "comedian",
+    "name": "Comediante",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Encontra luz na escuridão",
+      "description": "Encontra humor e calor mesmo nos momentos sombrios, elevando o astral e ajudando os outros a respirar em meio à tensão. Sua sagacidade transforma situações pesadas em alívio compartilhado."
+    },
+    "negative": {
+      "aspect": "Esconde a dor atrás de piadas",
+      "description": "Usa o humor como armadura para desviar da dor real, mantendo os outros à distância atrás de um muro de piadas. As pessoas podem nunca perceber o quanto está sofrendo."
+    },
+    "official": true
+  },
+  "comissioner": {
+    "id": "comissioner",
+    "name": "Comissário",
+    "group": "passion",
+    "positive": {
+      "aspect": "Mobiliza talentos e recursos",
+      "description": "Organiza pessoas, talentos e recursos com eficiência impressionante, transformando planos ambiciosos em ação coordenada. Sabe colocar as pessoas certas nos papéis certos."
+    },
+    "negative": {
+      "aspect": "Trata pessoas como recursos",
+      "description": "Enxerga as pessoas sobretudo como ferramentas ou ativos a serem alocados, e não como seres humanos com sentimentos e limites. A eficiência pode soar fria e transacional."
+    },
+    "official": true
+  },
+  "commoner": {
+    "id": "commoner",
+    "name": "Cidadão Comum",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Enraizado na sabedoria cotidiana",
+      "description": "Traz sabedoria prática, pé no chão e decência constante, mantendo a vida ancorada no que realmente importa. Conecta-se facilmente com pessoas comuns sem pretensão."
+    },
+    "negative": {
+      "aspect": "Resignado a permanecer pequeno",
+      "description": "Acomoda-se em viver pequeno por hábito ou modéstia, duvidando que mereça uma voz ou um papel maior. Expectativas baixas limitam seu crescimento."
+    },
+    "official": true
+  },
+  "companion": {
+    "id": "companion",
+    "name": "Companheiro",
+    "group": "love",
+    "positive": {
+      "aspect": "Presente nos altos e baixos",
+      "description": "Marca presença de forma confiável tanto nos triunfos quanto nas dificuldades, oferecendo amizade constante sem alarde. Sua companhia torna jornadas difíceis suportáveis."
+    },
+    "negative": {
+      "aspect": "Teme ficar sozinho",
+      "description": "Tem pavor da solidão e se apoia em companhia constante para evitar encarar a si mesmo. O medo de ficar só pode mantê-lo em dinâmicas pouco saudáveis."
+    },
+    "official": false
+  },
+  "confidant": {
+    "id": "confidant",
+    "name": "Confidente",
+    "group": "love",
+    "positive": {
+      "aspect": "Acolhe sem julgamentos",
+      "description": "Escuta sem julgar e cria um espaço seguro raro onde as pessoas podem ser completamente honestas. Sua discrição conquista confiança profunda."
+    },
+    "negative": {
+      "aspect": "Carrega os segredos de todos",
+      "description": "Torna-se o único guardião dos segredos e angústias de todo mundo, sobrecarregado por fardos que não pode dividir. Carregar tanto em segredo pode ser isolador."
+    },
+    "official": false
+  },
+  "conqueror": {
+    "id": "conqueror",
+    "name": "Conquistador",
+    "group": "passion",
+    "positive": {
+      "aspect": "Supera desafios impossíveis",
+      "description": "Vence obstáculos aparentemente impossíveis pela pura força de vontade, ambição e determinação implacável. Recusa-se a aceitar a derrota onde outros desistem."
+    },
+    "negative": {
+      "aspect": "Nunca sabe a hora de parar",
+      "description": "Nunca sabe quando já é o bastante, buscando mais uma vitória muito depois de a batalha já ter sido vencida. A conquista sem fim deixa pouco espaço para a paz."
+    },
+    "official": false
+  },
+  "contrarian": {
+    "id": "contrarian",
+    "name": "Contestador",
+    "group": "passion",
+    "positive": {
+      "aspect": "Identifica o efeito manada cedo",
+      "description": "Percebe consensos falhos e pensamento de grupo preguiçoso antes de todos, fazendo as perguntas incisivas que ninguém quer fazer. Sua independência protege equipes de pontos cegos."
+    },
+    "negative": {
+      "aspect": "Discorda só por oposição",
+      "description": "Discute apenas pelo prazer de contrariar a maioria, transformando cada conversa em um cabo de guerra. A resistência automática atrasa a colaboração genuína."
+    },
+    "official": true
+  },
+  "coward": {
+    "id": "coward",
+    "name": "Covarde",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Sobrevive pela cautela",
+      "description": "Exerce cautela saudável e instintos aguçados de sobrevivência, sabendo a hora de recuar diante de perigos imprudentes. Sua prudência muitas vezes livra a si e aos outros de danos desnecessários."
+    },
+    "negative": {
+      "aspect": "Abandona aliados no perigo",
+      "description": "Deixa o medo assumir o controle nos momentos críticos, recuando e deixando aliados na mão quando a coragem é mais necessária. A autopreservação fala mais alto que a lealdade."
+    },
+    "official": true
+  },
+  "criminal": {
+    "id": "criminal",
+    "name": "Criminoso",
+    "group": "authority",
+    "positive": {
+      "aspect": "Quebra regras injustas",
+      "description": "Recusa-se a se curvar a leis injustas ou normas opressivas, agindo com ousadia desafiadora quando as regras servem a fins errados. É engenhoso e não teme cruzar limites para proteger o que importa."
+    },
+    "negative": {
+      "aspect": "Toma o que não é seu",
+      "description": "Justifica tomar o que pertence aos outros sem remorso, deixando o interesse próprio passar por cima da confiança e da justiça. Seu desrespeito por limites costuma deixar danos colaterais."
+    },
+    "official": true
+  },
+  "critic": {
+    "id": "critic",
+    "name": "Crítico",
+    "group": "passion",
+    "positive": {
+      "aspect": "Eleva o padrão",
+      "description": "Mantém padrões elevados e discernimento afiado, impulsionando trabalhos e ideias a ficarem genuinamente melhores. Seu olhar aponta fraquezas antes que virem falhas."
+    },
+    "negative": {
+      "aspect": "Destrói sem construir",
+      "description": "Desmonta o esforço alheio com cobranças ásperas enquanto oferece pouco incentivo ou alternativas construtivas. A crítica incessante drena o ânimo de todos."
+    },
+    "official": true
+  },
+  "crusader": {
+    "id": "crusader",
+    "name": "Cruzado",
+    "group": "passion",
+    "positive": {
+      "aspect": "Mobiliza outros por uma causa",
+      "description": "Reúne pessoas em torno de uma missão moral compartilhada, canalizando paixão em ação coletiva e esperança. Seu fervor inspira os outros a se importarem profundamente."
+    },
+    "negative": {
+      "aspect": "Transforma paixão em fanatismo",
+      "description": "Deixa o entusiasmo virtuoso endurecer em intolerância, tratando qualquer discordância como traição. A causa vira desculpa para hostilidade contra quem pensa diferente."
+    },
+    "official": false
+  },
+  "deity": {
+    "id": "deity",
+    "name": "Divindade",
+    "group": "authority",
+    "positive": {
+      "aspect": "Inspira reverência e devoção",
+      "description": "Irradia presença magnética e uma visão rara que atraem naturalmente admiração, lealdade e reverência. As pessoas recorrem a ele em busca de direção e sentido."
+    },
+    "negative": {
+      "aspect": "Distante do sofrimento comum",
+      "description": "Afasta-se tanto das lutas cotidianas que perde a empatia pelas pessoas comuns. Pode tratar a dor alheia como trivial diante de sua perspectiva grandiosa."
+    },
+    "official": true
+  },
+  "destroyer": {
+    "id": "destroyer",
+    "name": "Destruidor",
+    "group": "courage",
+    "positive": {
+      "aspect": "Remove o que está quebrado",
+      "description": "Tem a firmeza de desmontar o que é tóxico, quebrado ou obsoleto para que algo mais saudável possa ocupar o lugar. Não hesita quando um rompimento limpo é necessário."
+    },
+    "negative": {
+      "aspect": "Deixa ruínas por onde passa",
+      "description": "Empolga-se em derrubar estruturas sem saber a hora de parar, deixando caos e danos colaterais para trás. Sua intensidade pode destruir coisas boas junto com as ruins."
+    },
+    "official": true
+  },
+  "detective": {
+    "id": "detective",
+    "name": "Detetive",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Conecta pistas ocultas",
+      "description": "Conecta pistas dispersas e padrões sutis para revelar verdades ocultas que os outros deixam passar. Sua mente afiada traz clareza a mistérios confusos."
+    },
+    "negative": {
+      "aspect": "Desconfia de todo mundo",
+      "description": "Assume que todo mundo tem segundas intenções ou um motivo escondido, tratando interações comuns como interrogatórios. A suspeita crônica desgasta a confiança."
+    },
+    "official": true
+  },
+  "devotee": {
+    "id": "devotee",
+    "name": "Devoto",
+    "group": "love",
+    "positive": {
+      "aspect": "Ama com lealdade feroz",
+      "description": "Ama com lealdade intensa e inabalável, permanecendo ao lado de quem escolheu em qualquer tempestade. Seu compromisso é inteiro e inconfundível."
+    },
+    "negative": {
+      "aspect": "Perde a si mesmo no outro",
+      "description": "Abre mão da própria identidade, dos próprios interesses e limites para se fundir completamente a outra pessoa. A devoção se transforma em autoanulação."
+    },
+    "official": false
+  },
+  "diplomat": {
+    "id": "diplomat",
+    "name": "Diplomata",
+    "group": "authority",
+    "positive": {
+      "aspect": "Conquista respeito silencioso",
+      "description": "Navega ambientes tensos com tato, equilíbrio e escuta ativa, conquistando respeito sem precisar levantar a voz. Sabe encontrar pontos em comum entre interesses opostos."
+    },
+    "negative": {
+      "aspect": "Esconde-se atrás de máscaras polidas",
+      "description": "Oculta intenções reais sob uma cortesia interminável, dificultando saber qual é sua posição verdadeira. A educação vira escudo para evitar sinceridade ou compromisso real."
+    },
+    "official": false
+  },
+  "dreamer": {
+    "id": "dreamer",
+    "name": "Sonhador",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Imaginação sem limites",
+      "description": "Imagina possibilidades ousadas sem as amarras do cinismo, inspirando os outros a enxergar além dos limites atuais. Seu otimismo abre portas para caminhos criativos e inéditos."
+    },
+    "negative": {
+      "aspect": "Perdido nas nuvens",
+      "description": "Flutua tão longe em devaneios e ideais que negligencia a execução prática. Detalhes concretos e responsabilidades do dia a dia escapam com facilidade."
+    },
+    "official": true
+  },
+  "duelist": {
+    "id": "duelist",
+    "name": "Duelista",
+    "group": "courage",
+    "positive": {
+      "aspect": "Encara rivais com honra",
+      "description": "Aborda a rivalidade com respeito, habilidade e forte senso de honra pessoal, valorizando a competição justa. Impulsiona a si e aos outros a evoluir por meio de desafios dignos."
+    },
+    "negative": {
+      "aspect": "Obcecado em provar superioridade",
+      "description": "Fica consumido pela necessidade de provar que é superior, transformando cada interação em uma disputa de ego. O orgulho dificulta aceitar derrotas ou dividir méritos."
+    },
+    "official": false
+  },
+  "empath": {
+    "id": "empath",
+    "name": "Empata",
+    "group": "love",
+    "positive": {
+      "aspect": "Sente o clima na hora",
+      "description": "Lê a temperatura emocional de um ambiente instantaneamente, sintonizando-se com sentimentos não ditos com sensibilidade notável. As pessoas se sentem intuitivamente compreendidas ao seu lado."
+    },
+    "negative": {
+      "aspect": "Absorve ruído emocional",
+      "description": "Absorve tanto o estresse e a carga emocional ao redor que já não distingue os próprios sentimentos dos alheios. A sobrecarga chega rápido em ambientes tensos."
+    },
+    "official": false
+  },
+  "enforcer": {
+    "id": "enforcer",
+    "name": "Executor",
+    "group": "authority",
+    "positive": {
+      "aspect": "Sustenta o sistema",
+      "description": "Traz estrutura, confiabilidade e responsabilidade ao garantir que regras sejam respeitadas e compromissos cumpridos. Os outros podem contar com ele para segurar a linha quando o caos ameaça."
+    },
+    "negative": {
+      "aspect": "Corrompe o sistema",
+      "description": "Abusa da própria autoridade que representa, distorcendo regras em benefício próprio ou aplicando-as com crueldade. O poder vira pretexto para intimidação em vez de serviço."
+    },
+    "official": true
+  },
+  "exile": {
+    "id": "exile",
+    "name": "Exilado",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Livre de velhas amarras",
+      "description": "Segue em frente sem o peso de lealdades ultrapassadas, livre para se reinventar onde quer que vá. Seu desapego lhe confere clareza e mobilidade raras."
+    },
+    "negative": {
+      "aspect": "Busca eternamente um lar",
+      "description": "Procura sem parar um senso de pertencimento que nunca se permite manter de fato. A inquietação faz com que parta antes que raízes possam se formar."
+    },
+    "official": false
+  },
+  "exorcist": {
+    "id": "exorcist",
+    "name": "Exorcista",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Expulsa demônios internos",
+      "description": "Ajuda os outros a enfrentar e libertar medos profundos, culpas ou padrões tóxicos para que possam se curar. Encara verdades emocionais desconfortáveis sem recuar."
+    },
+    "negative": {
+      "aspect": "Enxerga maldade em tudo",
+      "description": "Torna-se hipervigilante e julgador, projetando malícia ou corrupção oculta sobre falhas humanas comuns. Tudo passa a parecer uma ameaça a ser purgada."
+    },
+    "official": true
+  },
+  "gambler": {
+    "id": "gambler",
+    "name": "Apostador",
+    "group": "passion",
+    "positive": {
+      "aspect": "Aposta alto em chances ousadas",
+      "description": "Dá saltos ousados e calculados quando os mais tímidos hesitam, disposto a arriscar tudo por uma grande visão. Sua coragem pode destravar recompensas extraordinárias."
+    },
+    "negative": {
+      "aspect": "Arrisca tudo pela adrenalina",
+      "description": "Viciado na adrenalina do risco extremo, coloca estabilidade, confiança e recursos em jogo apenas pela emoção. Apostas imprudentes acabam cobrando seu preço."
+    },
+    "official": false
+  },
+  "gladiator": {
+    "id": "gladiator",
+    "name": "Gladiador",
+    "group": "courage",
+    "positive": {
+      "aspect": "Cresce sob pressão extrema",
+      "description": "Entrega seu melhor desempenho quando há mais em jogo e todos os olhos estão voltados para ele. A pressão afia seu foco em vez de abalar seus nervos."
+    },
+    "negative": {
+      "aspect": "Vive pelo rugido da plateia",
+      "description": "Depende de aplausos e validação externa para se sentir vivo, perdendo o rumo quando os holofotes se apagam. Pode correr riscos desnecessários só para manter a atenção."
+    },
+    "official": false
+  },
+  "grandmaster": {
+    "id": "grandmaster",
+    "name": "Grão-Mestre",
+    "group": "authority",
+    "positive": {
+      "aspect": "Ápice da maestria",
+      "description": "Demonstra domínio conquistado com esforço e liderança serena, definindo o padrão de excelência em sua área. Sua presença eleva todos ao redor pela pura competência."
+    },
+    "negative": {
+      "aspect": "Guardião elitista da grandeza",
+      "description": "Usa seu prestígio para excluir novatos e concentrar reconhecimento em vez de estimular o crescimento alheio. Trata a excelência como um clube fechado que só ele pode aprovar."
+    },
+    "official": true
+  },
+  "guardian": {
+    "id": "guardian",
+    "name": "Guardião",
+    "group": "courage",
+    "positive": {
+      "aspect": "Protege o lar contra o perigo",
+      "description": "Permanece de vigília entre quem ama e o perigo, oferecendo lealdade firme e forte senso de dever. Compromete-se profundamente em manter seu círculo seguro e unido."
+    },
+    "negative": {
+      "aspect": "Recusa-se a soltar",
+      "description": "Tem dificuldade em abrir mão do controle ou aceitar mudanças, segurando pessoas e papéis muito depois da hora de evoluírem. Sua devoção pode acabar parecendo uma gaiola."
+    },
+    "official": false
+  },
+  "haunted": {
+    "id": "haunted",
+    "name": "Assombrado",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Lembra o que outros esquecem",
+      "description": "Carrega memória emocional profunda, honrando lições, pessoas e verdades que os outros convenientemente varrem para debaixo do tapete. Sua sensibilidade lhe dá profundidade e empatia raras."
+    },
+    "negative": {
+      "aspect": "Preso a traumas do passado",
+      "description": "Permanece aprisionado em feridas antigas, revivendo dores passadas como se acontecessem agora. O luto não resolvido tinge cada novo relacionamento e oportunidade."
+    },
+    "official": true
+  },
+  "healer": {
+    "id": "healer",
+    "name": "Curandeiro",
+    "group": "love",
+    "positive": {
+      "aspect": "Restaura espíritos feridos",
+      "description": "Ajuda a cicatrizar feridas emocionais e devolver esperança a quem se sente quebrado. Sua compaixão serena faz a dor parecer superável."
+    },
+    "negative": {
+      "aspect": "Absorve a dor dos outros",
+      "description": "Assume o sofrimento alheio como se fosse seu, levando para casa uma pesada bagagem emocional. Sem limites, a empatia se transforma em exaustão."
+    },
+    "official": false
+  },
+  "heir": {
+    "id": "heir",
+    "name": "Herdeiro",
+    "group": "authority",
+    "positive": {
+      "aspect": "Pronto para ascender",
+      "description": "Dá um passo à frente com energia renovada e preparo, ansioso por levar um legado a uma nova era. Honra o que veio antes enquanto traz impulso para evoluir."
+    },
+    "negative": {
+      "aspect": "Despreparado para governar",
+      "description": "Carece de maturidade, experiência ou equilíbrio emocional para lidar com responsabilidades reais. Pode desabar sob pressão ou confundir privilégio com preparo."
+    },
+    "official": true
+  },
+  "heretic": {
+    "id": "heretic",
+    "name": "Herege",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Questiona mentiras sagradas",
+      "description": "Tem coragem de desafiar vacas sagradas e inverdades amplamente aceitas, impulsionando reformas há muito necessárias. Recusa-se a ficar calado só para manter a paz."
+    },
+    "negative": {
+      "aspect": "Afasta quem desafia",
+      "description": "Afasta potenciais aliados ao atacar crenças queridas de maneira brusca e sem tato. Dizer a verdade pode descambar para provocação gratuita."
+    },
+    "official": false
+  },
+  "hermit": {
+    "id": "hermit",
+    "name": "Eremita",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Autossuficiente e sereno",
+      "description": "Cultiva profunda paz interior, autossuficiência e clareza longe do barulho externo. Sente-se confortável na própria companhia e raramente se deixa levar pela pressão da multidão."
+    },
+    "negative": {
+      "aspect": "Corta qualquer apoio",
+      "description": "Afasta-se completamente da comunidade e recusa ajuda mesmo quando realmente precisa. O isolamento endurece e vira solidão teimosa."
+    },
+    "official": true
+  },
+  "hero": {
+    "id": "hero",
+    "name": "Herói",
+    "group": "courage",
+    "positive": {
+      "aspect": "Ergue-se em qualquer crise",
+      "description": "Enfrenta emergências com coragem e altruísmo, inspirando esperança quando a situação parece sombria. Coloca-se voluntariamente no perigo para que os outros não precisem fazê-lo."
+    },
+    "negative": {
+      "aspect": "Carrega síndrome de mártir",
+      "description": "Sente-se obrigado a carregar todos os fardos sozinho, acreditando secretamente que seu valor depende de sofrer pelos outros. Essa postura de mártir leva à exaustão e ao ressentimento silencioso."
+    },
+    "official": true
+  },
+  "host": {
+    "id": "host",
+    "name": "Anfitrião",
+    "group": "love",
+    "positive": {
+      "aspect": "Faz todos se sentirem bem-vindos",
+      "description": "Cria espaços acolhedores e calorosos onde cada convidado se sente valorizado, confortável e incluído. Sua hospitalidade transforma desconhecidos em comunidade."
+    },
+    "negative": {
+      "aspect": "Esconde-se na hospitalidade incessante",
+      "description": "Usa o papel constante de anfitrião e a correria como escudo para evitar vulnerabilidade mais profunda ou intimidade sincera a sós. O acolhimento pode permanecer educadamente superficial."
+    },
+    "official": false
+  },
+  "icon": {
+    "id": "icon",
+    "name": "Ícone",
+    "group": "authority",
+    "positive": {
+      "aspect": "Personifica um movimento",
+      "description": "Serve como símbolo vivo de valores compartilhados, unindo pessoas em torno de uma identidade ou causa envolvente. Só sua presença já eleva o ânimo e dá um rosto ao movimento."
+    },
+    "negative": {
+      "aspect": "Prisioneiro da própria imagem",
+      "description": "Torna-se refém das expectativas públicas, incapaz de mostrar vulnerabilidade ou crescer além da persona moldada. A autenticidade é sacrificada para manter a imagem intacta."
+    },
+    "official": false
+  },
+  "idealist": {
+    "id": "idealist",
+    "name": "Idealista",
+    "group": "love",
+    "positive": {
+      "aspect": "Otimismo realista",
+      "description": "Equilibra visão esperançosa com esforço pé no chão, acreditando que resultados melhores são possíveis e trabalhando firmemente por eles. Seu otimismo eleva o astral sem ignorar a realidade."
+    },
+    "negative": {
+      "aspect": "Otimismo irrealista",
+      "description": "Apega-se a expectativas cor-de-rosa que ignoram sinais claros de alerta e limites práticos. O pensamento ilusório deixa-o despreparado quando os planos colidem com a realidade."
+    },
+    "official": true
+  },
+  "imposter": {
+    "id": "imposter",
+    "name": "Impostor",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Adapta-se a qualquer papel",
+      "description": "Lê sinais sociais sem esforço e ajusta sua postura para se encaixar com naturalidade em qualquer grupo ou situação. Sua versatilidade ajuda a construir pontes entre mundos muito diferentes."
+    },
+    "negative": {
+      "aspect": "Esquece quem realmente é",
+      "description": "Usa tantas máscaras para agradar aos outros que perde contato com a própria identidade e valores genuínos. Sob a atuação, sente-se vazio ou invisível."
+    },
+    "official": true
+  },
+  "improviser": {
+    "id": "improviser",
+    "name": "Improvisador",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Improvisa com brilhantismo na hora",
+      "description": "Pensa rápido no calor do momento e transforma obstáculos inesperados em novas oportunidades. Mantém a calma e a criatividade quando os planos vão por água abaixo."
+    },
+    "negative": {
+      "aspect": "Nunca se compromete com um plano",
+      "description": "Evita assumir compromissos firmes ou seguir acordos de longo prazo, sempre deixando uma saída aberta. Os outros podem considerá-lo pouco confiável quando é preciso constância."
+    },
+    "official": false
+  },
+  "initiate": {
+    "id": "initiate",
+    "name": "Iniciado",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Traz um olhar novo e sem cinismo",
+      "description": "Traz uma perspectiva renovada, livre de desgaste e cheia de entusiasmo genuíno para um novo caminho, sem o cinismo acumulado. Enxerga possibilidades que veteranos pararam de ver."
+    },
+    "negative": {
+      "aspect": "Facilmente influenciado por autoridades",
+      "description": "Cede fácil demais a figuras de autoridade persuasivas sem questionar intenções ou consequências. A vontade de pertencer torna-o fácil de conduzir."
+    },
+    "official": false
+  },
+  "inventor": {
+    "id": "inventor",
+    "name": "Inventor",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Acende descobertas brilhantes",
+      "description": "Gera avanços originais ao conectar ideias aparentemente desconexas de maneiras que ninguém mais considerou. Sua curiosidade impulsiona experimentação e progresso constantes."
+    },
+    "negative": {
+      "aspect": "Ignora limites práticos",
+      "description": "Desconsidera restrições práticas como tempo, orçamento ou limites humanos na busca pela próxima grande ideia. Conceitos brilhantes frequentemente tropeçam quando a realidade se impõe."
+    },
+    "official": false
+  },
+  "jester": {
+    "id": "jester",
+    "name": "Bobo da Corte",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Diz verdades por meio do humor",
+      "description": "Usa sagacidade bem-humorada e irreverência para apontar verdades incômodas que os outros têm medo de dizer. O humor permite desafiar autoridades sem gerar hostilidade imediata."
+    },
+    "negative": {
+      "aspect": "Nunca é levado a sério",
+      "description": "Acaba descartado como mero alívio cômico mesmo quando levanta um ponto essencial. O hábito de brincar faz com que os outros tenham dificuldade em confiar em sua seriedade."
+    },
+    "official": false
+  },
+  "judge": {
+    "id": "judge",
+    "name": "Juiz",
+    "group": "authority",
+    "positive": {
+      "aspect": "Pondera a verdade com justiça",
+      "description": "Avalia situações com objetividade, ouvindo todos os lados antes de chegar a uma conclusão equilibrada e baseada em princípios. Sua integridade faz dele um árbitro confiável em disputas difíceis."
+    },
+    "negative": {
+      "aspect": "Frio e implacável",
+      "description": "Aplica critérios com tanta rigidez que não deixa espaço para misericórdia, contexto ou erro humano. Seu distanciamento pode fazer os outros se sentirem condenados em vez de compreendidos."
+    },
+    "official": true
+  },
+  "kingmaker": {
+    "id": "kingmaker",
+    "name": "Fazedor de Reis",
+    "group": "authority",
+    "positive": {
+      "aspect": "Eleva líderes merecedores",
+      "description": "Reconhece potencial oculto nos outros e usa sua influência para colocar pessoas capazes em posição de vencer. Orgulha-se de formar grandes líderes nos bastidores."
+    },
+    "negative": {
+      "aspect": "Puxa as cordas nas sombras",
+      "description": "Manipula resultados a partir das sombras, tratando pessoas como peças de xadrez para servir à própria agenda. Seu apoio frequentemente vem com condições não ditas."
+    },
+    "official": false
+  },
+  "lover": {
+    "id": "lover",
+    "name": "Amante",
+    "group": "love",
+    "positive": {
+      "aspect": "Valoriza e apoia profundamente",
+      "description": "Valoriza intensamente quem ama, oferecendo afeto terno, lealdade e apoio emocional constante. Faz as pessoas se sentirem verdadeiramente preciosas e compreendidas."
+    },
+    "negative": {
+      "aspect": "... carente",
+      "description": "Torna-se excessivamente apegado e ansioso por confirmação constante, impondo pesadas demandas emocionais a parceiros e amigos. O medo da distância pode acabar afastando os outros."
+    },
+    "official": true
+  },
+  "lunatic": {
+    "id": "lunatic",
+    "name": "Lunático",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Livre das convenções",
+      "description": "Rompe expectativas sociais engessadas com autenticidade sem filtro e energia criativa selvagem. Lembra aos outros como é viver sem medo do julgamento alheio."
+    },
+    "negative": {
+      "aspect": "Imprevisível e instável",
+      "description": "Oscila de forma imprevisível entre extremos, tornando seu comportamento volátil e difícil de acompanhar. A impulsividade frequentemente se sobrepõe à segurança e à consideração."
+    },
+    "official": true
+  },
+  "magician": {
+    "id": "magician",
+    "name": "Mágico",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Molda a realidade com destreza",
+      "description": "Molda percepções e resultados com habilidade deslumbrante, fazendo feitos complexos parecerem simples. Traz encantamento, astúcia e surpresa a qualquer situação."
+    },
+    "negative": {
+      "aspect": "Cortina de fumaça",
+      "description": "Recorre a cortinas de fumaça, ilusões e distrações para esconder a falta de substância ou fugir de uma análise honesta. Uma apresentação chamativa pode mascarar ausência de profundidade."
+    },
+    "official": true
+  },
+  "martyr": {
+    "id": "martyr",
+    "name": "Mártir",
+    "group": "love",
+    "positive": {
+      "aspect": "Entrega tudo pelos outros",
+      "description": "Dedica seu tempo, cuidado e energia de forma abnegada para sustentar o bem-estar alheio. Sua generosidade pode ser profundamente comovente e altruísta."
+    },
+    "negative": {
+      "aspect": "Ressente sacrifícios sem retorno",
+      "description": "Mantém uma contagem silenciosa de seus sacrifícios, amargurando-se quando os outros não correspondem ao mesmo nível de entrega. O ressentimento não dito envenena a própria generosidade oferecida."
+    },
+    "official": true
+  },
+  "matchmaker": {
+    "id": "matchmaker",
+    "name": "Casamenteiro",
+    "group": "love",
+    "positive": {
+      "aspect": "Une quem combina de verdade",
+      "description": "Tem o dom de reconhecer afinidades naturais, aproximando pessoas, parceiros ou colaboradores que realmente combinam. Sua intuição desperta laços duradouros."
+    },
+    "negative": {
+      "aspect": "Intromete-se no coração alheio",
+      "description": "Intromete-se nos relacionamentos e escolhas afetivas dos outros, convencido de que sabe o que é melhor para o coração de todos. Boas intenções acabam virando invasão."
+    },
+    "official": false
+  },
+  "maverick": {
+    "id": "maverick",
+    "name": "Inconformista",
+    "group": "passion",
+    "positive": {
+      "aspect": "Quebra convenções ultrapassadas",
+      "description": "Desafia padrões antiquados com originalidade ousada, provando que existe mais de um caminho para vencer. Seu espírito independente gera avanços inéditos."
+    },
+    "negative": {
+      "aspect": "Queima pontes sem necessidade",
+      "description": "Queima pontes à toa por pura teimosia desafiadora, afastando aliados que poderiam apoiá-lo. A independência pode azedar e virar autossabotagem."
+    },
+    "official": false
+  },
+  "mentor": {
+    "id": "mentor",
+    "name": "Mentor",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Guia os outros à sabedoria",
+      "description": "Orienta os outros pacientemente em direção à própria sabedoria, oferecendo perspectivas conquistadas com experiência real. Seu incentivo constante ajuda as pessoas a alcançarem sua melhor versão."
+    },
+    "negative": {
+      "aspect": "Esconde verdades difíceis",
+      "description": "Retém verdades desconfortáveis por cautela excessiva ou desejo de proteger, deixando pupilos despreparados para desafios reais. Proteção demais limita o crescimento."
+    },
+    "official": true
+  },
+  "mercenary": {
+    "id": "mercenary",
+    "name": "Mercenário",
+    "group": "courage",
+    "positive": {
+      "aspect": "Dá conta do recado",
+      "description": "Entrega resultados confiáveis sob condições difíceis, focando na execução prática sem se perder em dramas. Quando um trabalho precisa ser feito, é eficiente e capaz."
+    },
+    "negative": {
+      "aspect": "Leal apenas ao dinheiro",
+      "description": "Coloca o ganho pessoal acima da lealdade ou de princípios, indo embora assim que surge uma oferta melhor. As relações permanecem puramente transacionais, deixando pouco espaço para confiança."
+    },
+    "official": true
+  },
+  "messenger": {
+    "id": "messenger",
+    "name": "Mensageiro",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Entrega verdades vitais com agilidade",
+      "description": "Leva verdades essenciais com rapidez e clareza, criando pontes entre pessoas que precisam se ouvir. É digno de confiança para transmitir informações sensíveis com fidelidade."
+    },
+    "negative": {
+      "aspect": "Carrega fardos que não são seus",
+      "description": "Assume pesos emocionais e responsabilidades que não lhe pertencem, esgotando-se ao carregar as notícias de todo mundo. Tem dificuldade em separar a própria vida das crises alheias."
+    },
+    "official": false
+  },
+  "muse": {
+    "id": "muse",
+    "name": "Musa",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Desperta encantamento nos outros",
+      "description": "Inspira criatividade, fascínio e paixão renovada nas pessoas ao redor apenas por ser quem é. Sua presença desperta novas ideias nos outros."
+    },
+    "negative": {
+      "aspect": "Depende dos outros para agir",
+      "description": "Depende dos outros para entrar em ação e tirar sonhos do papel em vez de assumir o próprio protagonismo. Pode viver por meio das conquistas alheias em vez de trilhar seu caminho."
+    },
+    "official": false
+  },
+  "mystic": {
+    "id": "mystic",
+    "name": "Místico",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Percebe sentidos mais profundos",
+      "description": "Capta padrões mais profundos, simbolismos e significados abaixo da superfície dos acontecimentos, trazendo uma visão sensível a questões complexas. Ajuda os outros a enxergar o quadro maior."
+    },
+    "negative": {
+      "aspect": "Fala em abstrações vagas",
+      "description": "Comunica-se em abstrações vagas e enigmáticas que deixam pessoas práticas confusas ou frustradas. Percepções elevadas perdem utilidade quando não podem ser aplicadas."
+    },
+    "official": true
+  },
+  "narcissist": {
+    "id": "narcissist",
+    "name": "Narcisista",
+    "group": "authority",
+    "positive": {
+      "aspect": "Autoconfiança inabalável",
+      "description": "Possui confiança inabalável e um senso ousado de valor próprio que o mantêm resiliente diante de dúvidas ou rejeição. Sua convicção pode inspirar outros a acreditar em grandes ambições."
+    },
+    "negative": {
+      "aspect": "Cego às necessidades dos outros",
+      "description": "Concentra-se tanto no próprio ego e na própria imagem que ignora os sentimentos e necessidades alheios. Críticas parecem ataques pessoais, dificultando conexões genuínas."
+    },
+    "official": true
+  },
+  "naturalist": {
+    "id": "naturalist",
+    "name": "Naturalista",
+    "group": "love",
+    "positive": {
+      "aspect": "Conectado à natureza",
+      "description": "Mantém-se profundamente sintonizado aos ritmos do mundo natural, encontrando calma, clareza e perspectiva ao ar livre. Sua presença equilibrada transmite firmeza e renovação."
+    },
+    "negative": {
+      "aspect": "Curva-se à ordem natural",
+      "description": "Aceita realidades duras ou condições injustas de forma passiva demais, tratando tudo apenas como \"o jeito que as coisas são\". A resignação pode impedi-lo de combater danos evitáveis."
+    },
+    "official": true
+  },
+  "nomad": {
+    "id": "nomad",
+    "name": "Nômade",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Sente-se em casa em qualquer lugar",
+      "description": "Sente-se à vontade em qualquer lugar, adaptando-se com leveza a novos destinos, culturas e circunstâncias em mudança. Sua abertura transforma territórios desconhecidos em lar."
+    },
+    "negative": {
+      "aspect": "Nunca cria raízes",
+      "description": "Evita criar raízes ou firmar compromissos duradouros, afastando-se sempre que as coisas ficam estáveis ou complexas demais. A falta de permanência fragiliza vínculos profundos."
+    },
+    "official": true
+  },
+  "observer": {
+    "id": "observer",
+    "name": "Observador",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Percebe o que os outros não veem",
+      "description": "Nota detalhes sutis, linguagem corporal e dinâmicas que passam despercebidos por todos na sala. Sua atenção silenciosa produz percepções impressionantemente precisas."
+    },
+    "negative": {
+      "aspect": "Recusa-se a se envolver",
+      "description": "Mantém-se permanentemente distante atrás de um muro de observação, recusando-se a intervir ou tomar partido. Assistir à vida de longe substitui a participação."
+    },
+    "official": true
+  },
+  "obsessive": {
+    "id": "obsessive",
+    "name": "Obsessivo",
+    "group": "passion",
+    "positive": {
+      "aspect": "Dedicação com foco absoluto",
+      "description": "Entrega dedicação cirúrgica e persistência incansável a qualquer meta que escolhe. Nada consegue distraí-lo depois que fixa um propósito."
+    },
+    "negative": {
+      "aspect": "Consumido por uma única fixação",
+      "description": "Fica tão absorvido por uma única obsessão que saúde, relacionamentos e perspectiva ficam pelo caminho. A visão em túnel transforma paixão em compulsão."
+    },
+    "official": true
+  },
+  "oracle": {
+    "id": "oracle",
+    "name": "Oráculo",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Enxerga além do óbvio",
+      "description": "Enxerga além dos fatos óbvios para antecipar como tendências, escolhas e a natureza humana vão se desdobrar. Sua previsão oferece orientação surpreendente em tempos incertos."
+    },
+    "negative": {
+      "aspect": "Fala em enigmas frustrantes",
+      "description": "Entrega percepções em charadas frustrantes ou dicas crípticas em vez de falar claramente. As pessoas saem se sentindo mais confusas do que orientadas."
+    },
+    "official": false
+  },
+  "orphan": {
+    "id": "orphan",
+    "name": "Órfão",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Sobrevivente ferozmente independente",
+      "description": "Desenvolve autossuficiência feroz e garra por ter precisado se virar sozinho cedo na vida. Sabe atravessar tempestades sem esperar por resgate."
+    },
+    "negative": {
+      "aspect": "Teme o abandono",
+      "description": "Carrega um medo profundo de ser deixado para trás, o que pode aparecer como postura defensiva ou testes constantes de lealdade. Mostrar vulnerabilidade parece arriscado demais."
+    },
+    "official": true
+  },
+  "outcast": {
+    "id": "outcast",
+    "name": "Pária",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Prospera fora das regras",
+      "description": "Constrói uma vida significativa nos próprios termos, fora das expectativas convencionais e das regras sociais rígidas. Sua independência lhe dá uma visão que os outros não têm."
+    },
+    "negative": {
+      "aspect": "Desconfia profundamente de todos",
+      "description": "Presume que todos querem rejeitá-lo ou explorá-lo, erguendo muralhas que impedem proximidade verdadeira. A desconfiança crônica transforma independência em isolamento amargo."
+    },
+    "official": false
+  },
+  "pacifist": {
+    "id": "pacifist",
+    "name": "Pacifista",
+    "group": "courage",
+    "positive": {
+      "aspect": "Mantém-se firme sem violência",
+      "description": "Sustenta suas convicções por meio de resistência serena e determinação não violenta, provando que força não exige agressão. Desarma tensões ao se recusar a escalar o conflito."
+    },
+    "negative": {
+      "aspect": "Recusa-se a reagir",
+      "description": "Evita confrontos necessários mesmo quando limites são ultrapassados ou danos estão acontecendo. A recusa em se opor pode deixar a si e aos outros desprotegidos."
+    },
+    "official": false
+  },
+  "paladin": {
+    "id": "paladin",
+    "name": "Paladino",
+    "group": "courage",
+    "positive": {
+      "aspect": "Luta com elegância inabalável",
+      "description": "Vive segundo um código moral claro, com nobreza e integridade firme, recusando-se a negociar seus princípios por conveniência. Sua coerência torna-o profundamente confiável."
+    },
+    "negative": {
+      "aspect": "Rígido no preto no branco",
+      "description": "Enxerga o mundo em absolutos rígidos, deixando pouco espaço para nuances, evolução ou imperfeição humana. Pode se tornar severo com quem não atinge seus ideais."
+    },
+    "official": false
+  },
+  "patron": {
+    "id": "patron",
+    "name": "Mecenas",
+    "group": "authority",
+    "positive": {
+      "aspect": "Financia potenciais ousados",
+      "description": "Investe generosamente em talentos promissores e ideias arrojadas, dando aos outros o respaldo necessário para prosperar. Seu apoio transforma potencial bruto em realização concreta."
+    },
+    "negative": {
+      "aspect": "Exige lealdade sem fim",
+      "description": "Trata a generosidade como moeda de troca, cobrando obediência inquestionável em retorno ao seu apoio. Quem recebe ajuda pode se sentir em dívida em vez de genuinamente fortalecido."
+    },
+    "official": false
+  },
+  "peacemaker": {
+    "id": "peacemaker",
+    "name": "Pacificador",
+    "group": "love",
+    "positive": {
+      "aspect": "Constrói pontes em divisões profundas",
+      "description": "Constrói pontes sobre divisões amargas, ajudando lados opostos a se ouvirem com empatia. Sua serenidade esfria ambientes acalorados."
+    },
+    "negative": {
+      "aspect": "Evita conflitos necessários",
+      "description": "Contorna conflitos indispensáveis só para manter uma calma superficial, deixando problemas reais apodrecerem em silêncio. A harmonia passa a valer mais que a honestidade."
+    },
+    "official": false
+  },
+  "perfectionist": {
+    "id": "perfectionist",
+    "name": "Perfeccionista",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Lapida cada detalhe",
+      "description": "Dedica-se intensamente ao capricho e à precisão, refinando cada detalhe até que o resultado seja realmente excepcional. Seus altos padrões elevam a qualidade de tudo o que toca."
+    },
+    "negative": {
+      "aspect": "Nunca se satisfaz com o resultado",
+      "description": "Fixa-se tão obsessivamente em falhas minúsculas que nunca consegue sentir satisfação ou dar um projeto por encerrado. O perfeccionismo alimenta estresse crônico e dureza consigo e com os outros."
+    },
+    "official": true
+  },
+  "philosopher": {
+    "id": "philosopher",
+    "name": "Filósofo",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Questiona toda premissa",
+      "description": "Questiona premissas fundamentais com rigor e curiosidade, ajudando as pessoas a examinar por que acreditam no que acreditam. Seu pensamento aprofunda qualquer conversa."
+    },
+    "negative": {
+      "aspect": "Perdido em teorias sem fim",
+      "description": "Fica preso em debates hipotéticos intermináveis, analisando escolhas em excesso até passar o momento de agir. A teoria substitui a ação decisiva."
+    },
+    "official": false
+  },
+  "pilgrim": {
+    "id": "pilgrim",
+    "name": "Peregrino",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Caminha com admiração aberta",
+      "description": "Percorre a vida com coração aberto, encanto e sinceridade, buscando sentido em cada passo da jornada. Sua autenticidade convida a conexões verdadeiras."
+    },
+    "negative": {
+      "aspect": "Despreparado para a dura realidade",
+      "description": "Entra em ambientes hostis ou cínicos confiando demais e sem preparo para a má-fé. O idealismo pode deixá-lo vulnerável à crueldade do mundo real."
+    },
+    "official": false
+  },
+  "pioneer": {
+    "id": "pioneer",
+    "name": "Pioneiro",
+    "group": "passion",
+    "positive": {
+      "aspect": "Desbrava territórios inexplorados",
+      "description": "Aventura-se com coragem em territórios inexplorados, abrindo caminhos novos para que outros possam seguir. Sua iniciativa transforma desconhecidos intimidadores em possibilidades reais."
+    },
+    "negative": {
+      "aspect": "Ignora avisos conhecidos",
+      "description": "Passa por cima de alertas claros e lições duramente aprendidas por outros, insistindo em aprender tudo do jeito mais difícil. A ousadia pode virar imprudência evitável."
+    },
+    "official": true
+  },
+  "protector": {
+    "id": "protector",
+    "name": "Protetor",
+    "group": "courage",
+    "positive": {
+      "aspect": "Escuda os vulneráveis",
+      "description": "Age por instinto para proteger quem não consegue se defender, oferecendo segurança e amparo constante. As pessoas se sentem verdadeiramente cuidadas em sua presença."
+    },
+    "negative": {
+      "aspect": "Superprotetor e sufocante",
+      "description": "Torna-se tão superprotetor que sufoca a independência e a autonomia alheias. O cuidado vira controle quando se recusa a deixar quem ama correr riscos."
+    },
+    "official": true
+  },
+  "rebel": {
+    "id": "rebel",
+    "name": "Rebelde",
+    "group": "authority",
+    "positive": {
+      "aspect": "Desafia poderes corruptos",
+      "description": "Fala verdades ao poder e se recusa a aceitar sistemas quebrados ou corruptos como inevitáveis. Sua coragem gera impulso para mudanças necessárias quando os outros se calam."
+    },
+    "negative": {
+      "aspect": "Destrói sem ter um plano",
+      "description": "Derruba estruturas existentes por impulso sem oferecer uma alternativa viável. Alimenta-se tanto da oposição que tem dificuldade em construir algo duradouro."
+    },
+    "official": true
+  },
+  "rogue": {
+    "id": "rogue",
+    "name": "Ladino",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Faz a própria sorte",
+      "description": "Cria as próprias oportunidades com malícia das ruas, adaptabilidade e autossuficiência ousada. Sabe sempre cair de pé em situações incertas."
+    },
+    "negative": {
+      "aspect": "Trai a confiança para sobreviver",
+      "description": "Prioriza sobrevivência e vantagem pessoal acima da lealdade, disposto a quebrar a confiança quando o risco aumenta. Os outros hesitam em depender dele nos momentos difíceis."
+    },
+    "official": false
+  },
+  "romantic": {
+    "id": "romantic",
+    "name": "Romântico",
+    "group": "love",
+    "positive": {
+      "aspect": "Valoriza a beleza da vida",
+      "description": "Encontra beleza profunda, significado e poesia em momentos que os outros deixam passar. Seu apreço pelo encantamento torna o cotidiano mais rico."
+    },
+    "negative": {
+      "aspect": "Rejeita o comum",
+      "description": "Despreza rotinas comuns e estáveis como monótonas ou inferiores, buscando apenas altos dramáticos. Expectativas irreais podem fazer relacionamentos reais parecerem decepcionantes."
+    },
+    "official": true
+  },
+  "ruler": {
+    "id": "ruler",
+    "name": "Governante",
+    "group": "authority",
+    "positive": {
+      "aspect": "Assume responsabilidade por todos",
+      "description": "Aceita o peso da liderança de bom grado, tomando decisões difíceis e respondendo pelos resultados do grupo. Oferece direção clara e estabilidade em tempos incertos."
+    },
+    "negative": {
+      "aspect": "Viciado em controle",
+      "description": "Fica obcecado em microgerenciar cada resultado, incapaz de confiar autonomia aos outros. Sua necessidade de controle sufoca iniciativas e alimenta ressentimento silencioso."
+    },
+    "official": true
+  },
+  "saboteur": {
+    "id": "saboteur",
+    "name": "Sabotador",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Desmonta sistemas corruptos em silêncio",
+      "description": "Mina silenciosamente sistemas nocivos ou corruptos por dentro, desmontando estruturas injustas sem chamar atenção. Usa precisão estratégica em vez de confronto barulhento."
+    },
+    "negative": {
+      "aspect": "Minou aliados por dentro",
+      "description": "Age sorrateiramente contra colegas ou aliados quando está insatisfeito, em vez de tratar os problemas às claras. O ressentimento velado corrói a confiança por dentro."
+    },
+    "official": false
+  },
+  "sage": {
+    "id": "sage",
+    "name": "Sábio",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Oferece clareza calma e atemporal",
+      "description": "Oferece clareza serena e atemporal em meio ao caos, ajudando os outros a dar um passo atrás e recuperar perspectiva. Sua compostura traz grande estabilidade."
+    },
+    "negative": {
+      "aspect": "Distante da ação urgente",
+      "description": "Permanece tão desconectado de realidades urgentes e confusas que deixa de agir quando ajuda imediata é necessária. A serenidade pode parecer indiferença."
+    },
+    "official": false
+  },
+  "satirist": {
+    "id": "satirist",
+    "name": "Satirista",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Expõe absurdos com ironia",
+      "description": "Corta hipocrisia e pretensão com humor afiado e incisivo que faz as pessoas acordarem. Expõe tolices antes que causem danos reais."
+    },
+    "negative": {
+      "aspect": "Zomba sem oferecer soluções",
+      "description": "Deleita-se em ridicularizar falhas sem propor caminhos construtivos. O cinismo pode virar hábito de desqualificar os outros a partir da arquibancada."
+    },
+    "official": false
+  },
+  "scapegoat": {
+    "id": "scapegoat",
+    "name": "Bode Expiatório",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Absorve a culpa pelos outros",
+      "description": "Absorve tensões e assume o impacto para proteger a harmonia do grupo ou poupar os outros das consequências. Sua disposição em carregar a culpa reflete uma lealdade profunda, ainda que silenciosa."
+    },
+    "negative": {
+      "aspect": "Aceita punições injustas",
+      "description": "Aceita punições injustas e maus-tratos sem reagir, reforçando um ciclo em que os outros o usam como alvo conveniente. A autoculpa substitui limites saudáveis."
+    },
+    "official": false
+  },
+  "scholar": {
+    "id": "scholar",
+    "name": "Erudito",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Conhecimento profundamente pesquisado",
+      "description": "Traz compreensão minuciosa e bem fundamentada para qualquer assunto, embasando decisões em conhecimento real. Sua curiosidade e rigor conquistam respeito intelectual."
+    },
+    "negative": {
+      "aspect": "Desconectado da realidade",
+      "description": "Mergulha tanto em teorias, livros ou estudos abstratos que perde o contato com a realidade prática do cotidiano. O conhecimento fica trancado em uma torre de marfim."
+    },
+    "official": false
+  },
+  "seeker": {
+    "id": "seeker",
+    "name": "Buscador",
+    "group": "passion",
+    "positive": {
+      "aspect": "Sempre persegue o horizonte",
+      "description": "Move-se pela curiosidade e pelo desejo inquieto de explorar o que há além do próximo horizonte. Sua fome de crescimento mantém a vida dinâmica."
+    },
+    "negative": {
+      "aspect": "Nunca se contenta com o agora",
+      "description": "Tem dificuldade em apreciar ou se firmar no momento presente, sempre convencido de que a realização está em outro lugar. A inquietação crônica gera insatisfação."
+    },
+    "official": true
+  },
+  "shadow": {
+    "id": "shadow",
+    "name": "Sombra",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Move-se sem ser visto nem ouvido",
+      "description": "Atua silenciosamente nos bastidores sem precisar de créditos, percebendo detalhes que outros ignoram. Sua discrição faz dele um aliado valioso e discreto."
+    },
+    "negative": {
+      "aspect": "Desaparece de laços significativos",
+      "description": "Recua tanto da visibilidade que acaba se apagando de relacionamentos importantes. Evitar exposição traz segurança, mas deixa uma solidão profunda."
+    },
+    "official": false
+  },
+  "sinner": {
+    "id": "sinner",
+    "name": "Pecador",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Abraça o desejo humano",
+      "description": "Abraça desejos, paixões e imperfeições humanas com honestidade em vez de fingir perfeição. Sua transparência torna-o próximo, real e intensamente vivo."
+    },
+    "negative": {
+      "aspect": "Afoga-se em culpa",
+      "description": "Fica consumido por vergonha e autocondenação pelas próprias escolhas, remoendo erros passados. A culpa drena sua confiança e o mantém paralisado."
+    },
+    "official": true
+  },
+  "skeptic": {
+    "id": "skeptic",
+    "name": "Cético",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Aberto a provas",
+      "description": "Exige evidências reais antes de embarcar em promessas fáceis, protegendo a si e aos outros de ilusões e golpes. Seus questionamentos mantêm as decisões pés no chão."
+    },
+    "negative": {
+      "aspect": "Nunca se convence",
+      "description": "Recusa-se a ser convencido mesmo com provas sólidas bem diante dos olhos, mudando os critérios sem parar. A dúvida deixa de ser filtro e vira muralha."
+    },
+    "official": true
+  },
+  "squire": {
+    "id": "squire",
+    "name": "Escudeiro",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Leal e pronto para ajudar",
+      "description": "Oferece lealdade confiável, entusiasmo e apoio prático, orgulhando-se de ajudar uma causa ou mentor a vencer. Sua disposição em contribuir fortalece toda a equipe."
+    },
+    "negative": {
+      "aspect": "Vive à sombra de vozes mais fortes",
+      "description": "Apaga-se em segundo plano atrás de personalidades mais dominantes, raramente expressando suas próprias necessidades ou opiniões. A deferência habitual o impede de assumir a própria força."
+    },
+    "official": false
+  },
+  "steward": {
+    "id": "steward",
+    "name": "Zelador",
+    "group": "authority",
+    "positive": {
+      "aspect": "Mantém a ordem",
+      "description": "Mantém os sistemas funcionando bem com diligência constante, protegendo recursos e garantindo ordem confiável. Valoriza a continuidade e assegura que nada essencial fique esquecido."
+    },
+    "negative": {
+      "aspect": "Apega-se ao status quo",
+      "description": "Agarra-se a hábitos e rotinas ultrapassados apenas por serem familiares, resistindo a adaptações necessárias. O medo de rupturas pode atrasar todo mundo."
+    },
+    "official": true
+  },
+  "strategist": {
+    "id": "strategist",
+    "name": "Estrategista",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Enxerga dez jogadas à frente",
+      "description": "Pensa vários passos adiante, antecipando efeitos em cadeia e posicionando pessoas e recursos com inteligência. Sua visão transforma o caos em vantagem estruturada."
+    },
+    "negative": {
+      "aspect": "Trata a vida como xadrez",
+      "description": "Trata pessoas e relacionamentos como peças em um tabuleiro, priorizando jogadas vencedoras em vez de afeto genuíno. A vida se reduz a um cálculo frio."
+    },
+    "official": false
+  },
+  "student": {
+    "id": "student",
+    "name": "Estudante",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Curioso e humilde",
+      "description": "Encara o mundo com curiosidade humilde, sempre disposto a perguntar, ouvir e crescer. Sua abertura transforma cada experiência em oportunidade de aprendizado."
+    },
+    "negative": {
+      "aspect": "Espera permissão",
+      "description": "Espera passivamente por aprovação ou instrução em vez de confiar no próprio julgamento e tomar iniciativa. O excesso de submissão mantém-no preso à margem."
+    },
+    "official": true
+  },
+  "survivor": {
+    "id": "survivor",
+    "name": "Sobrevivente",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Resiste contra todas as chances",
+      "description": "Suporta dificuldades extraordinárias com resiliência obstinada, recusando-se a quebrar quaisquer que sejam as circunstâncias. Sua tenacidade prova o quanto uma pessoa é capaz de aguentar."
+    },
+    "negative": {
+      "aspect": "Vive apenas na defensiva",
+      "description": "Permanece travado em modo de sobrevivência muito depois de a ameaça ter passado, tratando toda situação como uma possível emboscada. A defensiva constante deixa pouco espaço para a alegria."
+    },
+    "official": true
+  },
+  "tinkerer": {
+    "id": "tinkerer",
+    "name": "Artífice",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Solucionador engenhoso",
+      "description": "Resolve problemas complicados com engenhosidade prática, improvisando soluções inteligentes com o que tem à mão. Adora descobrir como as coisas funcionam e deixá-las melhores."
+    },
+    "negative": {
+      "aspect": "Nunca termina um projeto",
+      "description": "Pula de uma ideia empolgante para outra sem nunca conduzir os projetos até o fim. Planos inacabados se acumulam atrás de sua curiosidade inquieta."
+    },
+    "official": false
+  },
+  "translator": {
+    "id": "translator",
+    "name": "Tradutor",
+    "group": "wisdom",
+    "positive": {
+      "aspect": "Conecta mundos e significados",
+      "description": "Constrói pontes entre diferentes mundos, perspectivas e vocabulários para que pessoas que falavam sem se entender finalmente se compreendam. Promove empatia através das diferenças."
+    },
+    "negative": {
+      "aspect": "Perdido entre dois lados",
+      "description": "Fica preso no meio entre lados opostos, sem ter certeza de onde pertencem sua própria voz ou lealdades. Mediar o tempo todo pode deixá-lo sem chão."
+    },
+    "official": false
+  },
+  "trickster": {
+    "id": "trickster",
+    "name": "Trapaceiro",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Provocador bem-humorado",
+      "description": "Provoca rupturas divertidas que tiram as pessoas de hábitos rígidos e expõem verdades ocultas. Sua energia travessa mantém a vida imprevisível e sincera."
+    },
+    "negative": {
+      "aspect": "Enganador perigoso",
+      "description": "Cruza a linha para a mentira nociva, enganando ou tramando apenas por diversão ou vantagem pessoal. A confiança se desfaz rapidamente por onde passa."
+    },
+    "official": true
+  },
+  "usurper": {
+    "id": "usurper",
+    "name": "Usurpador",
+    "group": "authority",
+    "positive": {
+      "aspect": "Toma tronos estagnados",
+      "description": "Tem a ousadia de desafiar lideranças estagnadas e assumir o comando quando a velha guarda falha. Traz impulso decisivo a situações paralisadas pela inércia."
+    },
+    "negative": {
+      "aspect": "Governa pela paranoia",
+      "description": "Lidera sob desconfiança constante, presumindo que todos planejam a mesma traição que usou para subir. A paranoia leva a afastar aliados e apertar o controle."
+    },
+    "official": false
+  },
+  "vampire": {
+    "id": "vampire",
+    "name": "Vampiro",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Convidado voraz",
+      "description": "Traz charme envolvente, curiosidade e um apetite intenso por conexão, fazendo cada encontro parecer eletrizante. As pessoas se sentem singularmente vistas e desejadas em sua companhia."
+    },
+    "negative": {
+      "aspect": "Parasita",
+      "description": "Suga o tempo, a energia e a boa vontade dos outros sem oferecer nada em troca. Os relacionamentos viram via de mão única, deixando quem está por perto esgotado."
+    },
+    "official": true
+  },
+  "vanguard": {
+    "id": "vanguard",
+    "name": "Vanguarda",
+    "group": "courage",
+    "positive": {
+      "aspect": "Lidera a investida no perigo",
+      "description": "Oferece-se para ir na frente em territórios incertos ou arriscados, abrindo caminho para que os outros sigam em segurança. Sua ousadia dita o ritmo de todo o grupo."
+    },
+    "negative": {
+      "aspect": "Nunca olha para trás pelos aliados",
+      "description": "Avança tão à frente que perde contato com os companheiros, deixando os outros para trás ou sem voz. Sua impaciência com a cautela pode rachar a união da equipe."
+    },
+    "official": false
+  },
+  "vigilante": {
+    "id": "vigilante",
+    "name": "Justiceiro",
+    "group": "courage",
+    "positive": {
+      "aspect": "Age quando o sistema falha",
+      "description": "Toma atitudes decisivas quando os canais oficiais falham, recusando-se a deixar a injustiça passar por causa de burocracia. Apoia-se na convicção pessoal para fazer o que precisa ser feito."
+    },
+    "negative": {
+      "aspect": "Não responde a ninguém",
+      "description": "Atua fora de qualquer prestação de contas, acreditando que seu próprio julgamento está sempre acima de questionamentos. Sem limites, o senso de justiça pode escorregar para a imprudência."
+    },
+    "official": true
+  },
+  "visionary": {
+    "id": "visionary",
+    "name": "Visionário",
+    "group": "creativity",
+    "positive": {
+      "aspect": "Vê futuros que outros não veem",
+      "description": "Identifica possibilidades emergentes e padrões de longo prazo muito antes de qualquer outra pessoa. Sua clareza voltada ao futuro ajuda a guiar os outros para o que vem a seguir."
+    },
+    "negative": {
+      "aspect": "Impaciente com o presente",
+      "description": "Fica inquieto com as realidades cotidianas e com o ritmo lento do progresso atual. Pode parecer desdenhoso com quem faz o trabalho imediato e menos glamoroso."
+    },
+    "official": false
+  },
+  "warrior": {
+    "id": "warrior",
+    "name": "Guerreiro",
+    "group": "courage",
+    "positive": {
+      "aspect": "Disciplinado em batalha",
+      "description": "Encara desafios com foco, resistência e disciplina duramente conquistada, mantendo a compostura em momentos decisivos. Prepara-se a fundo e nunca foge do esforço duro."
+    },
+    "negative": {
+      "aspect": "Resolve tudo na força",
+      "description": "Trata qualquer discordância como uma batalha a ser vencida, recorrendo ao confronto onde seriam necessárias paciência ou empatia. Nem todo problema cede à determinação bruta."
+    },
+    "official": true
+  },
+  "witch": {
+    "id": "witch",
+    "name": "Bruxa",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Liberta a mente",
+      "description": "Encoraja os outros a questionar crenças limitantes e abraçar sabedorias pouco convencionais e autoexpressão. Sua presença é libertadora e profundamente perspicaz."
+    },
+    "negative": {
+      "aspect": "Distorce a percepção",
+      "description": "Distorce a visão dos outros por meio de jogos mentais sutis ou meias-verdades para conduzir o que pensam e sentem. A influência pode deslizar silenciosamente para manipulação psicológica."
+    },
+    "official": true
+  },
+  "witness": {
+    "id": "witness",
+    "name": "Testemunha",
+    "group": "innocence",
+    "positive": {
+      "aspect": "Vê e lembra de tudo",
+      "description": "Observa em silêncio e guarda a verdade inteira do que aconteceu, servindo como registro honesto quando as histórias são distorcidas. Sua atenção dá peso à sua perspectiva."
+    },
+    "negative": {
+      "aspect": "Passivo demais para intervir",
+      "description": "Permanece como espectador passivo mesmo quando falar ou agir poderia evitar um dano. Observar de fora vira desculpa para a omissão."
+    },
+    "official": false
+  },
+  "workhorse": {
+    "id": "workhorse",
+    "name": "Trabalhador Incansável",
+    "group": "passion",
+    "positive": {
+      "aspect": "Supera todos no ritmo de trabalho",
+      "description": "Trabalha mais do que todos ao redor com garra, fôlego e confiabilidade discreta, sem nunca fugir do serviço pesado. As equipes contam com sua ética de trabalho incomparável."
+    },
+    "negative": {
+      "aspect": "Esgota-se em silêncio",
+      "description": "Ultrapassa limites saudáveis sem pedir ajuda, chegando à exaustão em silêncio enquanto finge que está tudo bem. O excesso de trabalho vira medalha de honra que custa seu bem-estar."
+    },
+    "official": true
+  },
+  "zealot": {
+    "id": "zealot",
+    "name": "Fanático",
+    "group": "passion",
+    "positive": {
+      "aspect": "Convicção imparável",
+      "description": "Carrega convicção imparável e energia feroz capazes de mover montanhas por aquilo em que acredita. Sua certeza é impossível de ignorar."
+    },
+    "negative": {
+      "aspect": "Cego a outras perspectivas",
+      "description": "Fica tão convencido da própria razão que fecha a mente para qualquer ponto de vista diferente. O fanatismo não deixa espaço para nuances nem diálogo."
+    },
+    "official": false
+  },
+  "zombie": {
+    "id": "zombie",
+    "name": "Zumbi",
+    "group": "darkness",
+    "positive": {
+      "aspect": "Ressuscitado",
+      "description": "Personifica a resiliência depois de chegar ao fundo do poço, voltando à vida com perspectiva duramente conquistada e uma segunda chance. Prova que mesmo o esgotamento profundo ou a derrota não são o fim."
+    },
+    "negative": {
+      "aspect": "Sem pulso",
+      "description": "Atravessa a vida emocionalmente entorpecido e desconectado, apenas cumprindo protocolos sem faísca ou vitalidade. Sua apatia faz a conexão genuína parecer fora de alcance."
+    },
+    "official": true
+  }
+}
